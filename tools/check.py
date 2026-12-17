@@ -11,8 +11,11 @@ from build import ROOT, ORIGIN, STUDIO, EMAIL, WAFFO, APPS, EXT, LOCALES, path, 
 PROJECT = ROOT.parent/'extension-studio/docs'
 
 
+VERIFICATION = 'googlea03c27d9bdf05ed5.html'
+
+
 def outputs():
-    trees = [(ROOT, '', ['index.html','404.html','robots.txt','sitemap.xml','ios','mac','assets']),
+    trees = [(ROOT, '', [VERIFICATION,'index.html','404.html','robots.txt','sitemap.xml','ios','mac','assets']),
              (PROJECT, STUDIO.rstrip('/'), ['.'])]
     for parent, prefix, names in trees:
         for name in names:
@@ -29,6 +32,9 @@ def verify():
     if not __debug__:
         raise RuntimeError('Run without -O')
     files = dict(outputs())
+    for prefix in ('/',STUDIO):
+        assert files[prefix+VERIFICATION].read_text().strip()=='google-site-verification: '+VERIFICATION
+    assert 'Sitemap: '+ORIGIN+'/sitemap.xml' in read('robots.txt').splitlines()
     lock = ROOT/'tools/urls.lock'
     frozen = set(lock.read_text().splitlines())
     assert frozen <= files.keys(), sorted(frozen-files.keys())

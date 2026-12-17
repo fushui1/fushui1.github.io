@@ -51,3 +51,9 @@ python3 tools/live.py "$evidence/live.tsv"
 ```
 
 Follow AGENTS.md for the sole approved origin and GitHub-managed www exception. The matrix covers first hops, encoded queries, working pages and genuine 404s. Never bypass certificate validation. Restore by reverting the faulty change and rebuilding, while retaining any newly issued URLs.
+
+## Search Console
+
+Use the HTTPS URL-prefix property for the entire host, https://fushui1.github.io/. Submit https://fushui1.github.io/sitemap.xml there. The combined sitemap includes the Browser Tools Studio paths. Keep the project sitemap available for existing references. No separate project property is required.
+
+Preserve googlea03c27d9bdf05ed5.html at the host root and under /extension-studio/. The root file maintains ownership. The project file preserves an existing public URL. Check both files and the robots.txt sitemap declaration on every build. Keep reports and account data out of both Pages repositories.
