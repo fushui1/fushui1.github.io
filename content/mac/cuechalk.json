@@ -1,0 +1,133 @@
+{
+  "name": "CueChalk",
+  "locales": {
+    "en-US": {
+      "title": "CueChalk: Screen Annotation",
+      "subtitle": "Hold to draw, release to click",
+      "description": "Hold the shortcut and circle a number on your slide. Release the keys, then click Next. CueChalk draws over the screen and leaves your slides unchanged.\n\nThe free pen is ready in the menu bar. Change its color and width, set marks to fade, or erase a single stroke. You can also undo, clear the screen, highlight the pointer and save one preset.\n\nBuy Pro once for lines, arrows, rectangles and a spotlight. Save more presets, choose a display or keep drawing without holding the keys. You can restore the purchase in Settings.\n\nIf you share just a window or browser tab, your audience may miss the marks. Check what’s visible on a second device before you present.",
+      "example": "Circle a number on your slide, let go of the shortcut and click Next. Your slides stay as they were. Try it with the free pen in Practice.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Open Practice in the pencil menu. Hold the drawing shortcut, circle the low tide reading, release the keys and click Next. If clicks stop, press Esc or the Restore Clicks shortcut. Retest both shortcuts before resuming. When sharing, check from another device. Restore Pro from Settings → CueChalk Pro → Restore Purchases.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>Include the app version, macOS version and what you were doing when the problem occurred. Use made-up examples. Leave out private files, names, paths and account details.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>CueChalk keeps strokes in memory until they fade or the session ends. It never records your screen or what you type. Optional iCloud sync sends pen and spotlight settings, preset names and shortcut suggestions to your private database. Actual bindings and screens stay on the Mac. Turn off sync to keep copies or use Delete from iCloud to remove cloud copies. Apple handles purchases.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "CueChalk: Bildschirm markieren",
+      "subtitle": "Zeichnen, loslassen, klicken",
+      "description": "Kreise eine Zahl auf der Folie ein. Lass die Tasten los und klicke auf „Weiter“. Deine Folien bleiben unverändert.\n\nDen Stift findest du in der Menüleiste. Wähle Farbe und Strichstärke und lege fest, wie lange die Striche zu sehen sind. Du kannst einzelne Striche ausradieren, den letzten Schritt widerrufen oder alle Markierungen löschen. Auch der Zeigerring und eine Voreinstellung sind kostenlos.\n\nMit Pro kannst du Linien, Pfeile und Rechtecke zeichnen, einen Bereich hervorheben und den Bildschirm auswählen. Sichere mehrere Voreinstellungen oder zeichne, ohne die Tasten gedrückt zu halten. Pro ist ein Einmalkauf. In den Einstellungen kannst du ihn wiederherstellen.\n\nWenn du nur ein Fenster oder einen Tab teilst, sind die Markierungen womöglich nicht zu sehen. Prüfe die Freigabe vor dem Vortrag auf einem zweiten Gerät.",
+      "example": "Kreise auf der Folie eine Zahl ein. Lass die Tasten los und klicke auf „Weiter“. Die Folie selbst bleibt unverändert.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Öffne „Üben“ im Stiftmenü. Halte die Tasten zum Zeichnen gedrückt, kreise den niedrigsten Wasserstand ein, lass die Tasten los und klicke auf „Weiter“. Bei blockierten Klicks drücke Esc oder den Kurzbefehl „Klicks durchlassen“. Teste vor dem Fortsetzen beide Kurzbefehle. Prüfe die Freigabe auf einem zweiten Gerät. Stelle Käufe über Einstellungen → CueChalk Pro wieder her.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Bitte die Versionen der App und von macOS angeben und den letzten Schritt vor dem Fehler beschreiben. Erfundenes Beispiel verwenden und private Dateien, Namen, Pfade und Kontodaten weglassen.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>Markierungen bleiben bis zum Ausblenden oder Sitzungsende im Arbeitsspeicher. CueChalk zeichnet weder den Bildschirm noch Tastatureingaben auf. Auf Wunsch synchronisiert iCloud Stift- und Spotlight-Einstellungen, Namen von Voreinstellungen und Vorschläge für Kurzbefehle. Aktive Tasten und Bildschirme bleiben lokal. Ausschalten behält die Kopien. „Aus iCloud löschen“ entfernt die Cloud-Kopien. Apple wickelt Käufe ab.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "CueChalk：画面に書き込み",
+      "subtitle": "キーを離して「次へ」をクリック",
+      "description": "グラフの数値をペンで囲み、キーを離して「次へ」をクリック。スライドに直接書き込んだように見えても、元のファイルは変わりません。\n\nメニューバーからペンの色や太さ、線が消えるまでの時間を選べます。消しゴム、取り消し、全消去、ポインタのリングは無料です。よく使う設定をプリセットとして1件保存できます。\n\n買い切りのProなら、直線、矢印、長方形やスポットライトが使えます。複数のプリセットを保存したり、描画する画面を選んだり、キーを押し続けずに描いたりできます。購入は設定から復元できます。\n\nウインドウやブラウザのタブだけを共有すると、書き込みが相手に見えない場合があります。授業や発表の前に、別のデバイスでご確認ください。",
+      "example": "スライドの数字をペンで囲んだら、キーを離して「次へ」をクリック。元のスライドには書き込みが残りません。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>ペンのメニューから「練習」を開きます。描画キーを押しながら干潮の数値を囲み、キーを離してから「次へ」をクリックします。クリックできない場合はEscまたは「元のアプリにクリックを戻す」のショートカットを押し、再開前に両方のキーを確認してください。共有画面は別のデバイスで確認します。購入の復元は「設定」→「CueChalk Pro」から行えます。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、問題が起きる直前の操作をお知らせください。例には架空のデータをお使いください。個人のファイル、氏名、パス、アカウント情報は送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>書き込みは消えるまで、または終了時までメモリ内だけに残ります。画面や入力した文字は記録しません。任意のiCloud同期ではペンとスポットライトの設定、プリセット名、ショートカット候補を非公開データベースに送ります。使用中のキーと画面設定はこのMacに残ります。同期をオフにしてもコピーは残ります。「iCloudから削除」でクラウドのコピーを削除できます。購入はAppleが処理します。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "CueChalk : annoter l’écran",
+      "subtitle": "Dessinez, relâchez, cliquez",
+      "description": "Entourez une valeur sur un graphique, relâchez les touches et cliquez sur Suivant. Le tracé se superpose à la diapositive sans la modifier.\n\nLe stylo gratuit se trouve dans la barre des menus. Choisissez la couleur, l’épaisseur et la durée d’affichage des traits. Gommez un trait, annulez la dernière action ou effacez tout. Vous pouvez aussi entourer le pointeur d’un anneau et enregistrer un préréglage.\n\nPro s’achète en une seule fois. Tracez des lignes, des flèches et des rectangles, éclairez une zone et choisissez l’écran à annoter. Vous pouvez enregistrer plusieurs préréglages et dessiner sans maintenir les touches enfoncées. Pour restaurer l’achat, ouvrez Réglages.\n\nSi vous partagez une fenêtre ou un onglet, les annotations risquent de ne pas apparaître. Vérifiez ce que voit le public sur un second appareil.",
+      "example": "Entourez un chiffre sur la diapositive, relâchez les touches et cliquez sur Suivant. Votre présentation reste intacte.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Ouvrez S’entraîner dans le menu du stylo. Maintenez les touches du raccourci pour entourer la valeur la plus basse. Relâchez-les, puis cliquez sur Suivant. Si les clics sont bloqués, appuyez sur Échap ou utilisez Rétablir les clics. Vérifiez les deux raccourcis avant de reprendre et contrôlez le partage sur un autre appareil. Restaurez vos achats dans Réglages → CueChalk Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Indiquez les versions de l’app et de macOS, puis décrivez ce que vous faisiez au moment du problème. Utilisez un exemple fictif. N’envoyez ni fichiers privés, ni noms, ni chemins d’accès, ni identifiants.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>Les traits restent en mémoire jusqu’à leur disparition ou la fin de la présentation. CueChalk n’enregistre ni l’écran ni les saisies. Si vous activez iCloud, les réglages du stylo et du projecteur, les noms des préréglages et les suggestions de raccourcis sont synchronisés dans une base privée. Les raccourcis actifs et les écrans restent locaux. Désactiver conserve les copies. Supprimer d’iCloud efface celles du nuage. Apple gère les achats.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "CueChalk: dibujar en pantalla",
+      "subtitle": "Suelta las teclas y haz clic",
+      "description": "Rodea una cifra en la diapositiva, suelta las teclas y haz clic en Siguiente. Las marcas se dibujan sobre la pantalla sin modificar la presentación.\n\nEl lápiz de la barra de menús es gratuito. Elige el color, el grosor y cuánto duran los trazos. Puedes borrar uno, deshacer el último cambio o limpiar la pantalla. También puedes destacar el puntero con un anillo y guardar un preajuste.\n\nCon un único pago, Pro te permite trazar líneas, flechas y rectángulos, resaltar una zona con el foco y elegir la pantalla. Guarda más preajustes y dibuja sin mantener pulsadas las teclas. Para restaurar la compra, abre Ajustes.\n\nAl compartir solo una ventana o una pestaña, es posible que los demás no vean tus anotaciones. Compruébalo en otro dispositivo antes de la clase.",
+      "example": "Rodea una cifra en la diapositiva, suelta las teclas y haz clic en Siguiente. Las anotaciones no modifican la presentación.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Elige Practicar en el menú del lápiz. Mantén pulsadas las teclas para rodear el valor de la bajamar. Suéltalas y haz clic en Siguiente. Si no puedes hacer clic, pulsa Esc o usa Restablecer los clics. Prueba los dos atajos antes de volver y comprueba lo compartido en otro dispositivo. Restaura las compras en Ajustes → CueChalk Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica qué versiones de la app y de macOS usas y qué estabas haciendo cuando surgió el problema. Usa datos ficticios y omite archivos privados, nombres, rutas y datos de tu cuenta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>Los trazos permanecen en memoria hasta que desaparecen o termina la presentación. CueChalk no graba la pantalla ni lo que escribes. Si activas iCloud, se sincronizan los ajustes del lápiz y del foco, los nombres de preajustes y las sugerencias de atajos en una base de datos privada. Los atajos activos y las pantallas se quedan en el Mac. Desactivar conserva las copias. Eliminar de iCloud borra las copias en la nube. Apple gestiona las compras.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "CueChalk: desenhar na tela",
+      "subtitle": "Solte as teclas e clique",
+      "description": "Circule um valor no slide, solte as teclas e clique em Próximo. O traço aparece sobre a tela sem alterar a apresentação.\n\nA caneta fica na barra de menus. Escolha a cor, a espessura e por quanto tempo o traço fica visível. Você pode apagar um traço, desfazer uma ação ou limpar a tela. Esses recursos, o anel em volta do cursor e uma predefinição são gratuitos.\n\nCom uma única compra, o Pro permite desenhar linhas, setas e retângulos, destacar uma área com o foco e escolher a tela. Salve outras predefinições e desenhe sem manter as teclas pressionadas. Para restaurar a compra, abra os Ajustes.\n\nAo compartilhar só uma janela ou aba, talvez as outras pessoas não vejam suas anotações. Confira em outro dispositivo antes da aula.",
+      "example": "Circule um número no slide, solte as teclas e clique em Próximo. As marcações não alteram a apresentação.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Abra Praticar no menu da caneta. Mantenha as teclas pressionadas para circular o ponto de maré baixa. Solte as teclas e clique em Próximo. Se não puder clicar, pressione Esc ou use Restaurar cliques. Teste os dois atalhos antes de retomar. Confira o compartilhamento em outro dispositivo. Restaure compras em Ajustes → CueChalk Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS e descreva o que estava fazendo quando o problema ocorreu. Use exemplos fictícios. Não envie arquivos pessoais, nomes, caminhos de arquivos nem dados da sua conta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>Os traços ficam na memória até sumirem ou a apresentação terminar. O CueChalk não grava a tela nem o que você digita. A sincronização opcional do iCloud envia ajustes de caneta e foco, nomes das predefinições e sugestões de atalhos para um banco de dados privado. Atalhos ativos e telas ficam no Mac. Desativar mantém as cópias. Apagar do iCloud remove as cópias na nuvem. A Apple processa as compras.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "CueChalk：簡報畫筆與螢幕標註",
+      "subtitle": "按住快捷鍵畫重點，放開就能點按",
+      "description": "在投影片上圈出數字，放開快捷鍵，再點按「下一頁」。註記只會疊在螢幕上，不會改動簡報原檔。\n\n從選單列開啟免費畫筆，調整顏色、粗細和淡出時間。你可以擦掉一筆、還原上一步，或清除全部註記。免費版也能用光環標出游標位置，並儲存 1 組預設。\n\n一次買斷 Pro 即可畫直線、箭頭和矩形，用聚光燈突顯重點，或指定要在哪個螢幕上繪圖。還能儲存多組預設、鎖定繪圖模式，省去一直按住快捷鍵的動作。可在「設定」回復購買項目。\n\n只共享視窗或瀏覽器分頁時，對方可能看不到註記。上課或簡報前，請先用另一部裝置確認。",
+      "example": "簡報時，按住快捷鍵圈出投影片上的數字，放開後就能點按「下一頁」。畫筆標記不會寫入簡報檔。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>從畫筆選單開啟「練習」，按住快捷鍵圈出最低潮位，放開後再點按「下一頁」。無法點按時請按 Esc 或使用「恢復點按」快捷鍵。繼續前先測試兩組快捷鍵，並用另一部裝置確認共享畫面。請在「設定」→「CueChalk Pro」回復購買項目。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 的版本，並說明問題發生前的操作步驟。舉例時請使用虛構資料，請勿寄送私人檔案、姓名、路徑或帳號資訊。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>筆跡只留在記憶體，淡出或簡報結束就會消失。CueChalk 不會錄製螢幕或記錄輸入的文字。選擇開啟 iCloud 同步後，畫筆和聚光燈設定、預設組名稱及快捷鍵建議會同步到私人資料庫。實際快捷鍵及螢幕設定留在本機。關閉同步會保留副本。「從 iCloud 刪除」可移除雲端副本。購買由 Apple 處理。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "CueChalk: 발표용 화면 필기",
+      "subtitle": "키를 놓고 ‘다음’ 클릭",
+      "description": "슬라이드에서 강조할 숫자에 동그라미를 그리세요. 단축키를 놓고 ‘다음’을 클릭하면 됩니다. 화면에만 표시되므로 원본 슬라이드는 그대로 남습니다.\n\n메뉴 막대에서 펜의 색상과 굵기, 선이 사라질 때까지의 시간을 정하세요. 펜과 지우개, 실행 취소, 전체 지우기, 포인터 링은 무료입니다. 자주 쓰는 설정을 프리셋으로 한 개 저장할 수도 있습니다.\n\nPro를 한 번 구입하면 직선, 화살표, 사각형을 그리고 스포트라이트로 원하는 부분을 강조할 수 있습니다. 화면 선택과 여러 프리셋 저장도 가능하며, 키를 계속 누르지 않고도 그릴 수 있습니다. 설정에서 구입 항목을 복원하세요.\n\n창이나 브라우저 탭만 공유하면 필기가 상대방에게 보이지 않을 수 있습니다. 발표 전에 다른 기기에서 확인하세요.",
+      "example": "슬라이드에서 강조할 숫자에 동그라미를 그린 다음, 단축키에서 손을 떼고 ‘다음’을 클릭하세요. 원본 슬라이드는 바뀌지 않습니다.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>펜 메뉴에서 연습을 엽니다. 단축키를 누른 채 간조 지점에 동그라미를 그리세요. 키를 놓고 ‘다음’을 클릭하세요. 클릭할 수 없으면 Esc를 누르거나 클릭 복구 단축키를 사용하세요. 두 단축키를 다시 확인한 다음 진행하세요. 다른 기기에서 공유 화면을 확인하세요. 설정 → CueChalk Pro에서 구입 항목을 복원할 수 있습니다.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>앱과 macOS 버전, 문제가 발생하기 직전에 수행한 작업을 알려 주세요. 예시에는 가상 데이터를 사용하고 개인 파일, 이름, 경로, 계정 정보는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>필기한 내용은 저절로 사라지거나 발표를 마칠 때까지 메모리에만 남습니다. 화면이나 입력한 글자를 기록하지 않습니다. iCloud 동기화를 켜면 펜과 스포트라이트 설정, 프리셋 이름, 단축키 제안이 비공개 데이터베이스에 동기화됩니다. 실제 단축키와 화면 설정은 Mac에 남습니다. 동기화를 끄면 사본이 유지됩니다. iCloud에서 삭제하면 클라우드 사본이 지워집니다. 구입은 Apple에서 처리합니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CueChalk%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

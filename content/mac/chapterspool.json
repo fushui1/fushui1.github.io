@@ -1,0 +1,133 @@
+{
+  "name": "ChapterSpool",
+  "locales": {
+    "en-US": {
+      "title": "ChapterSpool: M4B Maker",
+      "subtitle": "MP3 to audiobook with chapters",
+      "description": "Combine local MP3 and M4A recordings into one M4B audiobook. If two discs both start with track 1, check each disc’s order, move a chapter and listen across the break. Add a cover, then jump to any chapter in the finished file.\n\nExport one book at a time for free, up to 30 minutes each. Buy Pro once for longer books, a queue for multiple books, chapter list import and export, and the option to resume an export after quitting. Use only unprotected recordings you have permission to edit.",
+      "example": "Hear the last three seconds of one chapter and the first three of the next. Adjust the order before you export your M4B audiobook.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Add downloaded, unprotected MP3 or M4A files. Check the order within each disc. Select any chapter after the first to hear the transition. If a source moves, locate the original recording. Choose a different output name if a book already exists. Restore Purchases requires a connection.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>Include the app version, macOS version and what you were doing when the problem occurred. Use made-up examples. Leave out private files, names, paths and account details.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>Audio, artwork, file locations and project bookmarks stay on your Mac. Optional iCloud sync stores presets and the chapter structures you select in your private database. Edited titles can be personal. You can turn sync off. Files saved to iCloud Drive separately follow your system settings. No ads or analytics.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies. Manage local data on your Mac and synced data through the app or iCloud settings. Files you save separately stay where you put them until you move or delete them.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "ChapterSpool: M4B-Hörbücher",
+      "subtitle": "MP3s zum Hörbuch verbinden",
+      "description": "Aus MP3- und M4A-Aufnahmen auf deinem Mac wird ein M4B-Hörbuch mit einzeln anwählbaren Kapiteln. Prüfe die Titelnummern jeder CD und verschiebe einzelne Kapitel. Hör dir den Übergang an, ergänze ein Cover und kontrolliere die Startzeiten in der fertigen Datei.\n\nDu kannst jeweils ein Hörbuch von bis zu 30 Minuten kostenlos exportieren. Mit dem einmaligen Kauf von Pro kannst du längere Bücher erstellen und mehrere Bücher nacheinander exportieren. Auch der Austausch von Kapitellisten und das Fortsetzen eines unterbrochenen Exports sind enthalten. Verwende nur ungeschützte Aufnahmen, die du bearbeiten darfst.",
+      "example": "Beginnt jede CD wieder mit Titel 1? Prüfe die Reihenfolge und hör dir den Übergang zur nächsten CD an.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Füge lokal verfügbare, ungeschützte MP3- oder M4A-Dateien hinzu. Prüfe die Reihenfolge je CD. Ab dem zweiten Kapitel kannst du den Übergang anhören. Wähle bei verschobenen Dateien die Originalaufnahme erneut aus. Verwende bei Namenskonflikten einen anderen Namen. Zum Wiederherstellen von Käufen ist eine Internetverbindung nötig.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Bitte die Versionen der App und von macOS angeben und den letzten Schritt vor dem Fehler beschreiben. Erfundenes Beispiel verwenden und private Dateien, Namen, Pfade und Kontodaten weglassen.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>Audio, Cover, Dateipfade und Zugriffsrechte bleiben auf diesem Mac. Auf Wunsch werden Vorgaben und ausgewählte Kapitelstrukturen in deiner privaten iCloud-Datenbank gesichert. Geänderte Titel können private Angaben enthalten. Du kannst die Synchronisierung ausschalten. Für Dateien in iCloud Drive gelten die Systemeinstellungen. Keine Werbung oder Nutzungsanalyse.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten. Lokale Daten lassen sich auf dem Mac verwalten, synchronisierte Daten über die App oder die iCloud-Einstellungen. Separat gesicherte Dateien bleiben am gewählten Ort, bis sie verschoben oder gelöscht werden.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "ChapterSpool：オーディオブック作成",
+      "subtitle": "MP3をまとめてチャプター付きM4Bに",
+      "description": "MacにあるMP3やM4Aの録音を、チャプターごとに再生できる1冊のM4Bにまとめます。ディスクごとにトラック番号を確認し、順序を入れ替えてつなぎ目を試聴できます。表紙を付けて書き出したら、完成したファイルで各チャプターの開始位置を確認できます。\n\n1回につき30分以内の本を1冊、何度でも無料で書き出せます。買い切りのProでは、長い本の作成や複数冊の連続書き出し、チャプターリストの読み込みと書き出しができます。アプリを終了しても、途中から書き出しを再開できます。編集する権利があり、保護されていない録音をお使いください。",
+      "example": "ディスクが切り替わる前後を試聴してから書き出せます。完成した本の最終章もその場で再生できます。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>ダウンロード済みで保護されていない MP3 または M4A を追加します。ディスクごとに曲順を確認し、2番目以降のチャプターを選ぶと前の章とのつなぎ目を試聴できます。ファイルを移動した場合は元の録音を指定し直してください。同名の本がある場合は別名を付けてください。購入の復元には通信が必要です。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、問題が起きる直前の操作をお知らせください。例には架空のデータをお使いください。個人のファイル、氏名、パス、アカウント情報は送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>音声、表紙、ファイルの場所、アクセス用のブックマークはこの Mac に保存します。iCloud 同期をオンにすると、プリセットと選択したチャプター構成を非公開のデータベースに保存します。編集したタイトルに個人情報が含まれる場合があります。同期はいつでも停止できます。iCloud Drive に保存したファイルはシステム設定に従います。広告や利用状況の分析はありません。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。別途保存したファイルは、ご自身で移動または削除するまで保存先に残ります。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "ChapterSpool : livre audio M4B",
+      "subtitle": "Réunir des MP3 en chapitres",
+      "description": "Réunissez les enregistrements MP3 et M4A de votre Mac dans un livre audio M4B. Vérifiez l’ordre des pistes de chaque disque, déplacez un chapitre et écoutez l’enchaînement. Ajoutez une couverture, puis vérifiez où commence chaque chapitre dans le fichier exporté.\n\nL’export est gratuit pour un livre à la fois, jusqu’à 30 minutes par livre. Avec l’achat unique de Pro, créez des livres plus longs, traitez plusieurs livres à la suite et importez ou exportez vos listes de chapitres. Vous pouvez aussi reprendre un export après avoir quitté l’app. Utilisez uniquement des enregistrements non protégés que vous avez le droit de modifier.",
+      "example": "Écoutez la fin d’un chapitre et le début du suivant avant d’exporter votre livre audio.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Ajoutez des fichiers MP3 ou M4A téléchargés et non protégés. Vérifiez l’ordre des pistes par disque. À partir du deuxième chapitre, écoutez la transition avec le précédent. Si un fichier a été déplacé, sélectionnez à nouveau l’original. Changez le nom si le livre existe déjà. Une connexion est nécessaire pour restaurer les achats.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Indiquez les versions de l’app et de macOS, puis décrivez ce que vous faisiez au moment du problème. Utilisez un exemple fictif. N’envoyez ni fichiers privés, ni noms, ni chemins d’accès, ni identifiants.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>Les enregistrements, couvertures, chemins et autorisations restent sur ce Mac. La synchronisation facultative enregistre vos préréglages et les structures de chapitres choisies dans votre base iCloud privée. Les titres modifiés peuvent contenir des informations personnelles. Vous pouvez désactiver la synchronisation. Les fichiers enregistrés dans iCloud Drive suivent vos réglages système. Aucune publicité ni analyse d’utilisation.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud. Les fichiers enregistrés séparément restent à l’emplacement choisi tant que vous ne les déplacez pas ou ne les supprimez pas.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "ChapterSpool: Crear audiolibro",
+      "subtitle": "Unir MP3 en M4B con capítulos",
+      "description": "Convierte las grabaciones MP3 y M4A de tu Mac en un audiolibro M4B con capítulos. Comprueba el orden de las pistas de cada disco y escucha cómo enlazan dos capítulos. Añade la portada y comprueba en el archivo final dónde empieza cada capítulo.\n\nPuedes exportar gratis un libro de hasta 30 minutos cada vez. Con la compra única de Pro puedes crear libros más largos, poner varios en cola e importar y exportar listas de capítulos. También podrás reanudar la exportación tras cerrar la app. Usa solo grabaciones sin protección que tengas derecho a editar.",
+      "example": "Si cada disco empieza por la pista 1, revisa el orden por disco y escucha la transición antes de exportar.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Añade archivos MP3 o M4A descargados y sin protección. Comprueba el orden de las pistas de cada disco. A partir del segundo capítulo puedes escuchar la transición con el anterior. Si has movido un archivo, vuelve a localizar el original. Si ya existe un libro con ese nombre, elige otro. Restaurar compras requiere conexión.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica qué versiones de la app y de macOS usas y qué estabas haciendo cuando surgió el problema. Usa datos ficticios y omite archivos privados, nombres, rutas y datos de tu cuenta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>El audio, las portadas, las rutas y los permisos se guardan en este Mac. Si activas la sincronización, los preajustes y las estructuras de capítulos que elijas se guardarán en tu base privada de iCloud. Los títulos editados pueden incluir información personal. Puedes desactivar la sincronización. Los archivos guardados en iCloud Drive siguen los ajustes del sistema. Sin anuncios ni análisis de uso.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud. Los archivos que guardes por separado permanecerán en su ubicación hasta que los muevas o los elimines.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "ChapterSpool: Criar audiolivro",
+      "subtitle": "Junte MP3 em M4B com capítulos",
+      "description": "Reúna arquivos MP3 e M4A do Mac em um audiolivro M4B com capítulos. Organize as faixas de cada disco, ouça a passagem de um capítulo para o outro e adicione a capa. No arquivo pronto, confira onde começa cada capítulo.\n\nExporte grátis um livro de até 30 minutos por vez. Com uma única compra, o Pro permite criar livros mais longos, colocar vários livros na fila e importar e exportar listas de capítulos. Você também pode retomar uma exportação depois de fechar o app. Use apenas gravações sem proteção que você tenha permissão para editar.",
+      "example": "Ouça a transição entre dois discos antes de exportar. Depois, vá direto ao último capítulo para conferir o final.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Adicione arquivos MP3 ou M4A já baixados e sem proteção. Confira a ordem das faixas em cada disco. A partir do segundo capítulo, ouça a transição com o anterior. Se um arquivo mudou de lugar, localize a gravação original. Escolha outro nome se o livro já existir. É preciso estar on-line para restaurar compras.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS e descreva o que estava fazendo quando o problema ocorreu. Use exemplos fictícios. Não envie arquivos pessoais, nomes, caminhos de arquivos nem dados da sua conta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>Áudio, capas, caminhos de arquivos e permissões ficam neste Mac. Se você ativar a sincronização, as predefinições e as estruturas de capítulos que escolher ficarão no seu banco de dados privado do iCloud. Os títulos editados podem conter informações pessoais. Você pode desativar a sincronização. Os arquivos salvos no iCloud Drive seguem os ajustes do sistema. Sem anúncios nem análise de uso.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud. Os arquivos que você salvar separadamente ficarão no local escolhido até que você os mova ou apague.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "ChapterSpool：製作有聲書",
+      "subtitle": "將多個 MP3 合成有章節的 M4B",
+      "description": "將 Mac 上的 MP3 和 M4A 錄音合併成可跳章的 M4B 有聲書。每張光碟都從第 1 軌開始時，可分別核對音軌順序、移動章節，再試聽兩章的銜接處。加上封面後，就能輸出並查看成品中各章的開始時間。\n\n每次可免費輸出一本不超過 30 分鐘的有聲書，不限次數。買斷 Pro 後，可製作更長的書、依序輸出多本書，也能匯入及匯出章節表。結束 App 後，下次仍可接續未完成的輸出。請使用有權編輯且未受保護的錄音。",
+      "example": "先試聽上一章的結尾和下一章的開頭。輸出後，直接跳到最後一章，確認內容是否完整。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>加入已下載且未受保護的 MP3 或 M4A 檔案。逐張光碟確認音軌順序。從第二章起，選取任一章即可試聽和前一章的銜接處。若已移動檔案，請重新選取原始錄音。若已有同名檔案，請改用其他名稱。回復購買項目時須連上網路。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 的版本，並說明問題發生前的操作步驟。舉例時請使用虛構資料，請勿寄送私人檔案、姓名、路徑或帳號資訊。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>音訊、封面、檔案位置與存取書籤都保留在這部 Mac。開啟同步後，預設組和你選取的章節結構會儲存在個人的 iCloud 私人資料庫。編輯過的章名可能包含私人資訊。你可以隨時關閉同步。另存至 iCloud 雲碟的檔案依系統設定處理。沒有廣告，也不分析使用行為。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。另存的檔案會留在原先選擇的位置，直到你移動或刪除為止。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "ChapterSpool: 오디오북 만들기",
+      "subtitle": "MP3를 챕터가 있는 M4B로 합치기",
+      "description": "Mac에 있는 MP3와 M4A 녹음 파일을 M4B 오디오북 한 권으로 합쳐 보세요. 디스크마다 트랙 순서를 확인하고 챕터를 옮긴 뒤 두 챕터가 이어지는 부분을 들어 볼 수 있습니다. 표지를 넣고 내보낸 파일에서 각 챕터의 시작 시간을 확인하세요.\n\n한 번에 30분 이내의 책 한 권을 횟수 제한 없이 무료로 내보낼 수 있습니다. Pro를 한 번 구입하면 더 긴 책을 만들고 여러 권을 차례로 내보낼 수 있습니다. 챕터 목록을 가져오거나 내보낼 수 있고, 앱을 종료한 뒤에도 내보내기를 이어서 할 수 있습니다. 편집 권한이 있고 보호되지 않은 녹음만 사용하세요.",
+      "example": "이전 챕터의 끝과 다음 챕터의 시작을 미리 들어 보세요. 내보낸 뒤에는 마지막 챕터로 바로 이동할 수 있습니다.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>다운로드한 보호되지 않은 MP3 또는 M4A 파일을 추가하세요. 디스크별 트랙 순서를 확인하세요. 두 번째 챕터부터는 이전 챕터와 이어지는 구간을 들을 수 있습니다. 파일을 옮겼다면 원본 녹음을 다시 지정하세요. 같은 이름의 책이 있으면 다른 이름을 선택하세요. 구입 항목을 복원하려면 인터넷 연결이 필요합니다.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>앱과 macOS 버전, 문제가 발생하기 직전에 수행한 작업을 알려 주세요. 예시에는 가상 데이터를 사용하고 개인 파일, 이름, 경로, 계정 정보는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>오디오, 표지, 파일 위치와 접근 권한은 이 Mac에 저장됩니다. 동기화를 켜면 프리셋과 선택한 챕터 구조가 비공개 iCloud 데이터베이스에 저장됩니다. 편집한 제목에 개인 정보가 포함될 수 있습니다. 동기화는 언제든 끌 수 있습니다. iCloud Drive에 저장한 파일은 시스템 설정을 따릅니다. 광고나 사용 분석은 없습니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다. 별도로 저장한 파일은 직접 옮기거나 삭제할 때까지 지정한 위치에 남아 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ChapterSpool%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

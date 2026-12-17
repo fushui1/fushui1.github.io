@@ -1,0 +1,133 @@
+{
+  "name": "DiskSprout",
+  "locales": {
+    "en-US": {
+      "title": "DiskSprout: Disk Space Usage",
+      "subtitle": "Compare folder sizes over time",
+      "description": "Which folder is taking up more space? Compare two scans and follow the biggest changes down to the subfolder. In the sample, the original footage stayed at 80 GB while the render cache grew from 2 GB to 7 GB.\n\nScan one folder at a time for free. Save one baseline, scan again, filter by file type or size and reveal items in Finder. If access to a folder is lost, DiskSprout sets it aside and withholds the net change. It never deletes your files. Logical size doesn’t tell you how much space you can reclaim.\n\nBuy Pro once to scan several folders, keep more snapshots, view trends, reuse filters and export CSV reports. Scans stay on this Mac. You can sync selected preferences and saved filters through iCloud.",
+      "example": "Your footage hasn’t changed, but the render cache is 5 GB larger. Open the cache folder to see which subfolders grew.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Choose the same folder on the original drive, then use the same scan rules. Reconnect the drive if it stopped responding. Download cloud-only items in Finder before scanning again. For Pro, use Restore Purchases with the Apple Account used for the purchase.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>Include the app version, macOS version and what you were doing when the problem occurred. Use made-up examples. Leave out private files, names, paths and account details.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>DiskSprout reads folders you choose. Scans and optional saved folder access stay on this Mac. If enabled, iCloud syncs filter names and conditions, grouping, report preferences and retention rules. Reports can include relative names only with your consent. Saving to a cloud folder may upload a report. App Store purchases are handled by Apple.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies. Manage local data on your Mac and synced data through the app or iCloud settings. Files you save separately stay where you put them until you move or delete them.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "DiskSprout: Speicherplatz",
+      "subtitle": "Welche Ordner sind gewachsen?",
+      "description": "Warum belegt das Videoprojekt plötzlich mehr Speicherplatz? Vergleiche zwei Scans und gehe dem Zuwachs bis in die Unterordner nach. So siehst du etwa, ob der Rendercache gewachsen ist.\n\nKostenlos kannst du jeweils einen Ordner scannen, einen Scan als Referenz speichern und spätere Scans damit vergleichen. Filtere nach Typ oder Größe und zeige Dateien im Finder an. Fehlt der Zugriff auf einen Ordner, wird er separat aufgeführt und die Nettoänderung bleibt offen. Die logische Größe sagt nichts darüber aus, wie viel Platz sich freigeben lässt. DiskSprout löscht keine Dateien.\n\nMit dem einmaligen Kauf von Pro kannst du mehrere Ordner scannen, weitere Scans speichern, Trends ansehen, Filter wiederverwenden und CSV-Berichte exportieren. Scans bleiben auf diesem Mac. Ausgewählte Einstellungen und Filter lassen sich über iCloud synchronisieren.",
+      "example": "80 GB Rohmaterial, seit Wochen unverändert. Der Rendercache wächst von 2 auf 7 GB. Mit zwei Scans siehst du den Unterschied.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Wähle denselben Ordner auf dem ursprünglichen Laufwerk und verwende dieselben Scanregeln. Verbinde das Laufwerk bei Bedarf erneut. Lade reine Cloud-Dateien im Finder. Stelle Pro mit dem Apple Account wieder her, mit dem du den Kauf getätigt hast.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Bitte die Versionen der App und von macOS angeben und den letzten Schritt vor dem Fehler beschreiben. Erfundenes Beispiel verwenden und private Dateien, Namen, Pfade und Kontodaten weglassen.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>DiskSprout liest ausgewählte Ordner. Scans und optional gesicherte Zugriffsrechte bleiben auf diesem Mac. Auf Wunsch synchronisiert iCloud Filter samt Namen und Bedingungen, Gruppierung, Berichtseinstellungen und Aufbewahrungsregeln. Berichte enthalten relative Pfade nur mit deiner Zustimmung. Ein Cloud-Ziel kann den Bericht hochladen. Käufe im App Store wickelt Apple ab.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten. Lokale Daten lassen sich auf dem Mac verwalten, synchronisierte Daten über die App oder die iCloud-Einstellungen. Separat gesicherte Dateien bleiben am gewählten Ort, bis sie verschoben oder gelöscht werden.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "DiskSprout：ディスク容量分析",
+      "subtitle": "前回より容量が増えたフォルダを探す",
+      "description": "動画を書き出したあと、どのフォルダが大きくなったのでしょうか。2回のスキャン結果を比べると、容量が増えた順にフォルダが並びます。サブフォルダを開いて、増えた分の内訳も確認できます。\n\n無料でフォルダを1つずつスキャンし、保存した比較元1件と新しい結果を何度でも比較できます。種類やサイズでファイルを絞り込み、Finderで場所を確認できます。読み取れない項目は別に表示し、全体の増減は算出しません。論理サイズは解放できる容量とは異なります。ファイルは削除しません。\n\n買い切りのProでは、複数フォルダのスキャン、複数の履歴の保存、推移の確認、フィルタの再利用、CSVレポートの書き出しができます。スキャン結果はこのMacに保存されます。一部の設定と保存したフィルタは、必要に応じてiCloudで同期できます。",
+      "example": "素材は80 GBのまま。レンダーキャッシュは2 GBから7 GBに。前回と比べれば、どこで5 GB増えたかがわかります。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>元のドライブを接続し、同じフォルダとスキャンルールを選択してください。クラウドにのみあるファイルはFinderでダウンロードしてから再スキャンします。Proを復元するには、購入時のApple Accountを使ってください。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、問題が起きる直前の操作をお知らせください。例には架空のデータをお使いください。個人のファイル、氏名、パス、アカウント情報は送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>選択したフォルダを読み取ります。スキャン結果と保存したアクセス権はこのMacに残ります。同期をオンにした場合のみ、フィルタ名と条件、グループ分け、レポート設定、保存ルールがiCloudに同期されます。相対パスは同意した場合のみレポートに含まれます。クラウド上に保存するとアップロードされる場合があります。App Storeでの購入はAppleが処理します。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。別途保存したファイルは、ご自身で移動または削除するまで保存先に残ります。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "DiskSprout : Espace disque",
+      "subtitle": "Quels dossiers ont grossi ?",
+      "description": "Qu’est-ce qui a pris de la place sur votre disque cette semaine ? Comparez deux analyses d’un même dossier. Les plus fortes hausses apparaissent en premier. Ouvrez un sous-dossier pour en voir le détail.\n\nAnalysez gratuitement un dossier à la fois, gardez une analyse de référence et comparez-la aux suivantes. Filtrez par type ou par taille et retrouvez les fichiers dans le Finder. Si un dossier est inaccessible, il apparaît à part et la variation nette reste indéterminée. La taille logique ne mesure pas l’espace récupérable. DiskSprout ne supprime aucun fichier.\n\nUn seul achat débloque Pro pour analyser plusieurs dossiers, conserver davantage d’instantanés, suivre les tendances, réutiliser les filtres et exporter des rapports CSV. Les analyses restent sur ce Mac. Vous pouvez synchroniser certains réglages et vos filtres via iCloud.",
+      "example": "Vos rushes occupent toujours 80 Go, mais le cache de rendu est passé de 2 à 7 Go. Deux analyses suffisent pour repérer ces 5 Go de plus.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Reconnectez le disque d’origine et sélectionnez le même dossier avec les mêmes règles. Téléchargez dans le Finder les fichiers disponibles uniquement en ligne. Pour restaurer Pro, utilisez le compte Apple ayant servi à l’achat.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Indiquez les versions de l’app et de macOS, puis décrivez ce que vous faisiez au moment du problème. Utilisez un exemple fictif. N’envoyez ni fichiers privés, ni noms, ni chemins d’accès, ni identifiants.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>DiskSprout lit les dossiers choisis. Les analyses et les autorisations mémorisées restent sur ce Mac. Si vous activez iCloud, les noms et critères des filtres, le regroupement, les réglages de rapport et de conservation sont synchronisés. Les chemins relatifs ne figurent dans le rapport qu’avec votre accord. Un dossier cloud peut transférer le rapport. Apple traite les achats sur l’App Store.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud. Les fichiers enregistrés séparément restent à l’emplacement choisi tant que vous ne les déplacez pas ou ne les supprimez pas.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "DiskSprout: Espacio en disco",
+      "subtitle": "¿Qué carpetas han crecido?",
+      "description": "¿Qué ocupa más espacio en el disco que la semana pasada? Compara dos análisis y abre las carpetas que más han crecido para ver dónde se concentran los cambios.\n\nPuedes analizar gratis una carpeta cada vez, guardar un análisis de referencia y compararlo con los siguientes. Filtra por tipo o tamaño y localiza los archivos en el Finder. Las carpetas inaccesibles aparecen aparte y no se calcula el cambio neto. El tamaño lógico no indica cuánto espacio puedes recuperar. DiskSprout no elimina archivos.\n\nCon una sola compra, Pro permite analizar varias carpetas, guardar más instantáneas, consultar tendencias, reutilizar filtros y exportar informes CSV. Los análisis se quedan en este Mac. Puedes sincronizar algunos ajustes y los filtros guardados mediante iCloud.",
+      "example": "Los originales siguen ocupando 80 GB. La caché ha pasado de 2 a 7 GB. Compara dos análisis para encontrar esos 5 GB de más.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Vuelve a conectar la unidad original y elige la misma carpeta con las mismas reglas. Descarga en el Finder los archivos que solo estén en la nube. Restaura Pro con la cuenta de Apple con la que lo compraste.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica qué versiones de la app y de macOS usas y qué estabas haciendo cuando surgió el problema. Usa datos ficticios y omite archivos privados, nombres, rutas y datos de tu cuenta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>DiskSprout lee las carpetas elegidas. Los análisis y permisos guardados se quedan en este Mac. Si activas iCloud, se sincronizan los nombres y criterios de los filtros, la agrupación, los ajustes de informes y las reglas de conservación. Las rutas relativas solo se incluyen con tu permiso. Una carpeta en la nube puede subir el informe. Apple procesa las compras del App Store.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud. Los archivos que guardes por separado permanecerán en su ubicación hasta que los muevas o los elimines.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "DiskSprout: Espaço em disco",
+      "subtitle": "Quais pastas cresceram?",
+      "description": "Seu projeto passou a ocupar mais espaço depois da exportação? Compare duas análises da mesma pasta. Abra as subpastas que mais cresceram para descobrir de onde veio o aumento.\n\nNa versão gratuita, analise uma pasta por vez e salve uma análise como referência para comparar com as próximas. Filtre por tipo ou tamanho e localize os arquivos no Finder. Pastas sem acesso aparecem à parte e a variação líquida fica indisponível. O tamanho lógico não indica quanto espaço pode ser liberado. O DiskSprout não apaga arquivos.\n\nCom uma compra única, o Pro permite analisar várias pastas, salvar mais instantâneos, acompanhar tendências, reutilizar filtros e exportar relatórios CSV. As análises ficam neste Mac. Se quiser, sincronize alguns ajustes e os filtros salvos pelo iCloud.",
+      "example": "Os vídeos originais continuam com 80 GB. Já o cache passou de 2 para 7 GB. Compare as análises e descubra de onde vieram os 5 GB a mais.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Reconecte o disco original e escolha a mesma pasta com as mesmas regras. Baixe no Finder os arquivos que estão apenas na nuvem. Restaure o Pro com a Conta Apple usada na compra.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS e descreva o que estava fazendo quando o problema ocorreu. Use exemplos fictícios. Não envie arquivos pessoais, nomes, caminhos de arquivos nem dados da sua conta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>O DiskSprout lê as pastas escolhidas. As análises e permissões salvas ficam neste Mac. Se você ativar o iCloud, serão sincronizados os nomes e critérios dos filtros, o agrupamento, os ajustes dos relatórios e as regras de retenção. Os caminhos relativos só entram no relatório com a sua permissão. Uma pasta na nuvem pode enviar o relatório. A Apple processa as compras da App Store.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud. Os arquivos que você salvar separadamente ficarão no local escolhido até que você os mova ou apague.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "DiskSprout：磁碟空間分析",
+      "subtitle": "比較兩次掃描，找出變大的檔案夾",
+      "description": "影片輸出後，磁碟空間怎麼又少了？比較同一個檔案夾的兩次掃描結果，容量增加最多的項目會排在最前面。打開子檔案夾，還能逐層查看增加的容量來自哪裡。\n\n免費版一次可掃描一個檔案夾，儲存一份比較基準，日後可重複比對。依類型或大小過濾檔案，也能在 Finder 中顯示檔案位置。無法讀取的項目會另外列出，這時不會計算淨變化量。邏輯大小不代表可釋出的空間。DiskSprout 不會刪除檔案。\n\n一次購買 Pro，即可掃描多個檔案夾、保留多份快照、查看趨勢、重複使用過濾條件及輸出 CSV 報告。掃描結果留在這部 Mac。你可以選擇透過 iCloud 同步部分設定和已儲存的過濾條件。",
+      "example": "原始素材仍是 80 GB，算圖快取卻從 2 GB 增加到 7 GB。比較兩次掃描結果，找出多占了 5 GB 的子檔案夾。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>重新連接原來的磁碟，選擇相同的檔案夾和掃描規則。請先在 Finder 下載僅存於雲端的檔案，再重新掃描。請使用購買時的 Apple 帳號回復 Pro。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 的版本，並說明問題發生前的操作步驟。舉例時請使用虛構資料，請勿寄送私人檔案、姓名、路徑或帳號資訊。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>DiskSprout 會讀取你選擇的檔案夾。掃描結果及已儲存的存取權留在這部 Mac。開啟 iCloud 同步後，只會同步過濾條件及其名稱、分組、報告設定和保留規則。只有經你同意才會在報告中包含相對路徑。將報告存到雲端檔案夾可能會上傳報告。App Store 購買由 Apple 處理。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。另存的檔案會留在原先選擇的位置，直到你移動或刪除為止。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "DiskSprout: 디스크 공간 분석",
+      "subtitle": "용량이 늘어난 폴더 찾기",
+      "description": "영상을 내보낸 뒤 디스크 공간이 줄었다면 같은 폴더를 다시 스캔해 보세요. 이전 결과와 비교하면 용량이 많이 늘어난 폴더부터 표시됩니다. 하위 폴더를 열어 어디에서 얼마나 늘었는지 확인할 수 있습니다.\n\n무료로 한 번에 폴더 하나를 스캔하고 결과 하나를 기준으로 저장해 여러 번 비교할 수 있습니다. 파일 유형이나 크기로 필터링하고 Finder에서 위치를 확인하세요. 읽을 수 없는 항목은 따로 표시하며 이 경우 전체 변화량은 계산하지 않습니다. 논리적 크기와 확보할 수 있는 공간은 다릅니다. DiskSprout은 파일을 삭제하지 않습니다.\n\nPro를 한 번 구입하면 여러 폴더를 스캔하고 스냅샷을 추가로 저장할 수 있습니다. 추세 확인, 필터 재사용, CSV 보고서 내보내기도 지원합니다. 스캔 결과는 이 Mac에만 저장됩니다. 원하는 경우 일부 설정과 저장한 필터를 iCloud로 동기화할 수 있습니다.",
+      "example": "원본 영상은 그대로 80GB인데 렌더링 캐시는 2GB에서 7GB로 늘었습니다. 두 스캔을 비교하면 어디에서 5GB가 늘었는지 알 수 있습니다.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>원래 드라이브를 다시 연결하고 같은 폴더와 스캔 규칙을 선택하세요. 클라우드에만 있는 파일은 Finder에서 먼저 다운로드하세요. Pro를 복원하려면 구입할 때 사용한 Apple 계정을 사용하세요.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>앱과 macOS 버전, 문제가 발생하기 직전에 수행한 작업을 알려 주세요. 예시에는 가상 데이터를 사용하고 개인 파일, 이름, 경로, 계정 정보는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>DiskSprout은 선택한 폴더를 읽습니다. 스캔과 저장한 접근 권한은 이 Mac에 남습니다. iCloud 동기화를 켜면 필터 이름과 조건, 그룹 설정, 보고서 설정, 보관 규칙만 동기화됩니다. 상대 경로는 동의한 경우에만 보고서에 포함됩니다. 클라우드 폴더에 저장하면 보고서가 업로드될 수 있습니다. App Store 구입은 Apple이 처리합니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다. 별도로 저장한 파일은 직접 옮기거나 삭제할 때까지 지정한 위치에 남아 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=DiskSprout%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

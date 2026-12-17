@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tablattice",
+    "name": "Tablattice",
+    "title": "Export web tables to CSV",
+    "description": "Capture a table or repeating list from the current webpage, clean the rows in a workbench, and download CSV for Excel. Tablattice processes the selection locally.",
+    "guide": "csv-leading-zeros",
+    "topic": "Keep leading zeros and long IDs when opening a CSV"
+  },
+  {
+    "id": "guiderivet",
+    "name": "GuideRivet",
+    "title": "Record step-by-step SOP guides",
+    "description": "Record browser steps with screenshots, edit and redact the guide locally, and export PDF, HTML, or Markdown for training and handoffs.",
+    "guide": "missing-step-screenshot",
+    "topic": "Why is a screenshot missing from my browser recording?"
+  },
+  {
+    "id": "fieldstencil",
+    "name": "FieldStencil",
+    "title": "Fill QA forms with test data",
+    "description": "Fill web forms with local sample data and reusable field rules for QA. Supports common inputs, open Shadow DOM and same-origin frames.",
+    "guide": "debug-custom-form-fields",
+    "topic": "Why does autofill skip a custom form field?"
+  }
+]

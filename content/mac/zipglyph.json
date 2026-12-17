@@ -1,0 +1,133 @@
+{
+  "name": "ZipGlyph",
+  "locales": {
+    "en-US": {
+      "title": "ZipGlyph: Fix ZIP Filenames",
+      "subtitle": "Preview names before unzipping",
+      "description": "Do filenames look wrong when you open a ZIP? Preview another encoding for the whole archive or just one file. Check the final names side by side before you extract anything. Names you edit by hand stay as you typed them.\n\nResolve duplicates, decide which Mac metadata to keep and save a new UTF-8 ZIP or extract to a new folder. ZipGlyph reads the result back on this Mac. You can also package a folder, including empty folders.\n\nFree for one ZIP at a time with up to 100 entries and 100 MiB uncompressed. A one-time Pro purchase adds larger jobs, queues, reusable rules, delivery checks and detailed reports. Preview and safety warnings remain free. Supports unencrypted ZIP32 using Store or Deflate.",
+      "example": "Try the built-in ZIP to compare Japanese, Korean and Chinese names. Rename one duplicate and see what will be written before saving.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Select a name shown as bytes and choose Compare Encodings. Pick the legible version. Apply it to that item or set the default for names without an encoding. Manually edited names stay put. Resolve conflicts before saving. If names differ on another computer, compare the name map and the recipient’s extraction tool. Restore Purchases is in Settings › ZipGlyph Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>Include the app version, macOS version and what you were doing when the problem occurred. Use made-up examples. Leave out private files, names, paths and account details.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>Files and name maps are processed locally. If you turn on iCloud, the target, preferred encodings and named templates sync to your private database. ZIP contents, filenames, paths and saved locations are excluded. Apple handles purchases. There are no ads or third-party analytics.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies. Manage local data on your Mac and synced data through the app or iCloud settings. Files you save separately stay where you put them until you move or delete them.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "ZipGlyph: ZIP-Namen reparieren",
+      "subtitle": "Dateinamen vorab prüfen",
+      "description": "Umlaute oder japanische Zeichen im ZIP sind kaum zu lesen? Wähle die passende Zeichenkodierung direkt am Dateinamen. Du siehst sofort, wie die Datei nach dem Entpacken heißt. Eigene Korrekturen bleiben beim Wechsel der Kodierung erhalten.\n\nLöse Namenskonflikte, wähle die Mac-Metadaten und sichere eine neue ZIP-Datei mit UTF-8-Namen. Alternativ kannst du den Inhalt in einen neuen Ordner entpacken. ZipGlyph prüft die Kopie auf diesem Mac. Beim Erstellen einer ZIP-Datei bleiben auch leere Unterordner erhalten.\n\nKostenlos für jeweils ein ZIP mit bis zu 100 Einträgen und 100 MiB entpackter Größe. Pro ist ein Einmalkauf für größere Aufträge, Warteschlangen, Vorlagen, Versandprüfungen und Detailberichte. Vorschau und Warnungen bleiben kostenlos. Für unverschlüsselte ZIP32-Dateien mit Store oder Deflate.",
+      "example": "Prüfe vor dem Entpacken, ob zwei Namen auf denselben Pfad verweisen. Benenne einen Eintrag um und behalte beide Dateien.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Markiere einen als Bytefolge angezeigten Namen und wähle „Kodierungen vergleichen“. Übernimm die lesbare Variante für den Eintrag oder lege die Kodierung als Standard fest. Eigene Namen bleiben erhalten. Löse Konflikte vor dem Sichern. Prüfe bei Abweichungen die Namensliste und das Entpackprogramm des Empfängers. Käufe kannst du unter Einstellungen › ZipGlyph Pro wiederherstellen.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Bitte die Versionen der App und von macOS angeben und den letzten Schritt vor dem Fehler beschreiben. Erfundenes Beispiel verwenden und private Dateien, Namen, Pfade und Kontodaten weglassen.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>Dateien und Namenslisten werden lokal verarbeitet. Auf Wunsch synchronisiert iCloud Zielplattform, Kodierungen und benannte Vorlagen in deiner privaten Datenbank. Dateinamen, Inhalte, Pfade und gespeicherte Orte sind ausgenommen. Apple wickelt Käufe ab. Keine Werbung oder Analyse durch Dritte.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten. Lokale Daten lassen sich auf dem Mac verwalten, synchronisierte Daten über die App oder die iCloud-Einstellungen. Separat gesicherte Dateien bleiben am gewählten Ort, bis sie verschoben oder gelöscht werden.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "ZipGlyph：ZIPの文字化け修復",
+      "subtitle": "解凍前にファイル名と重複を確認",
+      "description": "ZIPを解凍すると、ファイル名が文字化けすることがあります。ZipGlyphなら、保存前に文字コードを切り替えて、元のバイト列と読み取った名前を見比べられます。手入力した名前はそのまま残ります。\n\n同名のファイルは片方の名前を変更できます。Macのメタデータを選んで、ファイル名をUTF-8で記録した新しいZIPに保存するか、新規フォルダに展開できます。保存後はこのMacで内容を照合します。空のフォルダも含めてZIPを作成できます。\n\n1回につき1つのZIP、100項目以内かつ展開後の合計が100 MiB以内なら無料です。買い切りのProでは大きなZIP、複数のZIPの一括処理、テンプレート、送付前の検査、詳細レポートを利用できます。プレビューと危険な項目の警告は無料です。暗号化されていないZIP32（無圧縮またはDeflate）に対応します。",
+      "example": "ZIPを展開する前に、中のファイル名をプレビュー。日本語と韓国語が混在する場合は、文字化けした項目だけ文字コードを切り替えられます。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>名前がバイト列で表示されている項目を選び、「文字コードを比較」を開きます。正しく読める文字コードを選び、その項目に適用するか既定に設定します。手入力した名前は残ります。重複を解消してから保存してください。受取先で名前が違う場合は、名前の対応表と解凍に使ったアプリを確認します。購入は「設定」＞「ZipGlyph Pro」で復元できます。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、問題が起きる直前の操作をお知らせください。例には架空のデータをお使いください。個人のファイル、氏名、パス、アカウント情報は送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>ファイルと名前の対応表はMac内で処理します。iCloudを有効にした場合のみ、送付先の種類、文字コードの設定、テンプレートとその名前を非公開データベースに同期します。ZIPの中身、ファイル名、パス、記憶した場所は同期しません。購入処理はAppleが行います。広告や第三者のアクセス解析はありません。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。別途保存したファイルは、ご自身で移動または削除するまで保存先に残ります。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "ZipGlyph : fichiers ZIP",
+      "subtitle": "Corriger les noms illisibles",
+      "description": "Dans un ZIP, des symboles remplacent les accents ou les caractères japonais ? Essayez un autre encodage pour le fichier concerné. Vous voyez le nom qui sera enregistré et vous conservez vos corrections si vous changez l’encodage par défaut.\n\nRenommez les doublons et choisissez les métadonnées du Mac à conserver. Enregistrez un nouveau ZIP avec des noms UTF-8 ou extrayez les fichiers dans un nouveau dossier. ZipGlyph vérifie la copie sur ce Mac. Les dossiers vides sont conservés.\n\nTraitez gratuitement un ZIP à la fois, jusqu’à 100 éléments et 100 MiB après extraction. L’achat unique de Pro ajoute les grands ZIP, les files d’attente, les modèles, les contrôles avant envoi et les rapports détaillés. Aperçu et alertes restent gratuits. ZIP32 sans chiffrement, sans compression ou avec Deflate.",
+      "example": "Un même nom apparaît deux fois après décodage ? Renommez un seul fichier, puis vérifiez les deux chemins avant d’enregistrer.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Sélectionnez un nom affiché en octets et cliquez sur « Comparer les encodages ». Choisissez la version lisible pour cet élément ou définissez l’encodage par défaut. Vos corrections restent en place. Résolvez les conflits avant d’enregistrer. Si les noms changent à l’arrivée, vérifiez le tableau de correspondance et l’utilitaire d’extraction. Restaurez vos achats dans Réglages › ZipGlyph Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Indiquez les versions de l’app et de macOS, puis décrivez ce que vous faisiez au moment du problème. Utilisez un exemple fictif. N’envoyez ni fichiers privés, ni noms, ni chemins d’accès, ni identifiants.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>Les fichiers et les correspondances sont traités sur le Mac. Si vous activez iCloud, la cible, les encodages et les modèles avec leurs noms sont synchronisés dans votre base privée. Le contenu, les noms de fichiers, les chemins et les emplacements mémorisés restent exclus. Apple gère les achats. Aucune publicité ni analyse tierce.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud. Les fichiers enregistrés séparément restent à l’emplacement choisi tant que vous ne les déplacez pas ou ne les supprimez pas.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "ZipGlyph: archivos ZIP",
+      "subtitle": "Corrige nombres ilegibles",
+      "description": "¿Hay nombres ilegibles dentro de un ZIP? Prueba otra codificación en el archivo afectado. Verás cómo se llamará al extraerlo. Si cambias la codificación predeterminada, se conservan los nombres que hayas escrito.\n\nResuelve los nombres repetidos y decide qué metadatos del Mac conservar. Guarda un ZIP nuevo con nombres UTF-8 o extrae los archivos en otra carpeta. ZipGlyph comprueba la copia en este Mac. También puedes crear un ZIP que incluya las carpetas vacías.\n\nGratis para un ZIP a la vez, con hasta 100 elementos y 100 MiB tras la extracción. La compra única de Pro permite procesar ZIP más grandes, usar colas y plantillas, revisar envíos y guardar informes detallados. La vista previa y los avisos son gratuitos. Para ZIP32 sin cifrar con Store o Deflate.",
+      "example": "Antes de compartir un ZIP, comprueba si dos archivos acabarían con el mismo nombre. Cambia uno y revisa el resultado.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Selecciona un nombre que se muestre en bytes y pulsa «Comparar codificaciones». Elige la versión legible para ese elemento o usa esa codificación de forma predeterminada. Se conservan tus cambios manuales. Resuelve los conflictos antes de guardar. Si los nombres llegan cambiados, revisa la tabla de nombres y el programa de extracción. Puedes restaurar las compras en Ajustes › ZipGlyph Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica qué versiones de la app y de macOS usas y qué estabas haciendo cuando surgió el problema. Usa datos ficticios y omite archivos privados, nombres, rutas y datos de tu cuenta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>Los archivos y la tabla de nombres se procesan en el Mac. Si activas iCloud, se sincronizan el destino, las codificaciones y las plantillas con sus nombres en tu base de datos privada. Se excluyen el contenido, los nombres de archivo, las rutas y las ubicaciones guardadas. Apple gestiona las compras. Sin publicidad ni análisis de terceros.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud. Los archivos que guardes por separado permanecerán en su ubicación hasta que los muevas o los elimines.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "ZipGlyph: arquivos ZIP",
+      "subtitle": "Corrija nomes ilegíveis",
+      "description": "Os nomes dos arquivos ficaram ilegíveis no ZIP? Teste outra codificação só no item afetado e veja como o nome vai ficar. Se mudar a codificação padrão, o ZipGlyph mantém os nomes que você editou.\n\nResolva nomes repetidos e escolha quais metadados do Mac manter. Salve um novo ZIP com nomes em UTF-8 ou extraia em uma pasta nova. O ZipGlyph confere a cópia neste Mac. Também cria arquivos ZIP com pastas vazias.\n\nGrátis para um ZIP por vez, com até 100 itens e 100 MiB após a extração. A compra única do Pro libera ZIPs maiores, filas, modelos, revisão de envios e relatórios detalhados. A prévia e os avisos continuam gratuitos. Para ZIP32 sem criptografia com Store ou Deflate.",
+      "example": "Confira os nomes antes de descompactar. Se dois arquivos tiverem o mesmo nome, renomeie um deles e verifique os caminhos.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Selecione um nome exibido em bytes e clique em “Comparar codificações”. Use a opção legível nesse item ou defina a codificação como padrão. Os nomes editados são mantidos. Resolva os conflitos antes de salvar. Se o destinatário vir outros nomes, confira a tabela e o programa usado para descompactar. Restaure as compras em Ajustes › ZipGlyph Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS e descreva o que estava fazendo quando o problema ocorreu. Use exemplos fictícios. Não envie arquivos pessoais, nomes, caminhos de arquivos nem dados da sua conta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>Os arquivos e a tabela de nomes são processados no Mac. Se você ativar o iCloud, o destino, as codificações e os modelos com seus nomes serão sincronizados no seu banco privado. Conteúdo, nomes de arquivos, caminhos e locais salvos ficam de fora. A Apple processa as compras. Sem anúncios nem análise de terceiros.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud. Os arquivos que você salvar separadamente ficarão no local escolhido até que você os mova ou apague.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "ZipGlyph：ZIP 檔名亂碼修復",
+      "subtitle": "解壓縮前先預覽，找出同名檔案",
+      "description": "收到 ZIP 卻看不懂檔名？並排比對原始位元組、解碼結果和輸出路徑。你可以逐項選擇編碼。切換預設編碼時，手動修改的名稱仍會保留。\n\n為同名檔案重新命名，並選擇要保留的 Mac 後設資料。另存新 ZIP 時，檔名會使用 UTF-8。也可以解壓縮到新檔案夾，完成後在這部 Mac 上核對內容。從檔案夾製作 ZIP 時，空檔案夾也會保留。\n\n一次處理一個 ZIP，最多 100 個項目且解壓縮後合計不超過 100 MiB，即可免費使用。一次買斷 Pro 即可處理較大的 ZIP、使用批次佇列、套用範本、執行交付檢查及儲存詳細報告。預覽與風險警告維持免費。支援未加密且使用 Store 或 Deflate 的 ZIP32。",
+      "example": "用內建範例試試看。日文、韓文和繁體中文檔名可以分別選用不同編碼，儲存前就能確認哪些檔案會同名。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>選取以位元組顯示的檔名，按一下「比較編碼」。找到正確的檔名後，可只套用至該項目，也可以設為預設編碼。手動修改的檔名會保留。請先處理同名檔案再儲存。若收件人看到的檔名不同，請比對檔名對照表，並確認對方使用的解壓縮工具。前往「設定」中的「ZipGlyph Pro」即可回復購買項目。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 的版本，並說明問題發生前的操作步驟。舉例時請使用虛構資料，請勿寄送私人檔案、姓名、路徑或帳號資訊。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>檔案與檔名對照表都在 Mac 上處理。開啟 iCloud 後，只會將目標平台、編碼偏好設定、範本與範本名稱同步至私人資料庫。ZIP 內容、檔名、路徑及記住的位置都不會同步。購買由 Apple 處理。沒有廣告或第三方分析。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。另存的檔案會留在原先選擇的位置，直到你移動或刪除為止。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "ZipGlyph: ZIP 한글 파일명 깨짐 수정",
+      "subtitle": "압축 해제 전에 중복 이름 확인",
+      "description": "ZIP 안의 한글 파일명이 깨져 보이나요? 해당 항목의 인코딩만 바꿔 저장될 이름을 미리 확인하세요. 기본 인코딩을 바꿔도 직접 입력한 이름은 그대로 유지됩니다.\n\n중복된 이름을 바꾸고 유지할 Mac 메타데이터를 선택하세요. 이름을 UTF-8로 기록한 새 ZIP을 저장하거나 새 폴더에 압축을 풀 수 있습니다. 저장한 내용은 이 Mac에서 확인합니다. 빈 폴더를 포함한 ZIP도 만들 수 있습니다.\n\n한 번에 ZIP 한 개, 최대 100개 항목, 압축 해제 후 총 100 MiB까지 무료입니다. Pro를 한 번 구입하면 더 큰 ZIP, 일괄 작업, 템플릿, 전달 전 검사와 상세 보고서를 이용할 수 있습니다. 미리보기와 위험 경고는 무료입니다. 암호화되지 않은 Store 또는 Deflate 방식의 ZIP32를 지원합니다.",
+      "example": "한글과 일본어가 섞인 ZIP을 예제로 확인해 보세요. 항목별로 인코딩을 고르고 같은 이름이 생기면 하나만 바꿀 수 있습니다.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>이름이 바이트로 표시된 항목을 선택하고 ‘인코딩 비교’를 누르세요. 이름이 제대로 보이는 인코딩을 해당 항목에 적용하거나 기본값으로 설정하세요. 직접 입력한 이름은 유지됩니다. 중복을 해결한 뒤 저장하세요. 상대방에게 다른 이름이 보이면 이름 대응표와 압축을 푼 앱을 확인하세요. 구입 내역은 설정 › ZipGlyph Pro에서 복원할 수 있습니다.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>앱과 macOS 버전, 문제가 발생하기 직전에 수행한 작업을 알려 주세요. 예시에는 가상 데이터를 사용하고 개인 파일, 이름, 경로, 계정 정보는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>파일과 이름 대응표는 Mac에서 처리됩니다. iCloud를 켜면 대상 플랫폼, 인코딩 설정 및 이름을 포함한 템플릿이 비공개 데이터베이스에 동기화됩니다. ZIP 내용, 파일 이름, 경로와 저장된 위치는 제외됩니다. 구입은 Apple에서 처리합니다. 광고나 타사 분석 도구는 없습니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다. 별도로 저장한 파일은 직접 옮기거나 삭제할 때까지 지정한 위치에 남아 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=ZipGlyph%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

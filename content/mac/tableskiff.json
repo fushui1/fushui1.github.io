@@ -1,0 +1,133 @@
+{
+  "name": "TableSkiff",
+  "locales": {
+    "en-US": {
+      "title": "TableSkiff: MDB & ACCDB Viewer",
+      "subtitle": "Check tables and export CSV",
+      "description": "Open a supported MDB or ACCDB file on your Mac without changing it. Browse the tables and see which fields you can export to CSV.\n\nPreview and export up to 50 rows per table for free. Check every row before you buy. If an attachment appears beyond the preview, TableSkiff shows the first affected row and how many rows contain attachments in that field. You choose which fields to leave out.\n\nA one-time Pro purchase lets you browse all rows, export one or more full tables and save field descriptions and verification reports. CSV output distinguishes NULL from empty text.\n\nSupports selected Jet 4 and ACE 12, 14 and 16 files. Password-protected databases, queries and linked tables aren’t supported. Attachments and binary fields can’t be exported to CSV.",
+      "example": "A table can look fine in the first 50 rows and still contain an attachment in row 52. Check every row for free before choosing which fields to export.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Open a downloaded Jet 4 MDB or ACE 12, 14 or 16 ACCDB file. If CSV export is unavailable, run Check All Rows and review the affected fields. Deselect Photo in the sample and check again. Keep the original intact. For long identifiers, import CSV columns as text. Restore a previous purchase in Settings → Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>For support, include the app and macOS versions, the file format and the step that failed. Remove personal details. Do not send the database, passwords or records.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>TableSkiff reads databases locally. No advertising, tracking or developer analytics. The most recent file name and optional permission stay on this Mac. If you turn on sync, your private iCloud database stores the delimiter, BOM choice, date and decimal format, NULL marker and naming template. The marker may contain text you enter. Pause sync or remove the iCloud copy in Settings. Clearing local data does not delete your files. An output folder you choose may sync through a separate service. Apple handles purchases and restores.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies. Manage local data on your Mac and synced data through the app or iCloud settings. Files you save separately stay where you put them until you move or delete them.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "TableSkiff: MDB & ACCDB öffnen",
+      "subtitle": "Tabellen prüfen, CSV speichern",
+      "description": "Öffne unterstützte MDB- und ACCDB-Dateien auf dem Mac im Lesemodus. Prüfe vor dem CSV-Export, welche Felder sich übernehmen lassen.\n\nPro Tabelle kannst du die ersten 50 Zeilen kostenlos ansehen und als CSV-Vorschau exportieren. Die Prüfung aller Zeilen ist ebenfalls kostenlos. Bei Anlagen siehst du die erste betroffene Zeile und kannst das Feld abwählen. NULL und leerer Text bleiben unterscheidbar.\n\nMit dem einmaligen Kauf von Pro kannst du alle Zeilen ansehen, ganze Tabellen einzeln oder zusammen exportieren sowie Feldbeschreibungen und Prüfberichte speichern. Geschützte Dateien und einige ältere Formate werden nicht unterstützt. Anlagen und Binärdaten lassen sich nicht als CSV ausgeben.\n\nUnterstützt werden ausgewählte Dateien mit Jet 4 sowie ACE 12, 14 und 16.",
+      "example": "Fehlt eine Anlage in der Vorschau? Prüfe vor dem Export alle Zeilen kostenlos. Du entscheidest, welche Felder in die CSV-Datei kommen.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Eine lokal verfügbare MDB-Datei (Jet 4) oder ACCDB-Datei (ACE 12, 14 oder 16) öffnen. Bei gesperrtem CSV-Export alle Zeilen prüfen und die betroffenen Felder ansehen. Im Beispiel Photo abwählen und erneut prüfen. Das Original aufbewahren. Lange Kennungen als Text importieren. Frühere Käufe unter Einstellungen → Pro wiederherstellen.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Für Support App- und macOS-Version, Dateiformat und den fehlgeschlagenen Schritt angeben. Persönliche Angaben entfernen. Keine Datenbanken, Passwörter oder Datensätze senden.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>TableSkiff liest Datenbanken lokal. Keine Werbung, kein Tracking und keine Nutzungsanalyse durch den Entwickler. Der letzte Dateiname und eine optionale Zugriffsberechtigung bleiben auf diesem Mac. Bei aktivierter Synchronisierung speichert die private iCloud-Datenbank Trennzeichen, BOM-Einstellung, Datums- und Dezimalformat, NULL-Kennung und Namensvorlage. Die Kennung kann eigenen Text enthalten. In den Einstellungen lässt sich die Synchronisierung pausieren oder die iCloud-Kopie löschen. Beim Löschen lokaler App-Daten bleiben eigene Dateien erhalten. Ein gewählter Zielordner kann separat synchronisiert werden. Apple wickelt Käufe und Wiederherstellungen ab.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten. Lokale Daten lassen sich auf dem Mac verwalten, synchronisierte Daten über die App oder die iCloud-Einstellungen. Separat gesicherte Dateien bleiben am gewählten Ort, bis sie verschoben oder gelöscht werden.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "TableSkiff：MDB・ACCDBビューア",
+      "subtitle": "テーブルを確認してCSVに書き出し",
+      "description": "Macで対応するMDB・ACCDBファイルを読み取り専用で開き、CSVに書き出せる列を確認できます。\n\n各テーブルの先頭50行は無料で閲覧でき、サンプルとして保存できます。購入前に全行をチェックし、最初に添付ファイルが見つかった行を確認して書き出す列を選べます。NULLと空文字列は区別して出力できます。\n\n買い切りのProでは全行を閲覧でき、複数のテーブルをまとめて書き出せます。フィールドの説明と照合レポートも保存できます。パスワードで保護されたファイルと一部の旧形式には対応していません。添付ファイルとバイナリデータはCSVに書き出せません。\n\n対応形式はJet 4とACE 12、14、16の一部です。",
+      "example": "先頭50行に添付ファイルがなくても、テーブル全体を無料でチェックできます。該当する行を確認してから、CSVに書き出す列を選べます。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>ダウンロード済みのMDB（Jet 4）またはACCDB（ACE 12、14、16）を開きます。CSVに書き出せない場合は、すべての行を確認して対象のフィールドを調べます。サンプルではPhotoの選択を外して再確認してください。元のファイルは保管し、桁数の多いIDはテキストとして読み込んでください。購入の復元は「設定」→「Pro」で行えます。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>お問い合わせの際はアプリとmacOSのバージョン、ファイル形式、問題が起きた手順をお知らせください。個人情報を除き、データベース、パスワード、レコードは送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>TableSkiffはデータベースをMac上で読み取ります。広告、トラッキング、開発者による利用状況の分析はありません。直近のファイル名と任意で保存したアクセス権はこのMacにのみ保持します。同期をオンにすると、区切り文字、BOMの有無、日付と小数の形式、NULL記号、命名テンプレートが非公開のiCloudデータベースに保存されます。NULL記号には入力した文字列が含まれることがあります。「設定」で同期の停止やiCloudのコピーの削除ができます。ローカルデータを消去しても、元のファイルや書き出したファイルは残ります。保存先のフォルダが別のサービスで同期される場合があります。購入と復元はAppleが処理します。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。別途保存したファイルは、ご自身で移動または削除するまで保存先に残ります。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "TableSkiff : lire MDB et ACCDB",
+      "subtitle": "Exporter les tables en CSV",
+      "description": "Ouvrez un fichier MDB ou ACCDB compatible en lecture seule sur votre Mac. Repérez les champs à conserver dans le fichier CSV.\n\nConsultez et exportez gratuitement les 50 premières lignes de chaque table à titre d’échantillon. Vérifiez toutes les lignes avant l’achat. Si une pièce jointe est détectée, retrouvez la première ligne concernée et décochez le champ. Une valeur NULL se distingue d’un texte vide.\n\nL’achat unique de Pro permet de parcourir toutes les lignes, d’exporter une ou plusieurs tables entières et d’enregistrer les descriptions des champs et les rapports de vérification. Les fichiers protégés et certains anciens formats ne sont pas pris en charge. Les pièces jointes et les données binaires ne s’exportent pas en CSV.\n\nLa compatibilité couvre certains fichiers Jet 4 et ACE 12, 14 et 16.",
+      "example": "Une pièce jointe peut se trouver après la 50ᵉ ligne. Vérifiez gratuitement toute la table avant de choisir les champs à exporter.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Ouvrez un fichier MDB (Jet 4) ou ACCDB (ACE 12, 14 ou 16) déjà téléchargé. Si l’export CSV est bloqué, vérifiez toutes les lignes et examinez les champs concernés. Dans l’exemple, décochez Photo puis relancez la vérification. Conservez l’original. Importez les identifiants longs sous forme de texte. Restaurez vos achats dans Réglages → Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Précisez les versions de l’app et de macOS, le format du fichier et l’étape concernée. Retirez toute information personnelle. N’envoyez ni base de données, ni mot de passe, ni enregistrement.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>TableSkiff lit les bases sur votre Mac. Aucune publicité, aucun suivi ni analyse d’utilisation par le développeur. Le dernier nom de fichier et l’autorisation d’accès facultative restent sur ce Mac. Si vous activez la synchronisation, votre base iCloud privée conserve le séparateur, l’option BOM, les formats de date et de décimales, le marqueur NULL et le modèle de nom. Le marqueur peut contenir du texte que vous saisissez. Les réglages permettent d’interrompre la synchronisation ou de supprimer la copie iCloud. Effacer les données locales ne supprime pas vos fichiers. Un autre service peut synchroniser le dossier de destination choisi. Apple traite les achats et leur restauration.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud. Les fichiers enregistrés séparément restent à l’emplacement choisi tant que vous ne les déplacez pas ou ne les supprimez pas.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "TableSkiff: visor MDB y ACCDB",
+      "subtitle": "Revisa tablas y exporta a CSV",
+      "description": "Abre archivos MDB y ACCDB compatibles en el Mac en modo de solo lectura. Comprueba qué campos se pueden exportar a CSV.\n\nPuedes consultar y exportar gratis una muestra de las primeras 50 filas de cada tabla. Revisa todas las filas antes de comprar. Si hay datos adjuntos, localiza la primera fila afectada y elige las columnas que quieras conservar. Los valores NULL se distinguen del texto vacío.\n\nCon la compra única de Pro puedes ver todas las filas, exportar una o varias tablas completas y guardar descripciones de campos e informes de verificación. No se admiten archivos protegidos ni algunos formatos antiguos. Los adjuntos y los datos binarios no se pueden exportar a CSV.\n\nSe admiten determinados archivos Jet 4 y ACE 12, 14 y 16.",
+      "example": "Comprueba gratis todas las filas, incluso las que quedan fuera de la muestra. Si hay adjuntos, elige qué campos conservar en el CSV.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Abre un archivo MDB (Jet 4) o ACCDB (ACE 12, 14 o 16) ya descargado. Si no puedes exportar a CSV, revisa todas las filas y consulta los campos afectados. En el ejemplo, desmarca Photo y vuelve a comprobar los datos. Conserva el original. Importa los identificadores largos como texto. Restaura tus compras en Ajustes → Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica las versiones de la app y de macOS, el formato del archivo y el paso en el que se produjo el error. Quita los datos personales. No envíes bases de datos, contraseñas ni registros.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>TableSkiff lee las bases de datos en tu Mac. No hay anuncios, rastreo ni análisis de uso del desarrollador. El último nombre de archivo y el permiso de acceso opcional permanecen en este Mac. Si activas la sincronización, tu base privada de iCloud guarda el delimitador, la opción de BOM, los formatos de fecha y decimales, el marcador NULL y la plantilla de nombres. El marcador puede contener texto que introduzcas. En Ajustes puedes detener la sincronización o eliminar la copia de iCloud. Al borrar los datos locales se conservan tus archivos. Otro servicio puede sincronizar la carpeta de destino elegida. Apple gestiona las compras y su restauración.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud. Los archivos que guardes por separado permanecerán en su ubicación hasta que los muevas o los elimines.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "TableSkiff: abrir MDB e ACCDB",
+      "subtitle": "Confira tabelas e exporte CSV",
+      "description": "Abra arquivos MDB e ACCDB compatíveis no Mac em modo somente leitura. Confira quais campos podem ser exportados para CSV.\n\nVeja e exporte gratuitamente uma amostra das primeiras 50 linhas de cada tabela. Antes de comprar, verifique todas as linhas. Se houver anexos, localize a primeira linha afetada e escolha quais colunas manter. Valores NULL e texto vazio são diferenciados.\n\nA compra única do Pro permite ver todas as linhas, exportar uma ou mais tabelas inteiras e salvar descrições de campos e relatórios de verificação. Arquivos protegidos e alguns formatos antigos não são compatíveis. Não é possível exportar anexos e dados binários para CSV.\n\nHá suporte para determinados arquivos Jet 4 e ACE 12, 14 e 16.",
+      "example": "Há anexos depois da linha 50? Verifique todas as linhas de graça antes de escolher os campos do CSV.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Abra um arquivo MDB (Jet 4) ou ACCDB (ACE 12, 14 ou 16) já baixado. Se a exportação para CSV estiver bloqueada, verifique todas as linhas e veja os campos afetados. No exemplo, desmarque Photo e verifique de novo. Guarde o original. Importe identificadores longos como texto. Restaure compras em Ajustes → Pro.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS, o formato do arquivo e a etapa em que ocorreu o erro. Remova informações pessoais. Não envie bancos de dados, senhas ou registros.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>O TableSkiff lê bancos de dados no Mac. Não há anúncios, rastreamento ou análise de uso pelo desenvolvedor. O último nome de arquivo e a permissão de acesso opcional ficam neste Mac. Se você ativar a sincronização, seu banco privado do iCloud guardará o delimitador, a opção de BOM, os formatos de data e decimais, o marcador NULL e o modelo de nomes. O marcador pode incluir texto que você digitar. Nos Ajustes, você pode pausar a sincronização ou apagar a cópia do iCloud. A limpeza dos dados locais preserva seus arquivos. Outro serviço pode sincronizar a pasta de destino que você escolher. A Apple processa compras e restaurações.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud. Os arquivos que você salvar separadamente ficarão no local escolhido até que você os mova ou apague.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "TableSkiff：開啟 MDB 與 ACCDB",
+      "subtitle": "預覽資料表，檢查後匯出 CSV",
+      "description": "在 Mac 上以唯讀方式開啟支援的 MDB、ACCDB 檔案，先查看哪些欄位可匯出成 CSV。\n\n每個資料表都可免費預覽前 50 列，並匯出為樣本。購買前也能檢查所有列，找出第一筆含有附件的記錄，再選擇要保留的欄位。NULL 和空字串會分開表示。\n\n一次購買 Pro，即可瀏覽所有列、匯出一或多個完整資料表，並儲存欄位說明和核對報告。不支援受密碼保護的檔案及部分舊格式。附件與二進位資料無法匯出為 CSV。\n\n支援部分 Jet 4 及 ACE 12、14、16 格式的檔案。",
+      "example": "就算前 50 列都沒有附件，也能免費檢查整份資料表，找出含有附件的資料列，再選擇要匯出的欄位。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>開啟已下載的 MDB（Jet 4）或 ACCDB（ACE 12、14、16）。若無法匯出 CSV，請先檢查所有列並查看受影響的欄位。在範例中取消勾選 Photo 後重新檢查。請保留原始檔。匯入長編號時將欄位設為文字。如要回復購買項目，前往「設定」→「Pro」。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 版本、檔案格式與發生問題的步驟。移除個人資訊，請勿傳送資料庫、密碼或記錄。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>TableSkiff 在 Mac 上讀取資料庫，沒有廣告、追蹤或開發者用量分析。最近開啟的檔名和你選擇保留的存取權限只會儲存在這台 Mac。開啟同步後，私人 iCloud 資料庫會儲存分隔符號、BOM 選項、日期和小數格式、NULL 標記與命名樣板。標記可能包含你輸入的文字。你可以在「設定」中暫停同步或刪除 iCloud 副本。清除本機資料會保留你的檔案。其他服務可能會另外同步你選取的匯出檔案夾。購買與回復購買項目由 Apple 處理。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。另存的檔案會留在原先選擇的位置，直到你移動或刪除為止。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "TableSkiff: MDB·ACCDB 뷰어",
+      "subtitle": "테이블을 확인하고 CSV로 내보내기",
+      "description": "Mac에서 지원되는 MDB 및 ACCDB 파일을 읽기 전용으로 열고 CSV로 내보낼 수 있는 필드를 확인하세요.\n\n각 테이블의 처음 50개 행은 무료로 보고 샘플로 내보낼 수 있습니다. 구매 전에도 전체 행을 검사할 수 있습니다. 첨부 파일이 처음 나타나는 행을 확인하고 내보낼 열을 선택하세요. NULL과 빈 문자열은 구분됩니다.\n\nPro를 한 번 구입하면 모든 행을 보고 여러 테이블 전체를 한꺼번에 내보낼 수 있습니다. 필드 설명과 검증 보고서도 저장할 수 있습니다. 암호로 보호된 파일과 일부 이전 형식은 지원하지 않습니다. 첨부 파일과 이진 데이터는 CSV로 내보낼 수 없습니다.\n\nJet 4 및 ACE 12, 14, 16 형식의 일부 파일을 지원합니다.",
+      "example": "처음 50개 행에 첨부 파일이 없어도 전체 행을 무료로 검사할 수 있습니다. 첨부 파일 위치를 확인하고 CSV로 내보낼 필드를 선택하세요.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>다운로드한 MDB(Jet 4) 또는 ACCDB(ACE 12, 14, 16) 파일을 엽니다. CSV로 내보낼 수 없으면 모든 행을 검사하고 문제가 있는 필드를 확인하세요. 예제에서는 Photo 선택을 해제한 후 다시 검사하세요. 원본을 보관하고 긴 식별자는 텍스트로 가져오세요. 이전 구입 내역은 설정 → Pro에서 복원할 수 있습니다.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>지원 요청 시 앱과 macOS 버전, 파일 형식, 문제가 발생한 단계를 알려 주세요. 개인 정보를 지우고 데이터베이스, 암호, 레코드는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>TableSkiff는 Mac에서 데이터베이스를 읽습니다. 광고, 추적 및 개발자의 사용 현황 분석이 없습니다. 최근 파일 이름과 선택적으로 저장한 접근 권한은 이 Mac에만 보관됩니다. 동기화를 켜면 구분 기호, BOM 옵션, 날짜 및 소수점 형식, NULL 표시와 파일 이름 템플릿이 비공개 iCloud 데이터베이스에 저장됩니다. 표시에는 직접 입력한 텍스트가 포함될 수 있습니다. 설정에서 동기화를 일시 정지하거나 iCloud 사본을 삭제할 수 있습니다. 로컬 데이터를 지워도 파일은 유지됩니다. 선택한 대상 폴더는 별도 서비스로 동기화될 수 있습니다. 구입과 복원은 Apple에서 처리합니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다. 별도로 저장한 파일은 직접 옮기거나 삭제할 때까지 지정한 위치에 남아 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TableSkiff%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

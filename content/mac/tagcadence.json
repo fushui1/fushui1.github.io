@@ -1,0 +1,133 @@
+{
+  "name": "TagCadence",
+  "locales": {
+    "en-US": {
+      "title": "TagCadence: MP3 Tag Editor",
+      "subtitle": "Edit albums and rename files",
+      "description": "Edit MP3 tags on your Mac. Select a disc, change its album name, then check that each track still has its own artist and composer.\n\nEdit and export up to 25 tracks from one album per batch for free. Choose a new folder for the copies. TagCadence reads them back to check the tags and MP3 audio frames. Files with unsupported tags are flagged.\n\nA one-time Pro purchase adds multiple albums, file name and tag templates, automatic numbering, bulk cover changes and reuse of previous batches.",
+      "example": "Renaming a compilation? Change the album title on all 12 tracks of the first disc and check that each song still lists the right artist.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Open MP3 files or a folder. Select a disc or use Shift and Command to select tracks. ID3v2.3 and v2.4 are supported. Unclear encodings, unsafe flags and unsupported audio stop export. Check folder access and available space. Send only the error codes if you contact support.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>Include the app version, macOS version and what you were doing when the problem occurred. Use made-up examples. Leave out private files, names, paths and account details.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>TagCadence processes music and cover art on this Mac. Drafts, batch history and saved folder access stay here. If you enable iCloud sync, only the template names and rules, field mappings, sort order and number padding sync. Rule text may include names. A folder in iCloud Drive can upload exported copies separately. The App Store handles purchases. TagCadence sends no analytics.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies. Manage local data on your Mac and synced data through the app or iCloud settings. Files you save separately stay where you put them until you move or delete them.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "TagCadence: MP3-Tag-Editor",
+      "subtitle": "Alben und Dateien umbenennen",
+      "description": "Bearbeite die MP3-Tags deiner Musiksammlung auf dem Mac. Ändere den Albumnamen für eine ganze CD. Die Interpreten und Komponisten der einzelnen Titel bleiben erhalten.\n\nPro Durchgang kannst du bis zu 25 Titel eines Albums kostenlos bearbeiten und als Kopien exportieren. Die App prüft die Tags und Audioframes der Kopien und weist auf inkompatible Dateien hin.\n\nMit dem einmaligen Pro-Kauf bearbeitest du mehrere Alben, nutzt Vorlagen für Tags und Dateinamen, nummerierst Titel, tauschst mehrere Cover aus und verwendest frühere Zuordnungen erneut.",
+      "example": "Bei einem Sampler haben die Titel oft unterschiedliche Interpreten. Ändere den Albumnamen für die ganze CD, ohne die Interpreten zu überschreiben.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Öffne MP3-Dateien oder einen Ordner. Wähle eine CD oder einzelne Titel mit Umschalt- und Befehlstaste aus. ID3v2.3 und v2.4 werden unterstützt. Unklare Kodierung, unsichere Flags oder inkompatible Audiodaten stoppen den Export. Prüfe den Ordnerzugriff und den freien Speicherplatz. Sende dem Support nur die Fehlercodes.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Bitte die Versionen der App und von macOS angeben und den letzten Schritt vor dem Fehler beschreiben. Erfundenes Beispiel verwenden und private Dateien, Namen, Pfade und Kontodaten weglassen.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>TagCadence verarbeitet Musik und Cover auf diesem Mac. Entwürfe, Verlauf und gespeicherte Ordnerzugriffe bleiben hier. Wenn du die iCloud-Synchronisierung aktivierst, werden nur Vorlagennamen, Regeln, Feldzuordnungen, Sortierung und Einstellungen für führende Nullen synchronisiert. Regeln können Namen enthalten. iCloud Drive kann exportierte Kopien separat hochladen. Käufe laufen über den App Store. TagCadence sendet keine Analysedaten.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten. Lokale Daten lassen sich auf dem Mac verwalten, synchronisierte Daten über die App oder die iCloud-Einstellungen. Separat gesicherte Dateien bleiben am gewählten Ort, bis sie verschoben oder gelöscht werden.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "TagCadence：MP3タグ編集",
+      "subtitle": "アルバム名とファイル名を一括変更",
+      "description": "MacでMP3のタグを編集できます。ディスク単位でアルバム名を変更しても、曲ごとに異なるアーティストや作曲者はそのまま残ります。\n\n1回につき1枚のアルバムから25曲まで、無料で編集してコピーを書き出せます。書き出したコピーのタグと音声フレームを読み直して確認します。安全に扱えないファイルは画面でお知らせします。\n\nProは買い切りです。複数のアルバムの編集、タグとファイル名の相互変換、連番の設定、カバーの一括変更、以前の処理の再利用ができます。",
+      "example": "コンピレーションアルバムの曲ごとに異なるアーティスト名はそのままに、アルバム名だけをまとめて変更できます。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>MP3ファイルまたはフォルダを開きます。ディスクを選ぶか、ShiftキーやCommandキーを使って曲を選びます。ID3v2.3とv2.4に対応しています。文字コードが不明な場合、危険なフラグや非対応の音声がある場合は書き出せません。フォルダへのアクセス権と空き容量を確認してください。お問い合わせの際はエラーコードだけをお送りください。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、問題が起きる直前の操作をお知らせください。例には架空のデータをお使いください。個人のファイル、氏名、パス、アカウント情報は送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>音楽とカバー画像はこのMacで処理します。下書き、履歴、保存したフォルダのアクセス権はほかのデバイスと同期しません。iCloud同期をオンにすると、テンプレート名、ルール、フィールドの対応、並び順、番号のゼロ埋め設定だけを同期します。ルールに個人名が含まれる場合があります。iCloud Driveに書き出したコピーは別途アップロードされる場合があります。購入はApp Storeで処理されます。解析データは送信しません。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。別途保存したファイルは、ご自身で移動または削除するまで保存先に残ります。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "TagCadence Éditeur de tags MP3",
+      "subtitle": "Renommez albums et fichiers",
+      "description": "Modifiez les tags de vos MP3 sur Mac. Corrigez le nom de l’album pour tout un disque en conservant les interprètes et les compositeurs de chaque morceau.\n\nModifiez et exportez gratuitement jusqu’à 25 morceaux d’un même album par lot. L’app vérifie les tags et les trames audio des copies et signale les fichiers incompatibles.\n\nUn achat unique de Pro permet de traiter plusieurs albums, de convertir les noms en tags et inversement, de numéroter les pistes, de remplacer les pochettes par lot et de réutiliser un lot.",
+      "example": "Sur une compilation, chaque morceau peut avoir son propre artiste. Modifiez le nom de l’album sur tout le disque sans toucher aux noms des artistes.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Ouvrez des MP3 ou un dossier. Sélectionnez un disque ou utilisez Maj et Commande pour choisir des morceaux. ID3v2.3 et v2.4 sont pris en charge. Un encodage ambigu, des indicateurs à risque ou un son incompatible bloquent l’exportation. Vérifiez les accès et l’espace libre. Ne communiquez que les codes d’erreur à l’assistance.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Indiquez les versions de l’app et de macOS, puis décrivez ce que vous faisiez au moment du problème. Utilisez un exemple fictif. N’envoyez ni fichiers privés, ni noms, ni chemins d’accès, ni identifiants.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>TagCadence traite la musique et les pochettes sur ce Mac. Les brouillons, l’historique et les autorisations d’accès aux dossiers restent ici. Si vous activez iCloud, seuls les noms des modèles, les règles, les correspondances de champs, le tri et les réglages des zéros initiaux sont synchronisés. Les règles peuvent contenir des noms de personnes. iCloud Drive peut transférer les copies exportées séparément. L’App Store gère les achats. TagCadence n’envoie aucune donnée d’analyse.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud. Les fichiers enregistrés séparément restent à l’emplacement choisi tant que vous ne les déplacez pas ou ne les supprimez pas.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "TagCadence edita etiquetas MP3",
+      "subtitle": "Renombra álbumes y archivos",
+      "description": "Edita las etiquetas de tus MP3 en el Mac. Cambia el nombre del álbum de todo un disco sin modificar el artista ni el compositor de cada canción.\n\nPuedes editar y exportar gratis hasta 25 canciones de un álbum por lote. La app comprueba las etiquetas y las tramas de audio de las copias y te indica qué archivos no admite.\n\nCon la compra única de Pro puedes editar varios álbumes, usar plantillas para etiquetas y nombres de archivo, numerar pistas, cambiar carátulas en lote y reutilizar lotes anteriores.",
+      "example": "En un recopilatorio, cada canción puede ser de un artista distinto. Cambia el título del álbum en todo el disco sin tocar los nombres de los artistas.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Abre archivos MP3 o una carpeta. Selecciona un disco o usa Mayúsculas y Comando para elegir canciones. Se admiten ID3v2.3 y v2.4. Una codificación dudosa, marcas de riesgo o audio no compatible impiden la exportación. Comprueba el acceso y el espacio libre. Envía solo los códigos de error al soporte.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica qué versiones de la app y de macOS usas y qué estabas haciendo cuando surgió el problema. Usa datos ficticios y omite archivos privados, nombres, rutas y datos de tu cuenta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>TagCadence procesa la música y las carátulas en este Mac. Los borradores, el historial y los permisos de acceso a carpetas se guardan aquí. Si activas iCloud, solo se sincronizan los nombres de las plantillas, las reglas, las asignaciones de campos, el orden y los ajustes de ceros iniciales. Las reglas pueden incluir nombres de personas. iCloud Drive puede subir las copias exportadas por separado. El App Store gestiona las compras. TagCadence no envía datos de análisis.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud. Los archivos que guardes por separado permanecerán en su ubicación hasta que los muevas o los elimines.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "TagCadence: editor de tags MP3",
+      "subtitle": "Renomeie álbuns e arquivos",
+      "description": "Edite as tags dos seus arquivos MP3 no Mac. Corrija o nome do álbum de um disco inteiro sem alterar o artista ou o compositor de cada música.\n\nEdite e exporte gratuitamente até 25 músicas de um álbum por lote. O app confere as tags e os quadros de áudio das cópias e indica arquivos incompatíveis.\n\nA compra única do Pro inclui edição de vários álbuns, modelos para tags e nomes de arquivo, numeração de faixas, troca de capas em lote e reutilização de lotes anteriores.",
+      "example": "Cada faixa da coletânea tem um artista diferente? Edite o nome do álbum em todas as faixas do disco sem alterar os artistas.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Abra arquivos MP3 ou uma pasta. Selecione um disco ou use Shift e Command para escolher músicas. Há suporte a ID3v2.3 e v2.4. Codificação ambígua, sinalizadores de risco ou áudio incompatível impedem a exportação. Confira o acesso e o espaço livre. Envie apenas os códigos de erro ao suporte.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS e descreva o que estava fazendo quando o problema ocorreu. Use exemplos fictícios. Não envie arquivos pessoais, nomes, caminhos de arquivos nem dados da sua conta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>O TagCadence processa músicas e capas neste Mac. Rascunhos, histórico e permissões de acesso a pastas ficam aqui. Se você ativar o iCloud, só serão sincronizados os nomes dos modelos, as regras, os campos associados, a ordem e os ajustes de zeros à esquerda. As regras podem conter nomes de pessoas. O iCloud Drive pode enviar as cópias exportadas separadamente. A App Store processa as compras. O TagCadence não envia dados de análise.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud. Os arquivos que você salvar separadamente ficarão no local escolhido até que você os mova ou apague.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "TagCadence：MP3 標籤編輯器",
+      "subtitle": "批次修改專輯名稱與檔名",
+      "description": "在 Mac 上編輯 MP3 標籤。一次修改整張光碟的專輯名稱，保留每首歌原本的演出者和作曲者。\n\n每批可免費編輯同一張專輯的 25 首歌曲並輸出拷貝。你可以自行選擇輸出檔案夾。App 會重新讀取拷貝，核對標籤和音訊影格，並標示不支援的檔案。\n\n一次購買 Pro，即可處理多張專輯、套用檔名和標籤轉換樣板、自動編號、批次更換封面，並重複使用先前的對應設定。",
+      "example": "合輯裡的每首歌都有不同的演出者。選取整張光碟，只改專輯名稱，就能保留各曲目的演出者資訊。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>打開 MP3 檔案或檔案夾。選取整張光碟，或使用 Shift 和 Command 選取歌曲。支援 ID3v2.3 和 v2.4。若編碼不明、旗標有風險或不支援音訊格式，將停止輸出。請檢查檔案夾權限與可用空間。聯絡支援時只需提供錯誤代碼。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 的版本，並說明問題發生前的操作步驟。舉例時請使用虛構資料，請勿寄送私人檔案、姓名、路徑或帳號資訊。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>音樂和封面在這部 Mac 上處理。草稿、批次記錄和已儲存的檔案夾取用權限只保留在本機。開啟 iCloud 同步後，只會同步樣板名稱、規則文字、欄位對應、排序方式和編號補零設定。規則文字可能包含姓名。輸出到 iCloud 雲碟的拷貝可能會另外上傳。購買項目由 App Store 處理。TagCadence 不會傳送分析資料。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。另存的檔案會留在原先選擇的位置，直到你移動或刪除為止。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "TagCadence: MP3 태그 편집기",
+      "subtitle": "앨범명과 파일 이름 한 번에 변경",
+      "description": "Mac에서 MP3 태그를 편집하세요. 디스크 전체의 앨범 이름을 바꿔도 곡마다 다른 아티스트와 작곡가 정보는 그대로 유지됩니다.\n\n한 번에 앨범 한 장에서 최대 25곡까지 무료로 편집하고 복사본을 내보낼 수 있습니다. 앱이 복사본의 태그와 오디오 프레임을 다시 읽고 지원되지 않는 파일을 표시합니다.\n\nPro를 한 번 구입하면 여러 앨범을 편집하고 태그와 파일 이름을 서로 변환하는 템플릿을 쓸 수 있습니다. 트랙 자동 번호 지정, 표지 일괄 변경, 이전 작업 재사용도 가능합니다.",
+      "example": "곡마다 아티스트가 다른 컴필레이션 앨범도 한 번에 정리하세요. 디스크 전체를 선택하고 앨범명만 바꾸면 각 곡의 아티스트는 그대로 유지됩니다.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>MP3 파일이나 폴더를 여세요. 디스크를 선택하거나 Shift와 Command 키로 곡을 선택하세요. ID3v2.3과 v2.4를 지원합니다. 인코딩이 불명확하거나 안전하지 않은 플래그 또는 지원하지 않는 오디오가 있으면 내보내기가 중단됩니다. 폴더 접근 권한과 여유 공간을 확인하세요. 지원팀에 문의할 때는 오류 코드만 보내세요.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>앱과 macOS 버전, 문제가 발생하기 직전에 수행한 작업을 알려 주세요. 예시에는 가상 데이터를 사용하고 개인 파일, 이름, 경로, 계정 정보는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>음악과 표지는 이 Mac에서 처리합니다. 초안, 작업 기록과 저장한 폴더 접근 권한은 이 Mac에만 남습니다. iCloud 동기화를 켜면 템플릿 이름, 규칙, 필드 연결, 정렬 순서와 앞자리 0 채우기 설정만 동기화됩니다. 규칙에 사람 이름이 포함될 수 있습니다. iCloud Drive로 내보낸 복사본은 별도로 업로드될 수 있습니다. 구입은 App Store에서 처리합니다. TagCadence는 분석 데이터를 전송하지 않습니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다. 별도로 저장한 파일은 직접 옮기거나 삭제할 때까지 지정한 위치에 남아 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=TagCadence%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

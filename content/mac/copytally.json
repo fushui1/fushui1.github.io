@@ -1,0 +1,133 @@
+{
+  "name": "CopyTally",
+  "locales": {
+    "en-US": {
+      "title": "CopyTally: Compare Folders",
+      "subtitle": "Find missing or changed files",
+      "description": "Compare two folders on your Mac, such as a camera card and its copy on an SSD. See which files are missing and which appear only in the destination.\n\nStart with a free check of paths, sizes and dates. Select up to 100 files per run to compare their contents with SHA-256. If a drive disconnects, reconnect it and retry the affected files. Both folders stay read-only.\n\nBuy Pro once to verify an entire folder, check multiple destinations, save templates and print or export CSV reports. You can also copy missing files to a separate empty folder and verify the new copies.",
+      "example": "Same size, same date, different contents? Select the photos you just copied and compare their SHA-256 hashes with the originals on your memory card.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Reconnect the original drive and select Check Connection. If the original folder cannot be identified, select the folders again and compare. Keep the error and failed side when asking for help. Omit private names.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><p>Include the app version, macOS version and what you were doing when the problem occurred. Use made-up examples. Leave out private files, names, paths and account details.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-17\">December 17, 2026</time><h2>Your Mac and iCloud</h2><p>Checks run locally. Saved history includes the selected paths, read access and hashes on this Mac. Optional iCloud sync sends only rule settings, template names and roles to your private database. Names may be sensitive. StoreKit handles purchases. No advertising or third-party analytics.</p><h2>Managing your data</h2><p>You can turn off sync in the app. Turning it off doesn’t erase previous copies. Manage local data on your Mac and synced data through the app or iCloud settings. Files you save separately stay where you put them until you move or delete them.</p><h2>Email and this website</h2><p>If you email the developer, your address and message are used to respond to your request and remain in the support mailbox. To request deletion, write to the address below. GitHub Pages hosts this site and logs IP addresses for security.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub privacy statement</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact the developer</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "CopyTally: Ordner vergleichen",
+      "subtitle": "Fehlende Dateien finden",
+      "description": "Vergleiche zwei Ordner, etwa die Speicherkarte deiner Kamera und die Kopie auf der SSD. Du siehst, welche Dateien fehlen und welche nur im Zielordner liegen.\n\nPfade, Dateigrößen und Änderungsdaten vergleichst du kostenlos. Wähle pro Durchgang bis zu 100 Dateien aus, um die Inhalte mit SHA-256 zu prüfen. Nach einer Unterbrechung schließt du das ursprüngliche Laufwerk wieder an und prüfst nur die betroffenen Dateien erneut. Beide Ordner bleiben unverändert.\n\nMit dem Einmalkauf von Pro prüfst du ganze Ordner und mehrere Ziele. Du kannst Vorlagen speichern und Berichte drucken oder als CSV exportieren. Fehlende Dateien lassen sich in einen separaten leeren Ordner kopieren und dort prüfen.",
+      "example": "Gleiche Größe, gleiches Datum – und trotzdem ein Unterschied? Wähle die kopierten Fotos aus und vergleiche ihre Prüfsummen mit denen auf der Speicherkarte.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Schließe das ursprüngliche Laufwerk an und wähle „Verbindung prüfen“. Ist der Ordner nicht erkennbar, wähle beide Ordner neu und vergleiche sie. Nenne bei Rückfragen Fehler und Seite ohne private Namen.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Bitte die Versionen der App und von macOS angeben und den letzten Schritt vor dem Fehler beschreiben. Erfundenes Beispiel verwenden und private Dateien, Namen, Pfade und Kontodaten weglassen.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-17\">17. Dezember 2026</time><h2>Auf dem Mac und in iCloud</h2><p>Die Prüfung läuft lokal. Der Verlauf auf diesem Mac enthält Pfade, Lesezugriffe und Hashwerte. iCloud synchronisiert optional nur Regeln, Vorlagennamen und Rollen mit der privaten Datenbank. Namen können vertraulich sein. Käufe laufen über StoreKit. Keine Werbung oder Drittanbieteranalyse.</p><h2>Daten verwalten</h2><p>Die Synchronisierung lässt sich in der App ausschalten. Bereits vorhandene Kopien bleiben erhalten. Lokale Daten lassen sich auf dem Mac verwalten, synchronisierte Daten über die App oder die iCloud-Einstellungen. Separat gesicherte Dateien bleiben am gewählten Ort, bis sie verschoben oder gelöscht werden.</p><h2>E-Mail und Website</h2><p>Bei einer Anfrage per E-Mail werden Adresse und Nachricht zur Beantwortung verwendet und im Supportpostfach gespeichert. Eine Löschung kann über die unten angegebene Adresse angefordert werden. Diese Website wird bei GitHub Pages gehostet. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Datenschutzerkl%C3%A4rung\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "CopyTally：フォルダ比較",
+      "subtitle": "コピー漏れやファイル内容の違いを確認",
+      "description": "カメラのメモリーカードとSSD上のコピーなど、2つのフォルダを比較。コピー漏れと、コピー先にだけあるファイルを分けて確認できます。\n\nパス、サイズ、更新日時の比較は無料です。1回に100ファイルまで選んで、コピー元とコピー先の内容をSHA-256で検証できます。接続が切れたときは元のドライブをつなぎ直し、読み取れなかったファイルだけを再検証できます。比較したフォルダには変更を加えません。\n\n買い切りのProでは、フォルダ全体の検証、複数のコピー先との比較、テンプレートの保存、レポートの印刷とCSV出力ができます。不足しているファイルだけを別の空のフォルダにコピーし、再度読み込んで検証することもできます。",
+      "example": "撮影データをSSDにコピーしたら、今回撮った写真だけを選んで検証。サイズや更新日時が同じでも、内容の違いを見つけられます。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い方</h2><p>元のドライブをつなぎ直し、「接続を確認」を選択します。元のフォルダを確認できない場合は両方を選び直して比較してください。問い合わせ時は個人のファイル名を除き、失敗した側と理由をお知らせください。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、問題が起きる直前の操作をお知らせください。例には架空のデータをお使いください。個人のファイル、氏名、パス、アカウント情報は送らないでください。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-17\">2026年12月17日</time><h2>Macでの処理とiCloud同期</h2><p>検証はこのMac上で行います。履歴にはパス、読み取り権限、ハッシュが含まれます。iCloudを有効にすると、ルール、テンプレート名と役割のみがプライベートデータベースに同期されます。名前に個人情報が含まれることがあります。購入にはStoreKitを使用します。広告や第三者の解析はありません。</p><h2>データの管理</h2><p>アプリで同期をオフにしても、同期済みのデータは残ります。ローカルデータはMacで、同期済みのデータはアプリまたはiCloud設定で管理できます。別途保存したファイルは、ご自身で移動または削除するまで保存先に残ります。</p><h2>メールとこのサイトについて</h2><p>お問い合わせのメールアドレスと本文は返信のために使用し、サポート用のメールボックスに保存されます。削除をご希望の場合は下記までご連絡ください。このサイトはGitHub Pagesを利用しています。GitHubはセキュリティのためにIPアドレスを記録します。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHubのプライバシーに関する声明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "CopyTally: Comparer 2 dossiers",
+      "subtitle": "Repérez les fichiers manquants",
+      "description": "Comparez deux dossiers, par exemple la carte mémoire de votre appareil photo et sa copie sur un SSD. Repérez les fichiers manquants et ceux qui se trouvent uniquement dans le dossier de destination.\n\nComparez gratuitement les chemins, les tailles et les dates de modification. Sélectionnez jusqu’à 100 fichiers à la fois pour comparer leur contenu avec SHA-256. Si le disque se déconnecte, rebranchez-le et relancez la vérification des seuls fichiers concernés. Les deux dossiers restent en lecture seule.\n\nAvec Pro, un achat unique vous permet de vérifier un dossier entier, de comparer plusieurs destinations, d’enregistrer des modèles et d’imprimer ou d’exporter des rapports au format CSV. Vous pouvez aussi copier les fichiers manquants dans un autre dossier vide et vérifier les nouvelles copies.",
+      "example": "Même taille, même date… et pourtant deux fichiers différents ? Sélectionnez les photos copiées sur le SSD et comparez leur contenu avec les originaux de la carte mémoire.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Reconnectez le disque d’origine et choisissez Vérifier la connexion. Si le dossier n’est pas reconnu, sélectionnez les deux dossiers et comparez à nouveau. Indiquez le côté et le motif de l’échec sans communiquer de noms privés.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><p>Indiquez les versions de l’app et de macOS, puis décrivez ce que vous faisiez au moment du problème. Utilisez un exemple fictif. N’envoyez ni fichiers privés, ni noms, ni chemins d’accès, ni identifiants.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Assistance\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-17\">17 décembre 2026</time><h2>Sur votre Mac et dans iCloud</h2><p>Les vérifications sont locales. L’historique sur ce Mac conserve chemins, accès en lecture et empreintes. La synchronisation iCloud facultative ne transmet à votre base privée que les règles, noms de modèles et rôles. Ces noms peuvent être sensibles. Les achats passent par StoreKit. Ni publicité ni analyse tierce.</p><h2>Gérer vos données</h2><p>Désactiver la synchronisation dans l’app ne supprime pas les copies existantes. Vous pouvez gérer les données locales sur le Mac et les données synchronisées dans l’app ou les réglages iCloud. Les fichiers enregistrés séparément restent à l’emplacement choisi tant que vous ne les déplacez pas ou ne les supprimez pas.</p><h2>E-mails et site web</h2><p>Votre adresse et votre message servent à répondre à votre demande et sont conservés dans la boîte de réception de l’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous. Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacter le développeur</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "CopyTally: Comparar carpetas",
+      "subtitle": "Encuentra archivos que faltan",
+      "description": "Compara dos carpetas, por ejemplo, la tarjeta de la cámara y su copia en un SSD. Verás qué archivos faltan y cuáles están solo en la carpeta de destino.\n\nCompara gratis las rutas, los tamaños y las fechas de modificación. Selecciona hasta 100 archivos cada vez para verificar su contenido con SHA-256. Si se desconecta el disco, vuelve a conectarlo y comprueba solo los archivos que no se pudieron leer. Las dos carpetas se mantienen en modo de solo lectura.\n\nCon un único pago, Pro permite verificar carpetas enteras, comparar varios destinos, guardar plantillas e imprimir informes o exportarlos en CSV. También puedes copiar los archivos que faltan en otra carpeta vacía y verificar las nuevas copias.",
+      "example": "Dos fotos pueden tener el mismo tamaño y la misma fecha y aun así ser distintas. Selecciona las copias del SSD y compáralas con los originales de la tarjeta.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Conecta el disco original y elige Comprobar conexión. Si no se reconoce la carpeta, elige las dos de nuevo y vuelve a comparar. Indica dónde se produjo el error y el motivo sin incluir nombres privados.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><p>Indica qué versiones de la app y de macOS usas y qué estabas haciendo cuando surgió el problema. Usa datos ficticios y omite archivos privados, nombres, rutas y datos de tu cuenta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Soporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-17\">17 de diciembre de 2026</time><h2>En tu Mac y en iCloud</h2><p>La verificación se realiza en el Mac. El historial local incluye rutas, accesos de lectura y huellas. Si activas iCloud, solo se sincronizan reglas, nombres de plantillas y roles en tu base privada. Los nombres pueden ser confidenciales. StoreKit gestiona las compras. No hay anuncios ni análisis de terceros.</p><h2>Gestionar tus datos</h2><p>Desactivar la sincronización en la app no elimina las copias existentes. Puedes gestionar los datos locales en el Mac y los sincronizados desde la app o los ajustes de iCloud. Los archivos que guardes por separado permanecerán en su ubicación hasta que los muevas o los elimines.</p><h2>Correo electrónico y sitio web</h2><p>Tu dirección de correo y tu mensaje se usan para responder a tu consulta y se conservan en el buzón de soporte. Puedes solicitar su eliminación en la dirección que figura abajo. GitHub Pages aloja este sitio y registra las direcciones IP por motivos de seguridad.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaración de privacidad de GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contactar con el desarrollador</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "CopyTally: Comparar pastas",
+      "subtitle": "Confira se faltam arquivos",
+      "description": "Compare duas pastas, como o cartão de memória da câmera e a cópia no SSD. Veja quais arquivos faltam e quais aparecem só na pasta de destino.\n\nCompare caminhos, tamanhos e datas de modificação gratuitamente. Selecione até 100 arquivos por vez para verificar o conteúdo com SHA-256. Se o disco se desconectar, reconecte-o e verifique apenas os arquivos que não puderam ser lidos. As duas pastas ficam no modo somente leitura.\n\nCom uma única compra, o Pro permite verificar pastas inteiras, comparar vários destinos, salvar modelos e imprimir relatórios ou exportá-los em CSV. Você também pode copiar os arquivos que faltam para outra pasta vazia e conferir as novas cópias.",
+      "example": "Tamanho e data iguais nem sempre significam conteúdo igual. Selecione as fotos copiadas para o SSD e compare os arquivos com os originais do cartão de memória.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Reconecte o disco original e selecione Verificar conexão. Se a pasta não for reconhecida, escolha as duas novamente e compare. Informe o lado e o motivo da falha sem incluir nomes privados.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><p>Informe as versões do app e do macOS e descreva o que estava fazendo quando o problema ocorreu. Use exemplos fictícios. Não envie arquivos pessoais, nomes, caminhos de arquivos nem dados da sua conta.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Suporte\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-17\">17 de dezembro de 2026</time><h2>No Mac e no iCloud</h2><p>A verificação é local. O histórico deste Mac inclui caminhos, acessos de leitura e hashes. Se ativado, o iCloud sincroniza apenas regras, nomes de modelos e funções no seu banco privado. Nomes podem ser confidenciais. As compras usam o StoreKit. Não há anúncios nem análise de terceiros.</p><h2>Como gerenciar seus dados</h2><p>Desativar a sincronização no app não apaga as cópias existentes. Gerencie os dados locais no Mac e os dados sincronizados pelo app ou nos ajustes do iCloud. Os arquivos que você salvar separadamente ficarão no local escolhido até que você os mova ou apague.</p><h2>E-mail e site</h2><p>O endereço e a mensagem que você enviar por e-mail serão usados para responder à sua solicitação e ficarão registrados na caixa de entrada do suporte. Para pedir a exclusão, escreva para o endereço abaixo. O GitHub Pages hospeda este site e registra endereços IP para fins de segurança.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Declaração de privacidade do GitHub</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>Fale com o desenvolvedor</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "CopyTally：比對檔案夾",
+      "subtitle": "找出備份遺漏的檔案與內容差異",
+      "description": "比對兩個檔案夾，例如相機記憶卡和 SSD 上的備份。查看哪些檔案漏了，哪些檔案只在目標檔案夾裡。\n\n免費比對路徑、大小和修改日期。每次可選取最多 100 個檔案，用 SHA-256 驗證原始檔與副本的內容。若磁碟中途斷線，接回原本的磁碟後，即可只重試讀取失敗的檔案。兩個檔案夾都會維持唯讀。\n\n一次買斷 Pro，即可驗證整個檔案夾、比對多個目標、儲存樣板，以及列印報告或匯出 CSV。還能只將缺少的檔案拷貝到另一個空白檔案夾，再讀回驗證。",
+      "example": "大小和修改日期相同，內容也一樣嗎？選取剛拷貝的照片，比對記憶卡和 SSD 上檔案的 SHA-256 雜湊值。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始使用</h2><p>接回原磁碟並選擇「檢查連線」。若無法確認原檔案夾，請重新選擇兩個檔案夾再比對。尋求協助時請提供失敗的一側和原因，避免透露私人檔名。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><p>請提供 App 和 macOS 的版本，並說明問題發生前的操作步驟。舉例時請使用虛構資料，請勿寄送私人檔案、姓名、路徑或帳號資訊。</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-17\">2026 年 12 月 17 日</time><h2>Mac 上的資料與 iCloud 同步</h2><p>驗證在本機執行。這台 Mac 的紀錄包含路徑、唯讀取用權及雜湊值。選擇開啟 iCloud 後，只會將規則、樣板名稱和角色同步至私人資料庫。名稱可能含有私人資訊。購買由 StoreKit 處理。沒有廣告或第三方分析。</p><h2>管理資料</h2><p>在 App 裡關閉同步後，已同步的副本仍會保留。你可以在 Mac 上管理本機資料，並透過 App 或 iCloud 設定管理已同步的資料。另存的檔案會留在原先選擇的位置，直到你移動或刪除為止。</p><h2>電子郵件與本網站</h2><p>來信的電子郵件地址與內容會用於回覆問題，並保留在支援信箱中。如需刪除，請來信至下方地址。本網站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 隱私權聲明</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "CopyTally: 폴더 비교",
+      "subtitle": "백업에서 빠진 파일과 내용 차이 확인",
+      "description": "카메라 메모리 카드와 SSD에 복사한 폴더처럼 두 폴더를 비교하세요. 복사할 때 빠진 파일과 대상 폴더에만 있는 파일을 따로 확인할 수 있습니다.\n\n경로와 크기, 수정 날짜를 무료로 비교할 수 있습니다. 한 번에 파일을 최대 100개까지 선택해 원본과 복사본의 내용을 SHA-256으로 검증하세요. 드라이브 연결이 끊기면 같은 드라이브를 다시 연결한 뒤 읽지 못한 파일만 다시 검증할 수 있습니다. 두 폴더는 모두 읽기 전용으로 유지됩니다.\n\nPro를 한 번 구입하면 폴더 전체를 검증하고 여러 대상 폴더를 비교할 수 있습니다. 템플릿 저장, 보고서 인쇄 및 CSV 내보내기도 지원합니다. 빠진 파일만 별도의 빈 폴더에 복사한 뒤 다시 읽어 검증할 수도 있습니다.",
+      "example": "크기와 수정 날짜가 같아도 파일 내용은 다를 수 있습니다. 메모리 카드의 원본과 SSD에 복사한 파일을 SHA-256으로 검증하세요.",
+      "support": {
+        "title": "고객 지원",
+        "body": "<article><h2>시작하기</h2><p>원래 드라이브를 다시 연결하고 연결 확인을 선택하세요. 원래 폴더를 확인할 수 없으면 양쪽 폴더를 다시 선택해 비교하세요. 도움을 요청할 때는 개인 파일 이름을 빼고 실패한 위치와 이유만 알려 주세요.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><p>앱과 macOS 버전, 문제가 발생하기 직전에 수행한 작업을 알려 주세요. 예시에는 가상 데이터를 사용하고 개인 파일, 이름, 경로, 계정 정보는 보내지 마세요.</p><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-17\">2026년 12월 17일</time><h2>Mac에서의 처리 및 iCloud 동기화</h2><p>검증은 이 Mac에서 수행합니다. 로컬 기록에는 경로, 읽기 권한, 해시가 포함됩니다. iCloud를 켜면 규칙, 템플릿 이름과 역할만 개인 데이터베이스에 동기화됩니다. 이름에는 민감한 정보가 포함될 수 있습니다. 구입은 StoreKit에서 처리합니다. 광고나 타사 분석은 없습니다.</p><h2>데이터 관리</h2><p>앱에서 동기화를 꺼도 기존 사본은 삭제되지 않습니다. 로컬 데이터는 Mac에서, 동기화한 데이터는 앱이나 iCloud 설정에서 관리할 수 있습니다. 별도로 저장한 파일은 직접 옮기거나 삭제할 때까지 지정한 위치에 남아 있습니다.</p><h2>이메일 및 웹사이트</h2><p>문의하신 이메일 주소와 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 삭제를 원하시면 아래 주소로 문의해 주세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 IP 주소를 기록합니다.</p><p><a rel=\"noreferrer\" href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub 개인정보처리방침</a></p></article>",
+        "contact": "<aside class=\"contact\"><h2>개발자에게 문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=CopyTally%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}
