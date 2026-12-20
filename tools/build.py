@@ -46,6 +46,7 @@ EXAMPLES = {key:details for key,*details in csv.reader(read('content/examples.ts
 EXT = json.loads(read('content/extensions.json'))
 APPS = {os:{p.stem:json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT/'content'/os).glob('*.json'))} for os in LOCALES}
 RELATIONS = [
+    'hourweft meetspur', 'citesprig issuegrove', 'takethread issuegrove',
     'batchpetal hoursheaf rotanook', 'drawpivot rotanook hoursheaf', 'jambtrace snagquill printinlay',
     'odobinder refillchime hoursheaf', 'purlrelay printinlay refillchime',
     'commaloom tableskiff zipglyph', 'copytally disksprout lenstwins',
