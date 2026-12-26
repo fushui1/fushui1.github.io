@@ -3,7 +3,7 @@
   "locales": {
     "en-US": {
       "title": "Tournament Bracket: DrawPivot",
-      "subtitle": "Redraw only unplayed matches",
+      "subtitle": "Keep scores after a withdrawal",
       "description": "A team drops out after the first round. Keep the scores you’ve recorded and see which upcoming matches will change.\n\nRun events with up to eight entries on one court for free. Pro adds larger draws, multiple courts and bulk entry. Pro is a one-time purchase with no subscription.\n\nWork offline without creating an app account. Your records are saved on this device. If you choose to sync, you’ll need an Apple Account and space in iCloud.",
       "example": "A team drops out between rounds. Check who advances, keep the scores already on the board and share the revised schedule.",
       "support": {
@@ -19,7 +19,7 @@
       },
       "tasks": [
         "Keep scores from completed matches",
-        "Redraw the remaining matches",
+        "Check which matches change",
         "Undo the last point right on the scoreboard",
         "Share a schedule with team numbers instead of names",
         "Print a schedule for each court with Pro"
@@ -27,7 +27,7 @@
     },
     "de-DE": {
       "title": "DrawPivot: Turnierplan",
-      "subtitle": "Nur offene Spiele neu auslosen",
+      "subtitle": "Bei Absagen neu planen",
       "description": "Ein Team steigt nach der ersten Runde aus? Die bisherigen Ergebnisse bleiben erhalten. Vor der Änderung siehst du, welche Begegnungen davon betroffen sind.\n\nTurniere mit bis zu acht Einzelspielern oder Teams auf einem Platz sind kostenlos. Mit Pro kannst du größere Turniere auf mehreren Plätzen planen und Meldelisten importieren. Pro ist ein einmaliger Kauf ohne Abo.\n\nDu kannst offline arbeiten und brauchst kein eigenes App-Konto. Deine Einträge werden auf diesem Gerät gespeichert. Für die optionale Synchronisierung brauchst du einen Apple Account und Speicherplatz in iCloud.",
       "example": "Eine Absage kurz vor dem nächsten Spiel? Prüfe, wer nachrückt, und teile den neuen Spielplan mit den bisherigen Ergebnissen.",
       "support": {
@@ -43,7 +43,7 @@
       },
       "tasks": [
         "Ergebnisse bleiben stehen",
-        "Nur offene Spiele neu auslosen",
+        "Betroffene Spiele prüfen",
         "Den letzten Punkt direkt beim Zählen zurücknehmen",
         "Den Spielplan mit Teamnummern teilen",
         "Mit Pro für jeden Platz einen eigenen Plan drucken"
@@ -67,7 +67,7 @@
       },
       "tasks": [
         "Conserva los resultados",
-        "Vuelve a sortear lo pendiente",
+        "Revisa qué partidos cambian",
         "Corrige el último punto desde el marcador",
         "Comparte el calendario con números de equipo",
         "Imprime una hoja por pista con Pro"
@@ -75,7 +75,7 @@
     },
     "pt-BR": {
       "title": "DrawPivot: Tabela de torneio",
-      "subtitle": "Refaça só os jogos pendentes",
+      "subtitle": "Ajuste jogos após desistências",
       "description": "Um time desistiu depois da primeira rodada? Confira quais partidas ainda vão mudar e mantenha os placares dos jogos já disputados.\n\nOrganize torneios com até oito participantes ou equipes em uma quadra de graça. Com o Pro, use várias quadras, inclua mais participantes e importe a lista de uma só vez. O Pro é liberado com uma compra única, sem assinatura.\n\nUse o app mesmo sem internet e sem criar uma conta. Você decide se quer compartilhar seus dados ou sincronizá-los. Para sincronizar, você precisa de uma Conta Apple e de espaço no iCloud.",
       "example": "Uma equipe desistiu no meio do campeonato? Veja quem avança e compartilhe a tabela atualizada sem perder os placares.",
       "support": {
@@ -91,7 +91,7 @@
       },
       "tasks": [
         "Mantenha os resultados",
-        "Refaça os próximos confrontos",
+        "Confira quais jogos mudam",
         "Desfaça o último ponto direto no placar",
         "Compartilhe a tabela com números no lugar dos nomes",
         "Com o Pro, imprima uma folha para cada quadra"
@@ -99,7 +99,7 @@
     },
     "ja": {
       "title": "DrawPivot トーナメント表作成",
-      "subtitle": "終了した試合を残して再抽選",
+      "subtitle": "棄権や遅刻に合わせて日程を調整",
       "description": "1回戦のあとに棄権が出ても、終了した試合のスコアはそのまま。これからの対戦がどう変わるかを確認できます。\n\n1面で8人または8組までの大会は無料です。Proでは参加枠を増やし、複数のコートへの割り当てや参加者名簿の一括読み込みができます。Proは買い切りです。定期購入はありません。\n\nアプリ専用のアカウントは不要です。オフラインでも作業でき、データはこのデバイスに保存されます。iCloud同期を使う場合は、Apple AccountとiCloudの空き容量が必要です。",
       "example": "大会の途中で棄権の連絡が入ったら、どの試合が中止になり、誰が次に進むのかを確認。終了した試合のスコアを残したまま、新しい日程表を共有できます。",
       "support": {
@@ -115,7 +115,7 @@
       },
       "tasks": [
         "確定した得点はそのまま",
-        "未試合の組み合わせだけ変更",
+        "変更になる試合を確認",
         "直前の得点をその場で取り消す",
         "チーム名を番号に置き換えて日程表を共有",
         "Proならコートごとに日程表を印刷"
@@ -123,7 +123,7 @@
     },
     "fr-FR": {
       "title": "DrawPivot: Tableau de tournoi",
-      "subtitle": "Tirage des matchs à venir",
+      "subtitle": "Gérez les forfaits et retards",
       "description": "Une équipe se retire après le premier tour ? Repérez les prochains matchs à modifier et conservez les scores déjà saisis.\n\nGérez gratuitement un tournoi sur un terrain avec huit joueurs ou équipes au maximum. Pro permet de dépasser cette limite, de répartir les matchs sur plusieurs terrains et d’importer les inscriptions. Pro se débloque en un seul achat, sans abonnement.\n\nVous pouvez travailler hors ligne sans créer de compte dans l’app. Vous décidez de partager ou non vos données. La synchronisation est facultative et nécessite un compte Apple et de l’espace dans iCloud.",
       "example": "Une équipe se retire en cours de tournoi ? Vérifiez qui passe au tour suivant et partagez le programme sans perdre les scores.",
       "support": {
@@ -139,7 +139,7 @@
       },
       "tasks": [
         "Gardez les scores acquis",
-        "Refaites le tirage des matchs à jouer",
+        "Vérifiez les matchs concernés",
         "Annulez le dernier point depuis l’écran du score",
         "Partagez le programme avec les numéros des équipes",
         "Avec Pro, imprimez une fiche par terrain"
@@ -147,7 +147,7 @@
     },
     "it": {
       "title": "DrawPivot: Tabellone torneo",
-      "subtitle": "Rifai gli incontri da giocare",
+      "subtitle": "Gestisci ritiri e ritardi",
       "description": "Una squadra si ritira dopo il primo turno? Controlla quali incontri cambiano e conserva i risultati delle partite già giocate.\n\nOrganizza gratis tornei con un massimo di otto giocatori o squadre su un campo. Con Pro puoi aggiungere partecipanti, usare più campi e importare le iscrizioni. Pro si sblocca con un acquisto una tantum, senza abbonamento.\n\nPuoi usare l’app offline senza creare un account. Scegli tu se condividere o sincronizzare i dati. Per attivare la sincronizzazione servono un Apple Account e spazio disponibile su iCloud.",
       "example": "Una squadra si ritira a torneo iniziato? Controlla chi passa il turno e condividi il calendario con i risultati già acquisiti.",
       "support": {
@@ -163,7 +163,7 @@
       },
       "tasks": [
         "Conserva i risultati",
-        "Rifai solo gli incontri da giocare",
+        "Controlla quali partite cambiano",
         "Annulla l’ultimo punto dal segnapunti",
         "Condividi il calendario con i numeri delle squadre",
         "Con Pro, stampa una scheda per ogni campo"
