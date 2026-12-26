@@ -1,0 +1,117 @@
+{
+  "name": "RoamQuill",
+  "locales": {
+    "en-US": {
+      "title": "RoamQuill: Travel Expenses",
+      "subtitle": "Use the rate from each day",
+      "support": {
+        "title": "Support",
+        "body": "<section><h2>Getting started</h2><ol><li>Create a trip and choose the currency for the total.</li><li>Enter an expense in the currency you paid and record the rate.</li><li>Open the settlement and compare the converted amounts.</li></ol></section><section><h2>Will a new rate change earlier expenses?</h2><p>Each entry keeps its own rate. Open the expense you want to correct and check the original currency.</p></section><section><h2>How do I get Pro back?</h2><p>Use the Apple Account that paid for the subscription. Open the Pro screen, choose Restore Purchases and check the result before trying to buy again. This checks access to Pro, not your saved files.</p></section><section><h2>Managing Pro</h2><p>Compare trips and check the rates you used. Monthly and annual plans unlock the same features. You can change or cancel your plan in your Apple Account under Subscriptions. Deleting the app does not cancel your subscription.</p></section>",
+        "contact": "<aside><h2>Get help</h2><p>Include your device model, iOS version and the steps that led to the problem. Leave out private files, names and payment details.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Last updated December 26, 2026</time></p><section><h2>Your device and your data</h2><p>RoamQuill keeps trips, expenses, rates, drafts and a recovery copy on this iPhone. It also remembers the last billing period you chose on this iPhone. This iPhone temporarily saves the plan and the time of your purchase request as a reminder. We collect no personal data and use no location, advertising or analytics services. Apple processes subscriptions. Trips do not sync. Delete the app to remove local records. Device backups are managed separately by you.</p></section><section><h2>Backups and copies</h2><p>Check device backups and files you’ve saved or shared separately. Removing the app does not remove those copies.</p></section><section><h2>Support email</h2><p>If you contact us, we use your email address and the details you send to investigate and reply. Leave out private records and payment details.</p></section><section><h2>Visiting this page</h2><p>GitHub Pages hosts this site. GitHub records visitors’ IP addresses for security. These web logs are separate from content stored in the app.</p></section>",
+        "contact": "<aside><h2>Questions about privacy</h2><p>For help with an email you sent us, mention the app and the date of your message.</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "RoamQuill: Reisekosten",
+      "subtitle": "Alle Ausgaben in einer Währung",
+      "support": {
+        "title": "Hilfe",
+        "body": "<section><h2>Erste Schritte</h2><ol><li>Lege eine Reise an und wähle die Währung für die Gesamtsumme.</li><li>Erfasse eine Ausgabe in der Zahlungswährung und gib den Kurs ein.</li><li>Öffne die Abrechnung und vergleiche die umgerechneten Beträge.</li></ol></section><section><h2>Ändert ein neuer Kurs ältere Ausgaben?</h2><p>Jeder Eintrag behält seinen Kurs. Öffne zur Korrektur die betreffende Ausgabe und prüfe die ursprüngliche Währung.</p></section><section><h2>Wie bekomme ich wieder Zugriff auf Pro?</h2><p>Nutze den Apple Account, über den das Abo läuft. Öffne die Pro-Ansicht und wähle „Käufe wiederherstellen“. Prüfe das Ergebnis, bevor du erneut kaufst. Damit wird dein Zugang geprüft. Gespeicherte Dateien werden nicht wiederhergestellt.</p></section><section><h2>Pro verwalten</h2><p>Reisen vergleichen und Tageskurse prüfen. Monats- und Jahresabo bieten dieselben Funktionen. Unter „Abonnements“ in deinem Apple Account kannst du den Tarif wechseln oder kündigen. Wenn du die App löschst, läuft das Abo weiter.</p></section>",
+        "contact": "<aside><h2>Hilfe anfordern</h2><p>Nenne bitte dein Gerätemodell, die iOS-Version und die Schritte vor dem Fehler. Lass private Dateien, Namen und Zahlungsdaten weg.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Stand vom 26. Dezember 2026</time></p><section><h2>Gerät und Daten</h2><p>RoamQuill speichert Reisen, Ausgaben, Kurse, Entwürfe und eine Sicherung auf diesem iPhone. Die App merkt sich hier auch, ob du zuletzt das Monats- oder Jahresabo gewählt hast. Als Erinnerung speichert dieses iPhone vorübergehend das angefragte Abo und den Zeitpunkt der Kaufanfrage. Wir erheben keine persönlichen Daten und nutzen weder Ortung noch Werbung oder Analysedienste. Apple wickelt Abos ab. Reisen werden nicht synchronisiert. Lösche die App, um lokale Daten zu entfernen. Gerätebackups verwaltest du separat.</p></section><section><h2>Backups und Kopien</h2><p>Prüfe auch Gerätebackups sowie separat gesicherte oder geteilte Dateien. Diese Kopien bleiben beim Löschen der App erhalten.</p></section><section><h2>E-Mail an den Support</h2><p>Wenn du uns schreibst, verwenden wir deine E-Mail-Adresse und deine Angaben, um die Anfrage zu prüfen und dir zu antworten. Schicke uns keine privaten Unterlagen oder Zahlungsdaten.</p></section><section><h2>Besuch dieser Seite</h2><p>Diese Seite wird über GitHub Pages bereitgestellt. GitHub protokolliert IP-Adressen aus Sicherheitsgründen. Diese Protokolle sind von den in der App gespeicherten Inhalten getrennt.</p></section>",
+        "contact": "<aside><h2>Fragen zum Datenschutz</h2><p>Bei Fragen zu einer früheren E-Mail nenne uns bitte die App und das Datum der Nachricht.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "RoamQuill: Gastos de viaje",
+      "subtitle": "Varias monedas, un solo total",
+      "support": {
+        "title": "Ayuda",
+        "body": "<section><h2>Primeros pasos</h2><ol><li>Crea un viaje y elige la moneda del total.</li><li>Anota un gasto en la moneda en que pagaste e introduce el cambio.</li><li>Abre la liquidación y compara los importes convertidos.</li></ol></section><section><h2>¿Un cambio nuevo afecta a gastos anteriores?</h2><p>Cada gasto conserva su tipo de cambio. Abre el que quieras corregir y revisa la moneda original.</p></section><section><h2>¿Cómo recupero el acceso a Pro?</h2><p>Usa la cuenta de Apple con la que contrataste la suscripción. Abre la pantalla de Pro, elige Restaurar compras y comprueba el resultado antes de volver a comprar. Así se verifica el acceso a Pro, sin recuperar archivos guardados.</p></section><section><h2>Gestionar Pro</h2><p>Compara viajes y revisa tus tipos de cambio. Los planes mensual y anual incluyen las mismas funciones. Puedes cambiar de plan o cancelar la suscripción en Suscripciones, dentro de tu cuenta de Apple. Eliminar la app no cancela la suscripción.</p></section>",
+        "contact": "<aside><h2>Pedir ayuda</h2><p>Indica el modelo del dispositivo, la versión de iOS y qué hiciste justo antes del fallo. Omite los nombres, los archivos privados y los datos de pago.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidad",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Actualización del 26 de diciembre de 2026</time></p><section><h2>Tu dispositivo y tus datos</h2><p>RoamQuill guarda viajes, gastos, tipos de cambio, borradores y una copia de recuperación en este iPhone. La app también recuerda en este iPhone si elegiste el plan mensual o el anual. Como recordatorio, el iPhone guarda temporalmente el plan y la hora de la solicitud de compra. No recopilamos datos personales ni usamos ubicación, publicidad o análisis. Apple gestiona las suscripciones. Los viajes no se sincronizan. Elimina la app para borrar los datos locales. Las copias del dispositivo se gestionan aparte.</p></section><section><h2>Copias de seguridad y archivos compartidos</h2><p>Revisa también las copias de seguridad del dispositivo y los archivos guardados o compartidos por separado. Al eliminar la app, esas copias se conservan.</p></section><section><h2>Correo de soporte</h2><p>Si nos escribes, usamos tu dirección de correo y la información que nos envíes para estudiar la consulta y responderte. No incluyas documentos privados ni datos de pago.</p></section><section><h2>Al visitar esta página</h2><p>El sitio se aloja en GitHub Pages. GitHub registra las direcciones IP por seguridad. Esos registros son independientes del contenido guardado en la app.</p></section>",
+        "contact": "<aside><h2>Consultas de privacidad</h2><p>Si preguntas por un correo anterior, indica el nombre de la app y la fecha del mensaje.</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "RoamQuill: Dépenses de voyage",
+      "subtitle": "Un total dans votre devise",
+      "support": {
+        "title": "Assistance",
+        "body": "<section><h2>Premiers pas</h2><ol><li>Créez un voyage et choisissez la devise du total.</li><li>Saisissez une dépense dans la devise du paiement et indiquez le taux de change.</li><li>Ouvrez le décompte et comparez les montants convertis.</li></ol></section><section><h2>Un nouveau taux modifie-t-il les dépenses passées ?</h2><p>Chaque dépense garde son taux. Ouvrez celle à corriger et vérifiez la devise d’origine.</p></section><section><h2>Comment retrouver mon accès à Pro ?</h2><p>Utilisez le compte Apple qui a servi à souscrire l’abonnement. Ouvrez l’écran Pro et touchez « Restaurer les achats ». Vérifiez le résultat avant tout nouvel achat. Cette opération vérifie l’accès à Pro et ne récupère pas les fichiers enregistrés.</p></section><section><h2>Gérer Pro</h2><p>Comparez vos voyages et vos taux de change. Les abonnements mensuel et annuel donnent accès aux mêmes fonctions. Pour changer de formule ou résilier votre abonnement, ouvrez la rubrique Abonnements de votre compte Apple. Supprimer l’app ne met pas fin à l’abonnement.</p></section>",
+        "contact": "<aside><h2>Demander de l’aide</h2><p>Précisez le modèle de votre appareil, la version d’iOS et les étapes qui ont précédé le problème. Ne joignez ni documents privés, ni noms, ni données de paiement.</p></aside>"
+      },
+      "privacy": {
+        "title": "Confidentialité",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Mise à jour du 26 décembre 2026</time></p><section><h2>Votre appareil et vos données</h2><p>RoamQuill conserve voyages, dépenses, taux, brouillons et copie de secours sur cet iPhone. L’app mémorise aussi sur cet iPhone votre dernier choix entre la formule mensuelle et la formule annuelle. Pour vous rappeler votre demande d’achat, cet iPhone conserve temporairement la formule choisie et l’heure de la demande. Aucune collecte de données personnelles, géolocalisation, publicité ou analyse. Apple gère les abonnements. Les voyages ne sont pas synchronisés. Supprimez l’app pour effacer les données locales. Vous gérez séparément les sauvegardes de l’appareil.</p></section><section><h2>Sauvegardes et copies</h2><p>Pensez aussi aux sauvegardes de l’appareil et aux fichiers enregistrés ou partagés séparément. Ces copies subsistent après la suppression de l’app.</p></section><section><h2>E-mail au service d’assistance</h2><p>Si vous nous écrivez, nous utilisons votre adresse e-mail et vos indications pour examiner votre demande et y répondre. N’envoyez ni documents privés ni coordonnées bancaires.</p></section><section><h2>Consultation de cette page</h2><p>Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité. Ces journaux sont distincts du contenu de l’app.</p></section>",
+        "contact": "<aside><h2>Questions sur la confidentialité</h2><p>Pour toute demande concernant un e-mail envoyé précédemment, indiquez le nom de l’app et la date du message.</p></aside>"
+      }
+    },
+    "it": {
+      "title": "RoamQuill: Spese di viaggio",
+      "subtitle": "Più valute, un solo totale",
+      "support": {
+        "title": "Assistenza",
+        "body": "<section><h2>Per iniziare</h2><ol><li>Crea un viaggio e scegli la valuta del totale.</li><li>Registra una spesa nella valuta del pagamento e indica il cambio.</li><li>Apri il riepilogo finale e confronta gli importi convertiti.</li></ol></section><section><h2>Un nuovo cambio modifica le vecchie spese?</h2><p>Ogni spesa conserva il proprio tasso. Apri la spesa da correggere e controlla la valuta originale.</p></section><section><h2>Come recupero l’accesso a Pro?</h2><p>Usa l’Apple Account con cui hai sottoscritto l’abbonamento. Apri la schermata Pro e scegli Ripristina acquisti. Controlla l’esito prima di acquistare di nuovo. Il ripristino verifica l’accesso a Pro e non recupera i file salvati.</p></section><section><h2>Gestire Pro</h2><p>Confronta viaggi e rivedi i cambi usati. Il piano mensile e quello annuale offrono le stesse funzioni. Per cambiare piano o annullare il rinnovo, apri Abbonamenti nel tuo Apple Account. Eliminare l’app non annulla l’abbonamento.</p></section>",
+        "contact": "<aside><h2>Chiedi assistenza</h2><p>Indica il modello del dispositivo, la versione di iOS e i passaggi che hanno preceduto il problema. Non includere file privati, nomi o dati di pagamento.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Aggiornamento del 26 dicembre 2026</time></p><section><h2>Dispositivo e dati</h2><p>RoamQuill conserva viaggi, spese, cambi, bozze e una copia di recupero su questo iPhone. L’app ricorda anche su questo iPhone se hai scelto il piano mensile o annuale. Come promemoria, l’iPhone conserva temporaneamente il piano e l’ora della richiesta di acquisto. Non raccogliamo dati personali e non usiamo posizione, pubblicità o servizi di analisi. Apple gestisce gli abbonamenti. I viaggi non si sincronizzano. Elimina l’app per rimuovere i dati locali. Gestisci a parte i backup del dispositivo.</p></section><section><h2>Backup e copie</h2><p>Controlla anche i backup del dispositivo e i file salvati o condivisi separatamente. Queste copie rimangono dopo l’eliminazione dell’app.</p></section><section><h2>Email di assistenza</h2><p>Se ci scrivi, usiamo il tuo indirizzo email e i dati che ci invii per esaminare la richiesta e risponderti. Non includere documenti privati o dati di pagamento.</p></section><section><h2>Visita a questa pagina</h2><p>Il sito è ospitato su GitHub Pages. GitHub registra gli indirizzi IP per motivi di sicurezza. Questi registri sono separati dai contenuti salvati nell’app.</p></section>",
+        "contact": "<aside><h2>Domande sulla privacy</h2><p>Se ci contatti per un’email precedente, indica il nome dell’app e la data del messaggio.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "RoamQuill 旅行の支出管理",
+      "subtitle": "現地通貨と円で残せる旅の家計簿",
+      "support": {
+        "title": "サポート",
+        "body": "<section><h2>はじめに</h2><ol><li>旅行を作成し、合計に使う通貨を選びます。</li><li>支払い時の通貨で金額を入力し、為替レートを記録します。</li><li>精算画面で換算後の金額を確認します。</li></ol></section><section><h2>新しい為替レートで過去の支出も変わりますか？</h2><p>支出ごとに入力時のレートが残ります。修正したい支出を開き、支払い時の通貨を確認してください。</p></section><section><h2>Proをもう一度使うには？</h2><p>購入時と同じApple Accountを使い、Proの画面で購入を復元します。再購入する前に結果を確認してください。復元できるのはProの利用権で、保存したファイルは復元されません。</p></section><section><h2>Pro の管理</h2><p>旅ごとの合計を比べ、日別のレートを確認。月払いと年払いで使える機能は同じです。プランの変更や解約は、Apple Account の「サブスクリプション」で行えます。アプリを削除しても解約にはなりません。</p></section>",
+        "contact": "<aside><h2>サポートに問い合わせる</h2><p>端末の機種、iOS のバージョン、問題が起きる直前の操作をお知らせください。個人名やお支払い情報、非公開のファイルは送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "プライバシー",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">2026年12月26日更新</time></p><section><h2>端末とデータ</h2><p>旅、支出、レート、下書き、復元用コピーはこのiPhoneに保存されます。最後に選んだ月額または年額のプランもこのiPhoneに記録します。購入リクエストのお知らせを表示するため、申請したプランと申請日時をこのiPhoneに一時保存します。個人情報の収集、位置情報の利用、広告配信、アクセス解析は行いません。サブスクリプションはAppleが処理します。旅の同期はありません。端末内のデータはアプリを削除すると消去されます。端末のバックアップは別途管理してください。</p></section><section><h2>バックアップとコピー</h2><p>端末のバックアップや、別の場所に保存・共有したファイルもご確認ください。これらのコピーはアプリを削除しても残ります。</p></section><section><h2>メールでのお問い合わせ</h2><p>返信と調査のために、メールアドレスとお送りいただいた内容を使用します。個人的な記録やお支払い情報は送信しないでください。</p></section><section><h2>このページへのアクセス</h2><p>このサイトはGitHub Pagesで公開しています。GitHubはセキュリティのため、アクセス元のIPアドレスを記録します。この記録はアプリ内のデータとは別に扱われます。</p></section>",
+        "contact": "<aside><h2>プライバシーに関するお問い合わせ</h2><p>以前のメールについてお問い合わせの際は、アプリ名と送信日をお知らせください。</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "RoamQuill: Gastos de viagem",
+      "subtitle": "Veja o total na sua moeda",
+      "support": {
+        "title": "Suporte",
+        "body": "<section><h2>Primeiros passos</h2><ol><li>Crie uma viagem e escolha a moeda do total.</li><li>Registre a despesa na moeda em que pagou e informe a cotação.</li><li>Abra o acerto de contas e compare os valores convertidos.</li></ol></section><section><h2>Uma cotação nova muda as despesas anteriores?</h2><p>Cada despesa mantém a própria cotação. Abra a que deseja corrigir e confira a moeda original.</p></section><section><h2>Como recupero o acesso ao Pro?</h2><p>Use a Conta Apple da assinatura. Na tela do Pro, toque em Restaurar compras e confira o resultado antes de comprar de novo. Esse processo verifica o acesso ao Pro e não recupera arquivos salvos.</p></section><section><h2>Como gerenciar o Pro</h2><p>Compare viagens e confira suas cotações. Os planos mensal e anual oferecem os mesmos recursos. Para trocar de plano ou cancelar a assinatura, acesse Assinaturas na sua Conta Apple. Apagar o app não cancela a assinatura.</p></section>",
+        "contact": "<aside><h2>Pedir ajuda</h2><p>Informe o modelo do aparelho, a versão do iOS e o que você fez antes do erro. Não envie arquivos pessoais, nomes nem dados de pagamento.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidade",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Atualizado em 26 de dezembro de 2026</time></p><section><h2>Seu dispositivo e seus dados</h2><p>O RoamQuill guarda viagens, gastos, cotações, rascunhos e uma cópia de recuperação neste iPhone. O app também lembra neste iPhone se você escolheu o plano mensal ou anual. Como lembrete, o iPhone guarda temporariamente o plano e o horário do pedido de compra. Não coletamos dados pessoais nem usamos localização, anúncios ou serviços de análise. A Apple processa as assinaturas. As viagens não são sincronizadas. Apague o app para remover os dados locais. Os backups do aparelho são gerenciados à parte.</p></section><section><h2>Backups e cópias</h2><p>Confira também os backups do aparelho e os arquivos que você salvou ou compartilhou em outros locais. Essas cópias permanecem quando você apaga o app.</p></section><section><h2>E-mail para o suporte</h2><p>Se você entrar em contato, usamos seu endereço de e-mail e as informações enviadas para analisar a solicitação e responder. Não envie documentos privados nem dados de pagamento.</p></section><section><h2>Ao visitar esta página</h2><p>Este site fica no GitHub Pages. O GitHub registra os endereços IP dos visitantes por segurança. Esses registros ficam separados do conteúdo salvo no app.</p></section>",
+        "contact": "<aside><h2>Dúvidas sobre privacidade</h2><p>Se a dúvida for sobre um e-mail anterior, informe o nome do app e a data da mensagem.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "RoamQuill 旅行多币种记账",
+      "subtitle": "每笔保留原币和汇率，回家一起算总账",
+      "support": {
+        "title": "使用帮助",
+        "body": "<section><h2>从这里开始</h2><ol><li>新建旅行，选好汇总时用的记账本币。</li><li>按付款时的当地货币记一笔支出，填入汇率。</li><li>打开结算页，核对换算后的金额。</li></ol></section><section><h2>换了汇率，以前的支出也会跟着变吗？</h2><p>每笔支出都保留当时输入的汇率。要更正时，打开那一笔，先核对付款币种。</p></section><section><h2>如何恢复 Pro？</h2><p>使用订阅时的 Apple 账户，打开 Pro 页面，轻点“恢复购买”。先查看结果，避免重复购买。恢复购买只核对 Pro 使用权，无法找回已删除的文件。</p></section><section><h2>管理 Pro 订阅</h2><p>对比多次旅行的花费，核对每笔汇率。月订阅和年订阅包含相同功能。要变更或取消订阅，请打开 Apple 账户里的“订阅”。删除 App 后，订阅仍会继续。</p></section>",
+        "contact": "<aside><h2>联系支持</h2><p>请说明设备型号、iOS 版本和出错前的操作。别附上私人文件、真实姓名或付款信息。</p></aside>"
+      },
+      "privacy": {
+        "title": "隐私说明",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">更新于 2026 年 12 月 26 日</time></p><section><h2>设备与数据</h2><p>RoamQuill 会将旅程、支出、汇率、草稿和一份恢复副本保存在这台 iPhone 上。它还会记住你在此 iPhone 上选择的最后计费周期。这台 iPhone 会临时保存订阅计划和购买请求时间，作为提醒。我们不收集任何个人数据，不使用位置、广告或分析服务。Apple 负责处理订阅。旅程不会同步。卸载应用可删除本地记录。设备备份由你自己另行管理。</p></section><section><h2>备份和副本</h2><p>请另外检查设备备份和自行保存、分享的文件。删除 App 后，这些副本仍可能保留。</p></section><section><h2>支持邮件</h2><p>如果你来信咨询，我们会用你的邮箱地址和来信内容排查问题并回复。请勿附上私人记录或付款资料。</p></section><section><h2>访问本页时</h2><p>本站由 GitHub Pages 托管。出于安全考虑，GitHub 会记录访客的 IP 地址。网页访问记录与 App 内保存的内容分开处理。</p></section>",
+        "contact": "<aside><h2>隐私问题</h2><p>如需查询之前发来的邮件，请注明应用名称和发送日期。</p></aside>"
+      }
+    }
+  }
+}

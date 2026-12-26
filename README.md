@@ -57,3 +57,9 @@ Follow AGENTS.md for the sole approved origin and GitHub-managed www exception. 
 Use the HTTPS URL-prefix property for the entire host, https://fushui1.github.io/. Submit https://fushui1.github.io/sitemap.xml there. The combined sitemap includes the Browser Tools Studio paths. Keep the project sitemap available for existing references. No separate project property is required.
 
 Preserve googlea03c27d9bdf05ed5.html at the host root and under /extension-studio/. The root file maintains ownership. The project file preserves an existing public URL. Check both files and the robots.txt sitemap declaration on every build. Keep reports and account data out of both Pages repositories.
+
+## Support and privacy before a product launch
+
+For an iOS app with no marketing page, use content/ios-help/{slug}.json and ios/assets/{slug}.png. Follow chordharbor.json. Supply the seven iOS locales and Simplified Chinese (zh-Hans at zh-hans). Both documents need a title, body and contact section in each language. Include sample tasks, recovery, subscription terms and app-specific privacy details. Keep email support and website hosting separate from in-app data practices.
+
+Only the support and privacy routes exist for these entries. The iOS directory links to both and each document switches among all eight languages. Leave store and overview URLs empty until available. When adding an overview, retain all sixteen URLs, their language switch and their lock entries. The normal overview generator alone covers only seven languages.

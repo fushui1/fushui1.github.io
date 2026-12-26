@@ -6,7 +6,7 @@ import sys
 from urllib.parse import urljoin, urlsplit, unquote
 from xml.etree import ElementTree as ET
 from lxml import html
-from build import ROOT, ORIGIN, STUDIO, EMAIL, WAFFO, APPS, EXT, LOCALES, path, read
+from build import ROOT, ORIGIN, STUDIO, EMAIL, WAFFO, APPS, GUIDES, GUIDE_LANGS, EXT, LOCALES, path, read
 
 PROJECT = ROOT.parent/'extension-studio/docs'
 
@@ -75,7 +75,8 @@ def verify():
         langs={a.get('hreflang'):a.get('href') for a in doc.xpath('//link[@hreflang]')}
         if key.startswith(('/ios/','/mac/')):
             os=key.split('/')[1]
-            assert set(langs)==set(LOCALES[os])|{'x-default'} and langs['x-default']==langs['en-US'],key
+            expected_languages=GUIDE_LANGS if os=='ios' and key.split('/')[2] in GUIDES else LOCALES[os]
+            assert set(langs)==set(expected_languages)|{'x-default'} and langs['x-default']==langs['en-US'],key
             assert langs[doc.get('lang')]==canon,key
             assert {a.get('hreflang'):ORIGIN+a.get('href') for a in doc.xpath('//a[@hreflang]')}=={k:v for k,v in langs.items() if k!='x-default'},key
             alternatives[canon]=langs
@@ -117,6 +118,21 @@ def verify():
                     route=path(os,loc,key,m)
                     assert route in pages[path(os,loc)].xpath('//a/@href') and route in overview.xpath('//a/@href'),route
                     assert pages[route].xpath('//main//a[starts-with(@href,"mailto:")]'),route
+    for slug,app in GUIDES.items():
+        for lang,rec in app['locales'].items():
+            for mode in ('support','privacy'):
+                route=path('ios',lang,slug,mode)
+                doc=pages[route]
+                if lang in LOCALES['ios']:
+                    assert route in pages[path('ios',lang)].xpath('//a/@href'),route
+                assert doc.get('lang')==lang and app['name'] in doc.xpath('string(//h1)'),route
+                assert len(doc.xpath('//main//h2'))>=3 and len(doc.xpath('//main//a[starts-with(@href,"mailto:")]'))==1,route
+                assert len(doc.xpath('//main//nav[contains(@class,"tabs")]/a'))==2
+                assert not doc.xpath('//main//a[contains(@href,"apps.apple.com")]'),route
+                if mode=='support':
+                    assert len(doc.xpath('//main//ol/li'))==3
+                else:
+                    assert doc.xpath('//time/@datetime')
     if '--lock' in sys.argv:
         lock.write_text('\n'.join(sorted(files))+'\n')
     print(len(pages),'HTML,',len(urls),'indexable,',len(files),'public files,',len(frozen),'locked URLs,',len(alternatives),'localized pages,',len(EXT),'extensions')

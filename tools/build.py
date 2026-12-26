@@ -45,6 +45,14 @@ HELP = {r['id']:r for r in csv.DictReader(read('content/mac-help.tsv').splitline
 EXAMPLES = {key:details for key,*details in csv.reader(read('content/examples.tsv').splitlines(),delimiter='\t')}
 EXT = json.loads(read('content/extensions.json'))
 APPS = {os:{p.stem:json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT/'content'/os).glob('*.json'))} for os in LOCALES}
+# Apps with support and privacy URLs can be published before a store listing.
+GUIDES={p.stem:json.loads(p.read_text()) for p in sorted((ROOT/'content/ios-help').glob('*.json'))}
+GUIDE_LANGS={**LOCALES['ios'],'zh-Hans':'zh-hans'}
+assert not set(GUIDES).intersection(APPS['ios'])
+UI['zh-Hans']=dict(language='简体中文',all='全部工具',extensions='浏览器扩展',ios='iOS 应用',mac='Mac 应用',skip='跳到正文',contact='联系开发者')
+def language_paths(os,slug):
+    return GUIDE_LANGS if os=='ios' and slug in GUIDES else LOCALES[os]
+
 RELATIONS = [
     'hourweft meetspur', 'citesprig issuegrove', 'takethread issuegrove',
     'batchpetal hoursheaf rotanook', 'drawpivot rotanook hoursheaf', 'jambtrace snagquill printinlay',
@@ -56,7 +64,7 @@ RELATIONS = [
 
 def path(os, lang=EN, slug='', mode=''):
     # Store support URLs use two distinct, immutable schemes.
-    folder = LOCALES[os].get(lang, LOCALES[os][EN])
+    folder = language_paths(os,slug).get(lang, LOCALES[os][EN])
     base = '/' + os + '/' + (slug+'/' if slug else '')
     if mode and os=='ios':
         return base + folder + '/' + mode + '/'
@@ -91,7 +99,7 @@ def render(route, title, desc, body, *, os='', lang=EN, slug='', mode='', image=
         INDEX[os or 'root'].append(url)
     langs = switch = ''
     if os:
-        alternatives = {l:path(os,l,slug,mode) for l in LOCALES[os]}
+        alternatives = {l:path(os,l,slug,mode) for l in language_paths(os,slug)}
         assert route == alternatives[lang]
         options = ''.join(f'<a href="{u}" lang="{l}" hreflang="{l}"' +
                           (' aria-current="page"' if lang==l else '') + f'>{UI[l]["language"]}</a>'
@@ -111,7 +119,7 @@ def render(route, title, desc, body, *, os='', lang=EN, slug='', mode='', image=
             for i,(u,name) in enumerate([('/','Fushui'),*crumbs],1)]))
     ld = json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     primary = [(STUDIO,t['extensions']),(path('ios',lang),t['ios']),(path('mac',lang),t['mac'])]
-    locale={'ko':'ko_KR','ja':'ja_JP','it':'it_IT','zh-Hant':'zh_TW'}.get(lang,lang.replace('-', '_'))
+    locale={'ko':'ko_KR','ja':'ja_JP','it':'it_IT','zh-Hant':'zh_TW','zh-Hans':'zh_CN'}.get(lang,lang.replace('-', '_'))
     nav = ''.join(link(u,n,'current' if os and u.startswith('/'+os+'/') else '') for u,n in primary)
     verification = f'<meta name="waffo-verify" content="{WAFFO}">' if route=='/' else ''
     if route=='/':
@@ -216,6 +224,18 @@ def home():
            '<div class="wrap lead"><h1>Page not found</h1><p>Find your app, its support page or its privacy policy in the directory.</p>'+link('/','All tools →','button')+'</div>',index=False)
 
 
+def guides(lang):
+    cards=[]
+    for slug,app in GUIDES.items():
+        rec=app['locales'][lang]
+        links=''.join(link(path('ios',lang,slug,k),rec[k]['title']) for k in ('support','privacy'))
+        cards.append(f'''<div class="card" data-item="{h(app['name']+' '+rec['subtitle'])}">{icon('ios',slug)}
+<span><a href="{path('ios',lang,slug,'support')}"><strong>{h(app['name'])}</strong><span>{h(rec['subtitle'])}</span></a>
+<span class="shortcuts">{links}</span></span></div>''')
+    title=next(iter(GUIDES.values()))['locales'][lang]
+    return f'''<section class="wrap group ios" data-group id="guides"><div class="row"><h2>{h(title['support']['title'])} · {h(title['privacy']['title'])}</h2></div><div class="grid">{''.join(cards)}</div></section>'''
+
+
 def directory(os,lang):
     t=UI[lang]
     title=t[os]
@@ -226,18 +246,23 @@ def directory(os,lang):
 <p>{desc}</p>{finder(t)}</div><div class="swatch">{icons}</div></div></section>'''
     route=path(os,lang)
     render(route,title+' · '+t['contact']+' | Fushui',desc,
-           body+empty(t)+group(os,lang),os=os,lang=lang,search=True,structured=collection(entries),
+           body+empty(t)+group(os,lang)+(guides(lang) if os=='ios' and GUIDES else ''),os=os,lang=lang,search=True,structured=collection(entries),
            crumbs=[(route,title)],image='/'+os+'/assets/'+next(iter(APPS[os]))+'.png')
 
 
 def product(os,lang,key,mode=''):
     t=UI[lang]
-    app=APPS[os][key]
+    guide=os=='ios' and key in GUIDES
+    app=GUIDES[key] if guide else APPS[os][key]
     r=app['locales'][lang]
     name=app['name']
     root=path(os,lang,key)
     route=path(os,lang,key,mode)
-    tabs=[('',t['overview']),('support',r['support']['title']),('privacy',r['privacy']['title'])]
+    tabs=[('support',r['support']['title']),('privacy',r['privacy']['title'])]
+    if guide:
+        assert mode in ('support','privacy')
+    else:
+        tabs.insert(0,('',t['overview']))
     links=''.join(f'<a href="{path(os,lang,key,k)}"'+(' aria-current="page"' if k==mode else '')+f'>{h(label)}</a>' for k,label in tabs)
     title=r['title']+' · '+LABEL[os] if not mode else name+' · '+r[mode]['title']+' · '+LABEL[os]
     if mode=='support':
@@ -246,7 +271,9 @@ def product(os,lang,key,mode=''):
         title=r['title']+' · '+t[os]
     heading=r['title'] if not mode else name+' · '+r[mode]['title']
     crumbs=[(path(os,lang),t[os]),(root,name)]
-    if mode:
+    if guide:
+        crumbs=[(path(os,lang),t[os]),(route,heading)]
+    elif mode:
         crumbs.append((route,r[mode]['title']))
     head=f'''<div class="wrap product {os}"><a class="back" href="{path(os,lang)}">← {t[os]}</a>
 <div class="identity">{icon(os,key,84)}<div><h1>{h(heading)}</h1><p>{h(r['subtitle'])}</p></div></div>
@@ -307,11 +334,11 @@ def product(os,lang,key,mode=''):
         if store:
             structured['installUrl']=app['store']
     related=list(dict.fromkeys(w for row in RELATIONS if key in row.split() for w in row.split() if w!=key and w in APPS[os]))[:3]
-    if not related:
+    if not guide and not related:
         raise ValueError('Add a related group for '+key)
     if lang==EN and key in ('commaloom','tableskiff') and mode!='privacy':
         body+='<p class="bridge">'+link(STUDIO+'tablattice/guides/csv-leading-zeros/','Spreadsheet guide · Keep leading zeros and long IDs when opening a CSV →')+'</p>'
-    if mode!='privacy':
+    if not guide and mode!='privacy':
         body+=f'<section class="related"><h2>{t["related"]}</h2><div class="grid">'+''.join(card(os,lang,s) for s in related)+'</div></section>'
     render(route,title,desc,head+body+'</div>',os=os,lang=lang,slug=key,mode=mode,image=image,
            structured=structured,crumbs=crumbs,index=not (os=='mac' and mode=='privacy'))
@@ -326,6 +353,11 @@ def build():
                 assert re.fullmatch('[a-z0-9-]+',key) and set(app['locales'])==set(langs)
                 for mode in ('','support','privacy'):
                     product(os,lang,key,mode)
+    for key,app in GUIDES.items():
+        assert re.fullmatch('[a-z0-9-]+',key) and set(app['locales'])==set(GUIDE_LANGS)
+        for lang in GUIDE_LANGS:
+            for mode in ('support','privacy'):
+                product('ios',lang,key,mode)
     for section,urls in INDEX.items():
         prefix='' if section=='root' else section+'/'
         if not prefix:

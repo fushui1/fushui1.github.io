@@ -48,7 +48,7 @@ server.listen(0,'127.0.0.1',async()=>{
       checked++
     }
     const p=await browser.newPage()
-    for(const args of [['/',1350,'home'],['/',390,'mobile'],['/mac/',1280,'mac'],['/ios/drawpivot/',1280,'app'],['/ios/batchpetal/ja/support/',390,'jp','dark'],['/mac/commaloom/',1320,'csv'],['/extension-studio/',1340,'studio'],['/extension-studio/tablattice/guides/export-paginated-tables/',390,'guide']])await test(p,...args)
+    for(const args of [['/',1350,'home'],['/',390,'mobile'],['/mac/',1280,'mac'],['/ios/drawpivot/',1280,'app'],['/ios/batchpetal/ja/support/',390,'jp','dark'],['/ios/chordharbor/zh-hans/support/',390,'ios-cn'],['/ios/roamquill/de/privacy/',320,'policy-de','dark'],['/ios/pt-br/',1280,'ios-br'],['/mac/commaloom/',1320,'csv'],['/extension-studio/',1340,'studio'],['/extension-studio/tablattice/guides/export-paginated-tables/',390,'guide']])await test(p,...args)
     if (!process.argv.includes('--quick')){
       let routes=roots.flatMap((root,i)=>fs.globSync('**/index.html',{cwd:root}).map(f=>(i?'/extension-studio/':'/')+f.slice(0,-10)))
       await Promise.all(Array.from({length:4},async()=>{

@@ -1,0 +1,117 @@
+{
+  "name": "FrameDuet",
+  "locales": {
+    "en-US": {
+      "title": "FrameDuet: Sports Video",
+      "subtitle": "Compare two moves in sync",
+      "support": {
+        "title": "Support",
+        "body": "<section><h2>Getting started</h2><ol><li>Import two clips you have permission to use.</li><li>Mark the moment of contact in both clips.</li><li>Move through the two clips together to compare the swings.</li></ol></section><section><h2>Why are the swings out of sync?</h2><p>Check the contact frame in each clip. Align the same moment in the action, even if the frame rates differ.</p></section><section><h2>How do I get Pro back?</h2><p>Use the Apple Account that paid for the subscription. Open the Pro screen, choose Restore Purchases and check the result before trying to buy again. This checks access to Pro, not your saved files.</p></section><section><h2>Managing Pro</h2><p>Save sessions and share weekly notes. Monthly and annual plans unlock the same features. You can change or cancel your plan in your Apple Account under Subscriptions. Deleting the app does not cancel your subscription.</p></section>",
+        "contact": "<aside><h2>Get help</h2><p>Include your device model, iOS version and the steps that led to the problem. Leave out private files, names and payment details.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Last updated December 26, 2026</time></p><section><h2>Your device and your data</h2><p>Only import clips you may use. Selected clips, codes, notes and recordings stay on this device. No face recognition, tracking or team uploads. The microphone is used only for voice notes. Start a new comparison to clear the draft. Swipe a lesson to delete it. Shared copies stay with their recipients. Apple handles purchases.</p></section><section><h2>Backups and copies</h2><p>Check device backups and files you’ve saved or shared separately. Removing the app does not remove those copies.</p></section><section><h2>Support email</h2><p>If you contact us, we use your email address and the details you send to investigate and reply. Leave out private records and payment details.</p></section><section><h2>Visiting this page</h2><p>GitHub Pages hosts this site. GitHub records visitors’ IP addresses for security. These web logs are separate from content stored in the app.</p></section>",
+        "contact": "<aside><h2>Questions about privacy</h2><p>For help with an email you sent us, mention the app and the date of your message.</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "FrameDuet: Sportvideo",
+      "subtitle": "Zwei Bewegungen im Vergleich",
+      "support": {
+        "title": "Hilfe",
+        "body": "<section><h2>Erste Schritte</h2><ol><li>Importiere zwei Videos, die du verwenden darfst.</li><li>Markiere in beiden den Treffpunkt des Balls.</li><li>Geh beide Videos gleichzeitig durch und vergleiche die Schläge.</li></ol></section><section><h2>Warum laufen die Schläge nicht synchron?</h2><p>Kontrolliere in jedem Video das Bild beim Ballkontakt. Wähle denselben Moment der Bewegung, auch bei unterschiedlicher Bildrate.</p></section><section><h2>Wie bekomme ich wieder Zugriff auf Pro?</h2><p>Nutze den Apple Account, über den das Abo läuft. Öffne die Pro-Ansicht und wähle „Käufe wiederherstellen“. Prüfe das Ergebnis, bevor du erneut kaufst. Damit wird dein Zugang geprüft. Gespeicherte Dateien werden nicht wiederhergestellt.</p></section><section><h2>Pro verwalten</h2><p>Einheiten sichern und Wochenberichte teilen. Monats- und Jahresabo bieten dieselben Funktionen. Unter „Abonnements“ in deinem Apple Account kannst du den Tarif wechseln oder kündigen. Wenn du die App löschst, läuft das Abo weiter.</p></section>",
+        "contact": "<aside><h2>Hilfe anfordern</h2><p>Nenne bitte dein Gerätemodell, die iOS-Version und die Schritte vor dem Fehler. Lass private Dateien, Namen und Zahlungsdaten weg.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Stand vom 26. Dezember 2026</time></p><section><h2>Gerät und Daten</h2><p>Nutze nur freigegebene Videos. Gewählte Clips, Kürzel, Notizen und Aufnahmen bleiben auf dem Gerät. Keine Gesichtserkennung, kein Tracking und kein Team-Upload. Das Mikrofon dient nur für Sprachnotizen. Ein neuer Vergleich löscht den Entwurf. Wische zum Löschen über eine Einheit. Geteilte Kopien bleiben beim Empfänger. Apple wickelt Käufe ab.</p></section><section><h2>Backups und Kopien</h2><p>Prüfe auch Gerätebackups sowie separat gesicherte oder geteilte Dateien. Diese Kopien bleiben beim Löschen der App erhalten.</p></section><section><h2>E-Mail an den Support</h2><p>Wenn du uns schreibst, verwenden wir deine E-Mail-Adresse und deine Angaben, um die Anfrage zu prüfen und dir zu antworten. Schicke uns keine privaten Unterlagen oder Zahlungsdaten.</p></section><section><h2>Besuch dieser Seite</h2><p>Diese Seite wird über GitHub Pages bereitgestellt. GitHub protokolliert IP-Adressen aus Sicherheitsgründen. Diese Protokolle sind von den in der App gespeicherten Inhalten getrennt.</p></section>",
+        "contact": "<aside><h2>Fragen zum Datenschutz</h2><p>Bei Fragen zu einer früheren E-Mail nenne uns bitte die App und das Datum der Nachricht.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "FrameDuet: Vídeo deportivo",
+      "subtitle": "Sincroniza dos movimientos",
+      "support": {
+        "title": "Ayuda",
+        "body": "<section><h2>Primeros pasos</h2><ol><li>Importa dos vídeos que tengas permiso para usar.</li><li>Marca el instante del impacto en ambos.</li><li>Desplázate por los dos vídeos a la vez y compara los golpes.</li></ol></section><section><h2>¿Por qué se ven desfasados los golpes?</h2><p>Revisa el fotograma del impacto en cada vídeo. Alinea el mismo punto del gesto aunque cambien los fotogramas por segundo.</p></section><section><h2>¿Cómo recupero el acceso a Pro?</h2><p>Usa la cuenta de Apple con la que contrataste la suscripción. Abre la pantalla de Pro, elige Restaurar compras y comprueba el resultado antes de volver a comprar. Así se verifica el acceso a Pro, sin recuperar archivos guardados.</p></section><section><h2>Gestionar Pro</h2><p>Guarda sesiones y comparte notas semanales. Los planes mensual y anual incluyen las mismas funciones. Puedes cambiar de plan o cancelar la suscripción en Suscripciones, dentro de tu cuenta de Apple. Eliminar la app no cancela la suscripción.</p></section>",
+        "contact": "<aside><h2>Pedir ayuda</h2><p>Indica el modelo del dispositivo, la versión de iOS y qué hiciste justo antes del fallo. Omite los nombres, los archivos privados y los datos de pago.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidad",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Actualización del 26 de diciembre de 2026</time></p><section><h2>Tu dispositivo y tus datos</h2><p>Usa solo vídeos autorizados. Vídeos, códigos, notas y grabaciones se guardan en este dispositivo. No hay reconocimiento facial, rastreo ni carga a equipos. El micrófono solo se usa para notas de voz. Inicia otra comparación para borrar el borrador. Desliza una sesión para eliminarla. Las copias compartidas quedan con el destinatario. Apple gestiona las compras.</p></section><section><h2>Copias de seguridad y archivos compartidos</h2><p>Revisa también las copias de seguridad del dispositivo y los archivos guardados o compartidos por separado. Al eliminar la app, esas copias se conservan.</p></section><section><h2>Correo de soporte</h2><p>Si nos escribes, usamos tu dirección de correo y la información que nos envíes para estudiar la consulta y responderte. No incluyas documentos privados ni datos de pago.</p></section><section><h2>Al visitar esta página</h2><p>El sitio se aloja en GitHub Pages. GitHub registra las direcciones IP por seguridad. Esos registros son independientes del contenido guardado en la app.</p></section>",
+        "contact": "<aside><h2>Consultas de privacidad</h2><p>Si preguntas por un correo anterior, indica el nombre de la app y la fecha del mensaje.</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "FrameDuet: Vidéo de sport",
+      "subtitle": "Deux gestes synchronisés",
+      "support": {
+        "title": "Assistance",
+        "body": "<section><h2>Premiers pas</h2><ol><li>Importez deux vidéos que vous avez le droit d’utiliser.</li><li>Marquez l’instant de l’impact dans chacune.</li><li>Faites défiler les deux vidéos ensemble pour comparer les gestes.</li></ol></section><section><h2>Pourquoi les frappes sont-elles décalées ?</h2><p>Vérifiez l’image de l’impact dans chaque vidéo. Choisissez le même instant du geste, même si les cadences diffèrent.</p></section><section><h2>Comment retrouver mon accès à Pro ?</h2><p>Utilisez le compte Apple qui a servi à souscrire l’abonnement. Ouvrez l’écran Pro et touchez « Restaurer les achats ». Vérifiez le résultat avant tout nouvel achat. Cette opération vérifie l’accès à Pro et ne récupère pas les fichiers enregistrés.</p></section><section><h2>Gérer Pro</h2><p>Gardez vos séances et partagez vos bilans. Les abonnements mensuel et annuel donnent accès aux mêmes fonctions. Pour changer de formule ou résilier votre abonnement, ouvrez la rubrique Abonnements de votre compte Apple. Supprimer l’app ne met pas fin à l’abonnement.</p></section>",
+        "contact": "<aside><h2>Demander de l’aide</h2><p>Précisez le modèle de votre appareil, la version d’iOS et les étapes qui ont précédé le problème. Ne joignez ni documents privés, ni noms, ni données de paiement.</p></aside>"
+      },
+      "privacy": {
+        "title": "Confidentialité",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Mise à jour du 26 décembre 2026</time></p><section><h2>Votre appareil et vos données</h2><p>Utilisez uniquement des vidéos autorisées. Vidéos, codes, notes et enregistrements restent sur cet appareil. Ni reconnaissance faciale, ni suivi, ni envoi à une équipe. Le micro sert aux notes vocales. Une nouvelle comparaison efface le brouillon. Balayez une séance pour la supprimer. Les destinataires conservent les copies partagées. Apple gère les achats.</p></section><section><h2>Sauvegardes et copies</h2><p>Pensez aussi aux sauvegardes de l’appareil et aux fichiers enregistrés ou partagés séparément. Ces copies subsistent après la suppression de l’app.</p></section><section><h2>E-mail au service d’assistance</h2><p>Si vous nous écrivez, nous utilisons votre adresse e-mail et vos indications pour examiner votre demande et y répondre. N’envoyez ni documents privés ni coordonnées bancaires.</p></section><section><h2>Consultation de cette page</h2><p>Ce site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP à des fins de sécurité. Ces journaux sont distincts du contenu de l’app.</p></section>",
+        "contact": "<aside><h2>Questions sur la confidentialité</h2><p>Pour toute demande concernant un e-mail envoyé précédemment, indiquez le nom de l’app et la date du message.</p></aside>"
+      }
+    },
+    "it": {
+      "title": "FrameDuet: Video sportivi",
+      "subtitle": "Due gesti in sincrono",
+      "support": {
+        "title": "Assistenza",
+        "body": "<section><h2>Per iniziare</h2><ol><li>Importa due video che hai il permesso di usare.</li><li>Segna il momento dell’impatto in entrambi.</li><li>Scorri i video insieme e confronta i colpi.</li></ol></section><section><h2>Perché i colpi sono fuori sincrono?</h2><p>Controlla il fotogramma dell’impatto in ciascun video. Allinea lo stesso istante del gesto anche se i video hanno frequenze diverse.</p></section><section><h2>Come recupero l’accesso a Pro?</h2><p>Usa l’Apple Account con cui hai sottoscritto l’abbonamento. Apri la schermata Pro e scegli Ripristina acquisti. Controlla l’esito prima di acquistare di nuovo. Il ripristino verifica l’accesso a Pro e non recupera i file salvati.</p></section><section><h2>Gestire Pro</h2><p>Salva le lezioni e condividi i riepiloghi. Il piano mensile e quello annuale offrono le stesse funzioni. Per cambiare piano o annullare il rinnovo, apri Abbonamenti nel tuo Apple Account. Eliminare l’app non annulla l’abbonamento.</p></section>",
+        "contact": "<aside><h2>Chiedi assistenza</h2><p>Indica il modello del dispositivo, la versione di iOS e i passaggi che hanno preceduto il problema. Non includere file privati, nomi o dati di pagamento.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Aggiornamento del 26 dicembre 2026</time></p><section><h2>Dispositivo e dati</h2><p>Usa solo video autorizzati. Video, codici, note e registrazioni restano sul dispositivo. Nessun riconoscimento facciale, tracciamento o invio al team. Il microfono serve solo per le note vocali. Un nuovo confronto elimina la bozza. Scorri su una lezione per eliminarla. Le copie condivise restano ai destinatari. Apple gestisce gli acquisti.</p></section><section><h2>Backup e copie</h2><p>Controlla anche i backup del dispositivo e i file salvati o condivisi separatamente. Queste copie rimangono dopo l’eliminazione dell’app.</p></section><section><h2>Email di assistenza</h2><p>Se ci scrivi, usiamo il tuo indirizzo email e i dati che ci invii per esaminare la richiesta e risponderti. Non includere documenti privati o dati di pagamento.</p></section><section><h2>Visita a questa pagina</h2><p>Il sito è ospitato su GitHub Pages. GitHub registra gli indirizzi IP per motivi di sicurezza. Questi registri sono separati dai contenuti salvati nell’app.</p></section>",
+        "contact": "<aside><h2>Domande sulla privacy</h2><p>Se ci contatti per un’email precedente, indica il nome dell’app e la data del messaggio.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "FrameDuet スポーツ動画比較",
+      "subtitle": "打点を合わせてフォームをコマ送り",
+      "support": {
+        "title": "サポート",
+        "body": "<section><h2>はじめに</h2><ol><li>使用許可のある動画を2本読み込みます。</li><li>両方の動画でインパクトの瞬間に印を付けます。</li><li>2本を同時に動かしてスイングを比べます。</li></ol></section><section><h2>スイングがずれて見えるときは？</h2><p>各動画でボールに当たったコマを確認してください。フレームレートが違っても、動作の同じ瞬間を基準にします。</p></section><section><h2>Proをもう一度使うには？</h2><p>購入時と同じApple Accountを使い、Proの画面で購入を復元します。再購入する前に結果を確認してください。復元できるのはProの利用権で、保存したファイルは復元されません。</p></section><section><h2>Pro の管理</h2><p>選手ごとに記録を残して週ごとのメモを共有。月払いと年払いで使える機能は同じです。プランの変更や解約は、Apple Account の「サブスクリプション」で行えます。アプリを削除しても解約にはなりません。</p></section>",
+        "contact": "<aside><h2>サポートに問い合わせる</h2><p>端末の機種、iOS のバージョン、問題が起きる直前の操作をお知らせください。個人名やお支払い情報、非公開のファイルは送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "プライバシー",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">2026年12月26日更新</time></p><section><h2>端末とデータ</h2><p>利用許可のある動画だけを使用してください。動画、コード、メモ、録音はこの端末に保存されます。顔認識、追跡、チームへのアップロードは行いません。マイクは音声メモ専用です。新しい比較を始めると下書きが消えます。レッスンはスワイプで削除できます。共有先のコピーは残ります。購入はAppleが処理します。</p></section><section><h2>バックアップとコピー</h2><p>端末のバックアップや、別の場所に保存・共有したファイルもご確認ください。これらのコピーはアプリを削除しても残ります。</p></section><section><h2>メールでのお問い合わせ</h2><p>返信と調査のために、メールアドレスとお送りいただいた内容を使用します。個人的な記録やお支払い情報は送信しないでください。</p></section><section><h2>このページへのアクセス</h2><p>このサイトはGitHub Pagesで公開しています。GitHubはセキュリティのため、アクセス元のIPアドレスを記録します。この記録はアプリ内のデータとは別に扱われます。</p></section>",
+        "contact": "<aside><h2>プライバシーに関するお問い合わせ</h2><p>以前のメールについてお問い合わせの際は、アプリ名と送信日をお知らせください。</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "FrameDuet: Vídeo esportivo",
+      "subtitle": "Dois movimentos em sincronia",
+      "support": {
+        "title": "Suporte",
+        "body": "<section><h2>Primeiros passos</h2><ol><li>Importe dois vídeos que você tenha autorização para usar.</li><li>Marque o instante do contato com a bola em cada um.</li><li>Avance nos dois vídeos juntos e compare os movimentos.</li></ol></section><section><h2>Por que as batidas estão fora de sincronia?</h2><p>Confira o quadro de contato em cada vídeo. Alinhe o mesmo instante do movimento, mesmo com taxas de quadros diferentes.</p></section><section><h2>Como recupero o acesso ao Pro?</h2><p>Use a Conta Apple da assinatura. Na tela do Pro, toque em Restaurar compras e confira o resultado antes de comprar de novo. Esse processo verifica o acesso ao Pro e não recupera arquivos salvos.</p></section><section><h2>Como gerenciar o Pro</h2><p>Salve aulas e compartilhe notas da semana. Os planos mensal e anual oferecem os mesmos recursos. Para trocar de plano ou cancelar a assinatura, acesse Assinaturas na sua Conta Apple. Apagar o app não cancela a assinatura.</p></section>",
+        "contact": "<aside><h2>Pedir ajuda</h2><p>Informe o modelo do aparelho, a versão do iOS e o que você fez antes do erro. Não envie arquivos pessoais, nomes nem dados de pagamento.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidade",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">Atualizado em 26 de dezembro de 2026</time></p><section><h2>Seu dispositivo e seus dados</h2><p>Use apenas vídeos autorizados. Vídeos, códigos, notas e gravações ficam neste dispositivo. Não há reconhecimento facial, rastreamento ou envio a equipes. O microfone serve só para notas de voz. Uma nova comparação apaga o rascunho. Deslize para apagar uma aula. As cópias compartilhadas ficam com quem as recebeu. A Apple processa as compras.</p></section><section><h2>Backups e cópias</h2><p>Confira também os backups do aparelho e os arquivos que você salvou ou compartilhou em outros locais. Essas cópias permanecem quando você apaga o app.</p></section><section><h2>E-mail para o suporte</h2><p>Se você entrar em contato, usamos seu endereço de e-mail e as informações enviadas para analisar a solicitação e responder. Não envie documentos privados nem dados de pagamento.</p></section><section><h2>Ao visitar esta página</h2><p>Este site fica no GitHub Pages. O GitHub registra os endereços IP dos visitantes por segurança. Esses registros ficam separados do conteúdo salvo no app.</p></section>",
+        "contact": "<aside><h2>Dúvidas sobre privacidade</h2><p>Se a dúvida for sobre um e-mail anterior, informe o nome do app e a data da mensagem.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "FrameDuet 运动视频对比",
+      "subtitle": "对齐击球瞬间，并排回放两段动作",
+      "support": {
+        "title": "使用帮助",
+        "body": "<section><h2>从这里开始</h2><ol><li>导入两段有权使用的视频。</li><li>分别标出触球的一帧。</li><li>同步拖动两段视频，对比挥拍动作。</li></ol></section><section><h2>两次击球为什么没对齐？</h2><p>分别检查两个触球标记。即使帧率不同，也要选中同一个动作发生的瞬间。</p></section><section><h2>如何恢复 Pro？</h2><p>使用订阅时的 Apple 账户，打开 Pro 页面，轻点“恢复购买”。先查看结果，避免重复购买。恢复购买只核对 Pro 使用权，无法找回已删除的文件。</p></section><section><h2>管理 Pro 订阅</h2><p>保存训练对比，分享每周的指导笔记。月订阅和年订阅包含相同功能。要变更或取消订阅，请打开 Apple 账户里的“订阅”。删除 App 后，订阅仍会继续。</p></section>",
+        "contact": "<aside><h2>联系支持</h2><p>请说明设备型号、iOS 版本和出错前的操作。别附上私人文件、真实姓名或付款信息。</p></aside>"
+      },
+      "privacy": {
+        "title": "隐私说明",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-26\">更新于 2026 年 12 月 26 日</time></p><section><h2>设备与数据</h2><p>请只导入有权使用的视频。选中的片段、编号、笔记和录音都保存在本机。FrameDuet 不识别人脸，不跟踪用户，也不会把视频上传给团队。麦克风只用于录制语音笔记。新建对比会清空草稿，你也可以轻点课程将它删除。已分享的副本仍由接收人保管。购买由 Apple 处理。</p></section><section><h2>备份和副本</h2><p>请另外检查设备备份和自行保存、分享的文件。删除 App 后，这些副本仍可能保留。</p></section><section><h2>支持邮件</h2><p>如果你来信咨询，我们会用你的邮箱地址和来信内容排查问题并回复。请勿附上私人记录或付款资料。</p></section><section><h2>访问本页时</h2><p>本站由 GitHub Pages 托管。出于安全考虑，GitHub 会记录访客的 IP 地址。网页访问记录与 App 内保存的内容分开处理。</p></section>",
+        "contact": "<aside><h2>隐私问题</h2><p>如需查询之前发来的邮件，请注明应用名称和发送日期。</p></aside>"
+      }
+    }
+  }
+}
