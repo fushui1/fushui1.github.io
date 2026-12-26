@@ -3,7 +3,7 @@
   "locales": {
     "en-US": {
       "title": "Home Maintenance: RefillChime",
-      "subtitle": "Filter reminders & change log",
+      "subtitle": "Filter changes and spare stock",
       "description": "When did you last change the water filter? Check the date, how many spares you have and when the next change is due.\n\nTrack replacements, stock and reminders for up to five active items for free. Pro adds more items, a combined shopping list and batch label printing. Pro is a one-time purchase with no subscription.\n\nWork offline without creating an app account. Your records are saved on this iPhone. If you choose to sync, you’ll need an Apple Account and space in iCloud.",
       "example": "At the store with two look-alike filters? Check the model number, photo and spare count before you pick a pack.",
       "support": {
@@ -27,7 +27,7 @@
     },
     "de-DE": {
       "title": "RefillChime: Wartungsplan Haus",
-      "subtitle": "An Filterwechsel erinnern",
+      "subtitle": "Filterwechsel und Vorrat",
       "description": "Wann hast du zuletzt den Wasserfilter gewechselt? Prüfe das Datum, die Zahl der Ersatzfilter und den nächsten Wechseltermin.\n\nFür bis zu fünf aktive Einträge sind Wechselprotokoll, Vorrat und Erinnerungen kostenlos. Pro bietet weitere Einträge, eine gemeinsame Einkaufsliste und den Druck mehrerer Etiketten auf einmal. Pro ist ein einmaliger Kauf ohne Abo.\n\nDu kannst offline arbeiten und brauchst kein eigenes App-Konto. Deine Einträge werden auf diesem iPhone gespeichert. Für die optionale Synchronisierung brauchst du einen Apple Account und Speicherplatz in iCloud.",
       "example": "Passt der Ersatzfilter? Vergleiche im Laden die Modellnummer und das Foto und sieh nach, wie viele Filter noch da sind.",
       "support": {
@@ -51,7 +51,7 @@
     },
     "es-ES": {
       "title": "RefillChime: Mantenimiento",
-      "subtitle": "Avisos para filtros del hogar",
+      "subtitle": "Cambios de filtro y repuestos",
       "description": "¿Cuándo cambiaste el filtro de agua por última vez? Consulta la fecha, cuántos recambios te quedan y cuándo toca el próximo cambio.\n\nRegistra cambios, existencias y avisos para un máximo de cinco artículos activos gratis. Pro permite añadir más artículos, reunir las compras en una lista e imprimir varias etiquetas a la vez. Pro se desbloquea con un único pago, sin suscripción.\n\nPuedes trabajar sin conexión y sin crear una cuenta en la app. Tú decides si compartes tus datos o los sincronizas. Para sincronizarlos necesitas una cuenta de Apple y espacio en iCloud.",
       "example": "¿Qué filtro le va a la jarra? En la tienda, compara la foto y el número de modelo y comprueba cuántos recambios te quedan.",
       "support": {
@@ -75,7 +75,7 @@
     },
     "pt-BR": {
       "title": "RefillChime: Manutenção",
-      "subtitle": "Troca de filtros em casa",
+      "subtitle": "Troca de filtros e estoque",
       "description": "Quando você trocou o filtro de água pela última vez? Confira a data, quantos refis sobraram e quando fazer a próxima troca.\n\nRegistre trocas, controle o estoque e programe lembretes para até cinco itens ativos de graça. Com o Pro, adicione mais itens, reúna as compras em uma lista e imprima etiquetas em lote. O Pro é liberado com uma compra única, sem assinatura.\n\nUse o app mesmo sem internet e sem criar uma conta. Você decide se quer compartilhar seus dados ou sincronizá-los. Para sincronizar, você precisa de uma Conta Apple e de espaço no iCloud.",
       "example": "Na dúvida sobre qual refil levar? Confira o modelo e a foto na loja e veja quantos ainda tem em casa.",
       "support": {
@@ -99,7 +99,7 @@
     },
     "ja": {
       "title": "RefillChime 消耗品の交換管理",
-      "subtitle": "フィルターの交換時期と在庫を確認",
+      "subtitle": "フィルターの交換日と予備の数を管理",
       "description": "浄水器のカートリッジを最後に替えたのはいつ？ 前回の交換日、予備の数、次回の交換予定日をまとめて確認できます。\n\n使用中の5品目まで、交換記録、在庫管理、リマインダーは無料です。Proでは品目の追加、買い物リストへの集約、ラベルの一括印刷ができます。Proは買い切りです。定期購入はありません。\n\nアプリ専用のアカウントは不要です。オフラインでも作業でき、データはこのiPhoneに保存されます。iCloud同期を使う場合は、Apple AccountとiCloudの空き容量が必要です。",
       "example": "売り場で浄水フィルターの型番に迷ったら、保存した写真と見比べてみましょう。家に残っている予備の数も、その場で確認できます。",
       "support": {
@@ -123,7 +123,7 @@
     },
     "fr-FR": {
       "title": "RefillChime: Entretien maison",
-      "subtitle": "Quand changer vos filtres ?",
+      "subtitle": "Filtres et stock de rechange",
       "description": "Quand avez-vous remplacé le filtre à eau ? Retrouvez la date du dernier changement, le nombre de filtres en réserve et la prochaine échéance.\n\nSuivez gratuitement les remplacements, le stock et les rappels de cinq articles actifs au maximum. Pro permet d’ajouter des articles, de regrouper les achats sur une liste et d’imprimer plusieurs étiquettes à la fois. Pro se débloque en un seul achat, sans abonnement.\n\nVous pouvez travailler hors ligne sans créer de compte dans l’app. Vous décidez de partager ou non vos données. La synchronisation est facultative et nécessite un compte Apple et de l’espace dans iCloud.",
       "example": "Au rayon des cartouches, un doute sur la référence ? Comparez la photo et vérifiez combien de filtres il vous reste.",
       "support": {
@@ -147,7 +147,7 @@
     },
     "it": {
       "title": "RefillChime: Manutenzione casa",
-      "subtitle": "Promemoria per cambiare filtri",
+      "subtitle": "Cambio filtri e scorte",
       "description": "Quando hai cambiato il filtro dell’acqua? Controlla la data dell’ultima sostituzione, quanti ricambi hai e quando sarà il momento di cambiarlo di nuovo.\n\nGestisci gratis sostituzioni, scorte e promemoria per un massimo di cinque articoli attivi. Con Pro puoi aggiungere articoli, riunire gli acquisti in una lista e stampare più etichette insieme. Pro si sblocca con un acquisto una tantum, senza abbonamento.\n\nPuoi usare l’app offline senza creare un account. Scegli tu se condividere o sincronizzare i dati. Per attivare la sincronizzazione servono un Apple Account e spazio disponibile su iCloud.",
       "example": "Davanti allo scaffale i filtri sembrano uguali? Controlla la foto, il codice del modello e quanti ricambi hai a casa.",
       "support": {

@@ -3,7 +3,7 @@
   "locales": {
     "en-US": {
       "title": "OdoBinder: Fuel & Service Log",
-      "subtitle": "Keep records through resale",
+      "subtitle": "Log partial fills and mileage",
       "description": "Topped up between full tanks? See which fuel stops count toward your fuel economy and keep service records alongside them.\n\nLog fuel and maintenance, set basic reminders and export your records for one vehicle for free. Pro adds more vehicles, receipt storage and a service history you can share with a buyer. Pro is a one-time purchase with no subscription.\n\nWork offline without creating an app account. Your records are saved on this iPhone. If you choose to sync, you’ll need an Apple Account and space in iCloud.",
       "example": "Stopped for a few gallons on a road trip? See how that top-up counts toward fuel economy at your next full tank.",
       "support": {
@@ -27,7 +27,7 @@
     },
     "de-DE": {
       "title": "OdoBinder: Tankbuch fürs Auto",
-      "subtitle": "Verbrauch und Wartung im Blick",
+      "subtitle": "Verbrauch pro Tankfüllung",
       "description": "Zwischendurch nur nachgetankt? Sieh nach, welche Tankstopps in den Verbrauch einfließen, und behalte die Wartungen im Blick.\n\nTankbuch, Wartungen, einfache Erinnerungen und Datenexport sind für ein Fahrzeug kostenlos. Mit Pro verwaltest du weitere Fahrzeuge, legst Belege ab und erstellst einen Wartungsnachweis für den Verkauf. Pro ist ein einmaliger Kauf ohne Abo.\n\nDu kannst offline arbeiten und brauchst kein eigenes App-Konto. Deine Einträge werden auf diesem iPhone gespeichert. Für die optionale Synchronisierung brauchst du einen Apple Account und Speicherplatz in iCloud.",
       "example": "Unterwegs nur ein paar Liter nachgetankt? Beim nächsten Volltanken siehst du, wie sie in den Verbrauch einfließen.",
       "support": {
@@ -51,7 +51,7 @@
     },
     "es-ES": {
       "title": "OdoBinder: Gastos del coche",
-      "subtitle": "Repostajes y revisiones",
+      "subtitle": "Consumo entre depósitos llenos",
       "description": "¿Has repostado sin llenar el depósito? Consulta qué repostajes entran en el cálculo del consumo y guarda el historial de mantenimiento.\n\nRegistra combustible y revisiones, configura avisos básicos y exporta los datos de un vehículo gratis. Pro añade más vehículos, archivo de recibos e historial de mantenimiento para el comprador. Pro se desbloquea con un único pago, sin suscripción.\n\nPuedes trabajar sin conexión y sin crear una cuenta en la app. Tú decides si compartes tus datos o los sincronizas. Para sincronizarlos necesitas una cuenta de Apple y espacio en iCloud.",
       "example": "¿Echaste unos litros a mitad de viaje? Al volver a llenar el depósito verás cómo cuentan para calcular el consumo.",
       "support": {
@@ -75,7 +75,7 @@
     },
     "pt-BR": {
       "title": "OdoBinder: Gastos do carro",
-      "subtitle": "Abastecimento e manutenção",
+      "subtitle": "Consumo entre tanques cheios",
       "description": "Abasteceu sem completar o tanque? Veja quais abastecimentos entram no cálculo do consumo e mantenha o histórico de manutenção em dia.\n\nRegistre abastecimentos e serviços, programe lembretes básicos e exporte os dados de um veículo de graça. Com o Pro, adicione veículos, arquive comprovantes e prepare um histórico de manutenção para o comprador. O Pro é liberado com uma compra única, sem assinatura.\n\nUse o app mesmo sem internet e sem criar uma conta. Você decide se quer compartilhar seus dados ou sincronizá-los. Para sincronizar, você precisa de uma Conta Apple e de espaço no iCloud.",
       "example": "Abasteceu só um pouco no meio da viagem? Ao completar o tanque de novo, veja como esses litros entram no cálculo do consumo.",
       "support": {
@@ -99,7 +99,7 @@
     },
     "ja": {
       "title": "OdoBinder 給油記録と車の整備手帳",
-      "subtitle": "満タンごとの燃費と修理履歴を確認",
+      "subtitle": "満タンの間の継ぎ足しも燃費に反映",
       "description": "満タンにする前に継ぎ足した分も含めて、どの給油記録から燃費を計算したか確認できます。整備履歴も同じ車両に記録できます。\n\n1台分の給油記録、整備記録、基本のリマインダー、データの書き出しは無料です。Proでは車両の追加、領収書の保管、売却時に渡す整備履歴の作成ができます。Proは買い切りです。定期購入はありません。\n\nアプリ専用のアカウントは不要です。オフラインでも作業でき、データはこのiPhoneに保存されます。iCloud同期を使う場合は、Apple AccountとiCloudの空き容量が必要です。",
       "example": "ドライブの途中で少しだけ給油したときも、その都度記録。次に満タンにしたら、途中で継ぎ足した分を含めて実際の燃費を確認できます。",
       "support": {
@@ -123,7 +123,7 @@
     },
     "fr-FR": {
       "title": "OdoBinder: Carnet auto",
-      "subtitle": "Pleins, entretien et dépenses",
+      "subtitle": "Consommation entre deux pleins",
       "description": "Vous avez ajouté quelques litres entre deux pleins ? Vérifiez les ravitaillements pris en compte dans le calcul de la consommation et gardez le suivi de l’entretien.\n\nPour un véhicule, les relevés de carburant, l’entretien, les rappels simples et l’export des données sont gratuits. Pro ajoute d’autres véhicules, l’archivage des reçus et un historique d’entretien destiné à l’acheteur. Pro se débloque en un seul achat, sans abonnement.\n\nVous pouvez travailler hors ligne sans créer de compte dans l’app. Vous décidez de partager ou non vos données. La synchronisation est facultative et nécessite un compte Apple et de l’espace dans iCloud.",
       "example": "Vous avez ajouté quelques litres en route ? Au plein suivant, retrouvez-les dans le calcul de votre consommation.",
       "support": {
@@ -147,7 +147,7 @@
     },
     "it": {
       "title": "OdoBinder: Manutenzione auto",
-      "subtitle": "Registra pieni e tagliandi",
+      "subtitle": "Consumi tra due pieni",
       "description": "Hai aggiunto carburante tra un pieno e l’altro? Controlla quali rifornimenti rientrano nel calcolo dei consumi e tieni traccia della manutenzione.\n\nPer un veicolo puoi registrare rifornimenti e interventi, impostare promemoria di base ed esportare i dati gratis. Pro aggiunge altri veicoli, l’archivio delle ricevute e lo storico degli interventi da dare all’acquirente. Pro si sblocca con un acquisto una tantum, senza abbonamento.\n\nPuoi usare l’app offline senza creare un account. Scegli tu se condividere o sincronizzare i dati. Per attivare la sincronizzazione servono un Apple Account e spazio disponibile su iCloud.",
       "example": "Hai aggiunto solo qualche litro durante il viaggio? Al pieno successivo vedrai come incide sul calcolo dei consumi.",
       "support": {
