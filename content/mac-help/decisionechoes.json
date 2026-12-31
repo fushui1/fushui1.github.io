@@ -1,0 +1,149 @@
+{
+  "name": "DecisionEchoes",
+  "locales": {
+    "en-US": {
+      "title": "DecisionEchoes: Work Journal",
+      "subtitle": "Review decisions and follow up",
+      "description": "Capture a project decision, why you made it and what you promised to do next. Choose a review date. If you miss it, the commitment stays visible until you mark it complete.\n\nFree includes separate project journals, follow-ups and plain text reports. Open two windows to review projects side by side. Export again from a saved copy to get the same wording.\n\nDecisionEchoes Pro adds versioned report templates, a history of reversals, a combined follow-up list and weekly comparisons. Monthly and yearly subscriptions renew automatically until canceled. Your journal stays on this Mac. No email or calendar access.",
+      "example": "Choose a two-team pilot for North Pier and put the handoff checklist on Friday’s review. Export the week, mark the checklist done, then open the saved report to see what was still pending when you wrote it.",
+      "support": {
+        "title": "DecisionEchoes · Support",
+        "body": "<article><h2>From a decision to a report</h2><p>Choose New decision. Enter the project, decision, reason and commitment. Set the review date and save. Open Follow-ups to check off the commitment. In Weekly review, choose Export report and save a plain text copy.</p><h2>Why was there no alert?</h2><p>The review date is a checkpoint in the app. There are no system notifications. Choose the project and clear the search in Follow-ups to find open items, including overdue ones.</p><h2>Why did my report stay the same?</h2><p>Reports keeps the text as it was at export. To include a change, return to the week and export a new report. If saving the file failed, reopen the saved report and choose a writable folder.</p><h2>Free features and Pro</h2><p>Single-project follow-ups, saved reports and text exports are free. Pro adds template versions, reversals, cross-project tracking and week comparisons. Monthly and yearly subscriptions renew until canceled. In Subscription, choose Restore purchases or Manage subscription.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact</h2><p>Include the app and macOS versions and steps with fictional data. Leave out client names, journals, account details and receipts.</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · Privacy",
+        "body": "<article><p><time datetime=\"2026-12-30\">Updated December 30, 2026</time></p><h2>Local storage and permissions</h2><p>DecisionEchoes saves project names, decisions, reasons, dates, commitments, changes, templates and reports in its sandbox on this Mac. It keeps recovery copies. It handles text you drop and can read and write files you select. It does not read your mail or calendar, sync your journal or collect analytics. There is no sync switch.</p><h2>Files and removal</h2><p>Exported text is separate from the journal. Anyone you share it with can read it. A cloud folder may sync it independently. To clear local data, quit the app and remove its DecisionEchoes folder from Application Support in the app container, including recovery copies. Keep any needed copies first. Manage exports and backups separately.</p><h2>Apple subscriptions</h2><p>Apple processes purchases. StoreKit supplies product and transaction details. A local record of confirmed transactions includes product, group, transaction identifiers, environment and expiration for access checks. Removing local files does not cancel a subscription. Use Manage subscription to change it.</p><h2>Email and website</h2><p>GitHub Pages hosts these pages and logs IP addresses for security.</p></article>",
+        "contact": "<aside class=\"contact\"><p>Your address and message stay in the support mailbox so we can reply. Write to request deletion.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "DecisionEchoes 工作周记",
+      "subtitle": "记录项目决策，跟进承诺，导出周报",
+      "description": "每次做决定时，记下所属项目、理由和下一步承诺。到了复看日，勾选已完成的事项，继续跟进尚未兑现的承诺。\n\n免费按项目记录和回访，支持多窗口并排查看。导出为纯文本周报，在已存周报里再次导出，文字与当时一致。\n\n订阅 DecisionEchoes Pro 可管理模板版本、记录决策反转、汇总跨项目承诺和对照不同周次。可选月度或年度，取消前自动续订。周记保存在本机，不读取邮件或日历。",
+      "example": "北岸码头项目先由两个小组试点。把核对交接清单约在周五，导出周报后勾选完成，再打开已存周报，核对当时仍待跟进的事项。",
+      "support": {
+        "title": "DecisionEchoes · 支持",
+        "body": "<article><h2>从决定到周报</h2><p>点“记录决定”，填入项目、决定、理由和承诺，选好复看日期后保存。在“承诺回访”中勾选已完成的事项。回到“每周回顾”，点“导出周报”，选择位置保存纯文本文件。</p><h2>为什么到了复看日期却没收到提醒？</h2><p>复看日期用于应用内的清单，不会触发系统通知。选中对应项目，清空“承诺回访”的搜索框，即可查看未完成和逾期事项。</p><h2>为什么改了记录，原周报没变？</h2><p>“已存周报”保留导出时的文字。回到对应周次重新导出，才能生成含改动的新周报。若写入失败，请打开已存周报，另选可写入的文件夹。</p><h2>免费功能与 Pro</h2><p>单项目回访、查看已存周报和导出纯文本均免费。Pro 增加模板版本、决策反转记录、跨项目追踪和周次对照。月度或年度订阅在取消前自动续订。在“订阅管理”里点“恢复购买”或“管理订阅”。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>联系支持</h2><p>请提供应用和 macOS 版本，用虚构内容说明复现步骤。请勿附上客户姓名、周记、账号信息或收据。</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · 隐私政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">更新于 2026 年 12 月 30 日</time></p><h2>本地数据与权限</h2><p>DecisionEchoes 在本机应用沙盒中保存项目名称、决定、理由、日期、承诺、修改记录、模板和周报，并保留恢复副本。应用会处理你拖入的文字，可读写你主动选择的文件。不读取邮件或日历，不收集使用分析数据。应用没有周记同步功能，也无需关闭同步。</p><h2>导出与清除</h2><p>导出的纯文本独立于周记，收到文件的人可以阅读。若保存在云盘，云盘服务可能会另行同步。清除本机数据前请先保留所需副本，退出应用后移除应用容器中 Application Support 下的 DecisionEchoes 文件夹，其中包括恢复副本。导出文件和备份需另行管理。</p><h2>Apple 订阅</h2><p>购买由 Apple 处理。应用通过 StoreKit 获取商品和交易信息，在本机保留已确认的商品、订阅组、交易标识、环境及到期时间，用于核对权益。移除本机文件不会取消订阅，请通过“管理订阅”操作。</p><h2>邮件与网站</h2><p>本站由 GitHub Pages 托管，GitHub 会出于安全目的记录 IP 地址。</p></article>",
+        "contact": "<aside class=\"contact\"><p>你的邮件地址和来信会保留在支持邮箱中，用于回复。可来信申请删除。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "DecisionEchoes: Arbeitsjournal",
+      "subtitle": "Entscheidungen nachverfolgen",
+      "description": "Notiere die Entscheidung, den Grund und deinen nächsten Schritt im passenden Projekt. Lege eine Wiedervorlage fest. Offene Zusagen bleiben auch nach Ablauf der Frist sichtbar.\n\nKostenlos kannst du einzelne Projekte führen, Zusagen abhaken und Wochenberichte als Text exportieren. Öffne Projekte in eigenen Fenstern. Gesicherte Berichte behalten beim erneuten Export ihren Wortlaut.\n\nMit DecisionEchoes Pro erhältst du Vorlagenversionen, einen Verlauf der Kurswechsel, eine gemeinsame Liste für alle Projekte und Wochenvergleiche. Monats- und Jahresabos verlängern sich bis zur Kündigung automatisch. Dein Journal bleibt auf diesem Mac. Kein Zugriff auf E-Mails oder Kalender.",
+      "example": "Am Nordkai testen zuerst zwei Teams die Übergabe. Prüfe am Freitag die Checkliste und exportiere den Wochenbericht. Hake die Zusage ab und sieh im gesicherten Bericht nach, was beim Export noch offen war.",
+      "support": {
+        "title": "DecisionEchoes · Support",
+        "body": "<article><h2>Von der Entscheidung zum Bericht</h2><p>Wähle „Neue Entscheidung“. Trage Projekt, Entscheidung, Begründung und Zusage ein. Lege die Wiedervorlage fest und klicke auf „Sichern“. Hake Zusagen in der Nachverfolgung ab. Mit „Bericht exportieren“ im Wochenrückblick speicherst du eine Textdatei.</p><h2>Warum erhalte ich keine Erinnerung?</h2><p>Die Wiedervorlage ist ein Datum für die Liste in der App. Sie löst keine Systemmitteilung aus. Wähle das Projekt und leere die Suche in der Nachverfolgung, um auch überfällige Zusagen zu sehen.</p><h2>Warum fehlt eine Änderung im Bericht?</h2><p>Unter „Berichte“ bleibt die Fassung vom Zeitpunkt des Exports erhalten. Exportiere die Woche erneut, um Änderungen aufzunehmen. Bei einem Schreibfehler öffne die gesicherte Fassung und wähle einen beschreibbaren Ordner.</p><h2>Kostenlos und mit Pro</h2><p>Nachverfolgung je Projekt, gesicherte Berichte und Textexport sind kostenlos. Pro ergänzt Vorlagenversionen, Kurswechsel, projektübergreifende Listen und Wochenvergleiche. Monats- und Jahresabos verlängern sich bis zur Kündigung. Unter „Abo verwalten“ kannst du Käufe wiederherstellen oder das Abo verwalten.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Nenne die App- und macOS-Version und beschreibe die Schritte mit erfundenen Daten. Sende keine Kundennamen, Journale, Kontodaten oder Belege.</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · Datenschutz",
+        "body": "<article><p><time datetime=\"2026-12-30\">Stand 30. Dezember 2026</time></p><h2>Lokale Daten und Berechtigungen</h2><p>DecisionEchoes speichert Projekte, Entscheidungen, Gründe, Termine, Zusagen, Änderungen, Vorlagen, Berichte und Wiederherstellungskopien in der App-Sandbox auf diesem Mac. Die App verarbeitet hineingezogenen Text und darf von dir ausgewählte Dateien lesen und schreiben. Sie greift weder auf E-Mails noch auf Kalender zu und erhebt keine Nutzungsstatistiken. Es gibt keine Journalsynchronisierung zum Abschalten.</p><h2>Export und Löschung</h2><p>Wer deine exportierte Textdatei erhält, kann sie lesen. Ein Cloud-Ordner kann sie separat synchronisieren. Sichere benötigte Kopien. Beende die App und entferne für eine lokale Löschung den Ordner DecisionEchoes unter Application Support im App-Container samt Wiederherstellungskopien. Verwalte Exporte und Backups separat.</p><h2>Abos über Apple</h2><p>Apple wickelt Käufe ab. StoreKit liefert Produkt- und Transaktionsdaten. Zur Prüfung des Zugangs speichert die App bestätigte Produkt-, Gruppen- und Transaktionskennungen, Umgebung und Ablaufdatum lokal. Das Löschen der Dateien kündigt kein Abo. Nutze dafür „Abo verwalten“.</p><h2>E-Mail und Website</h2><p>GitHub Pages hostet diese Seiten und protokolliert IP-Adressen zu Sicherheitszwecken.</p></article>",
+        "contact": "<aside class=\"contact\"><p>Deine Adresse und Nachricht bleiben zur Bearbeitung im Supportpostfach. Du kannst per E-Mail die Löschung verlangen.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "DecisionEchoes 仕事日誌",
+      "subtitle": "決定の理由と約束を振り返り、週報を作成",
+      "description": "プロジェクトごとに決定事項と理由を記録し、次にすることと確認日を設定します。完了にするまで、期限を過ぎた約束も一覧に残ります。\n\n無料で記録やフォローアップができ、週報をプレーンテキストで書き出せます。複数のウインドウで別々の案件を表示できます。保存した週報は後から同じ内容で書き出せます。\n\nDecisionEchoes Pro ではテンプレートの版管理、方針変更の履歴、全案件の約束の一覧、週ごとの比較が使えます。月額または年額で、解約するまで自動更新されます。記録はこのMacに保存し、メールやカレンダーにはアクセスしません。",
+      "example": "北埠頭の引き継ぎをまず2チームで試すと決め、金曜日にリストを確認する約束を記録します。週報の書き出し後に完了にして、保存した週報で当時の未完了項目を確認できます。",
+      "support": {
+        "title": "DecisionEchoes · サポート",
+        "body": "<article><h2>決定を記録して週報を作る</h2><p>「決定を記録」でプロジェクト、決定事項、理由、約束を入力し、確認日を選んで保存します。「フォローアップ」で終わった項目にチェックを入れます。「今週の振り返り」で「週報を書き出す」を選ぶと、テキストファイルに保存できます。</p><h2>確認日に通知が届かないのはなぜですか？</h2><p>確認日はアプリの一覧で見直すための日付です。システム通知は送りません。プロジェクトを選び、「フォローアップ」の検索欄を空にすると、期限を過ぎた約束も表示されます。</p><h2>以前の週報に変更が反映されないのはなぜですか？</h2><p>「保存済みの週報」には書き出し時の文章が残ります。変更後の週報は、該当する週から改めて書き出します。ファイルを保存できない場合は保存済みの週報を開き、書き込み可能なフォルダを選んでください。</p><h2>無料の機能と Pro</h2><p>プロジェクトごとのフォローアップ、保存した週報の閲覧と書き出しは無料です。Pro ではテンプレートの版管理、方針変更の記録、全案件の一覧、週ごとの比較が使えます。月額・年額ともに解約まで自動更新されます。「サブスクリプション」から「購入を復元」または「登録を管理」を選びます。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>アプリと macOS のバージョン、架空の例を使った操作手順をお知らせください。顧客名、日誌、アカウント情報、領収書は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · プライバシーポリシー",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026年12月30日更新</time></p><h2>端末内のデータと権限</h2><p>DecisionEchoes はプロジェクト名、決定、理由、日付、約束、変更履歴、テンプレート、週報と復旧用コピーをこの Mac のアプリ用サンドボックスに保存します。ドロップしたテキストを処理し、選択したファイルを読み書きできます。メールやカレンダーにはアクセスせず、利用状況の分析データも収集しません。日誌の同期機能はなく、オフにする操作は不要です。</p><h2>書き出しと消去</h2><p>書き出したテキストは共有先でも読めます。クラウドフォルダでは保存先のサービスが同期する場合があります。必要なコピーを確保してアプリを終了し、アプリコンテナ内の Application Support から DecisionEchoes フォルダを復旧用コピーごと削除すると、端末内の記録を消去できます。書き出し済みのファイルとバックアップは別に管理してください。</p><h2>Apple での購入</h2><p>購入は Apple が処理します。StoreKit から商品と取引の情報を取得し、確認済みの商品、グループ、取引の識別子、環境、有効期限を利用資格の確認用に端末内に保存します。ファイルを削除しても解約されません。「登録を管理」から手続きしてください。</p><h2>メールとウェブサイト</h2><p>このサイトは GitHub Pages がホストし、セキュリティのため IP アドレスを記録します。</p></article>",
+        "contact": "<aside class=\"contact\"><p>返信のため、メールアドレスと本文はサポート用メールボックスに残ります。削除はメールでご依頼ください。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "DecisionEchoes : journal pro",
+      "subtitle": "Décisions et engagements",
+      "description": "Pour chaque projet, notez la décision, son motif et la prochaine action promise. Fixez une date de suivi. Un engagement en retard reste visible jusqu’à ce que vous le cochiez.\n\nConsignez vos décisions par projet et exportez gratuitement vos rapports en texte brut. Ouvrez plusieurs fenêtres pour travailler côte à côte. Chaque rapport enregistré garde sa formulation d’origine.\n\nDecisionEchoes Pro ajoute les versions des modèles, l’historique des revirements, le suivi de tous les projets et la comparaison des semaines. Abonnement mensuel ou annuel à renouvellement automatique jusqu’à résiliation. Le journal reste sur ce Mac, sans accès aux e-mails ni au calendrier.",
+      "example": "Au quai Nord, deux équipes testent la passation. Fixez au vendredi la vérification des livrables. Exportez le rapport avant de cocher la tâche, puis rouvrez-le pour retrouver les engagements encore ouverts à cette date.",
+      "support": {
+        "title": "DecisionEchoes · Assistance",
+        "body": "<article><h2>De la décision au rapport</h2><p>Choisissez « Nouvelle décision ». Indiquez le projet, la décision, son motif et votre engagement. Fixez la date de suivi et enregistrez. Cochez les engagements tenus dans « Suivi ». Dans le bilan hebdomadaire, cliquez sur « Exporter le rapport » pour enregistrer un fichier texte.</p><h2>Pourquoi n’ai-je pas reçu de notification ?</h2><p>La date de suivi sert au classement dans l’app. Elle ne déclenche aucune notification système. Sélectionnez le projet et effacez la recherche dans « Suivi » pour retrouver les engagements en retard.</p><h2>Pourquoi le rapport n’a-t-il pas changé ?</h2><p>La rubrique « Rapports » conserve le texte de chaque export. Revenez à la semaine concernée et exportez une nouvelle version. Si l’écriture échoue, rouvrez le rapport enregistré et choisissez un dossier accessible en écriture.</p><h2>Accès gratuit et Pro</h2><p>Le suivi par projet, la lecture et l’export des rapports sont gratuits. Pro ajoute les versions des modèles, les revirements, le suivi de tous les projets et la comparaison des semaines. Les abonnements mensuels et annuels se renouvellent jusqu’à résiliation. Dans « Abonnement », choisissez « Restaurer les achats » ou « Gérer l’abonnement ».</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Nous contacter</h2><p>Indiquez les versions de l’app et de macOS et les étapes avec des données fictives. Omettez les noms des clients, votre journal, les données de compte et les reçus.</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · Confidentialité",
+        "body": "<article><p><time datetime=\"2026-12-30\">Mise à jour du 30 décembre 2026</time></p><h2>Stockage local et autorisations</h2><p>DecisionEchoes conserve sur ce Mac, dans le conteneur isolé de l’app, projets, décisions, motifs, dates, engagements, modifications, modèles, rapports et copies de récupération. L’app traite le texte déposé et peut lire et écrire les fichiers sélectionnés. Elle n’accède ni aux e-mails ni au calendrier et ne collecte pas de statistiques d’utilisation. Aucune synchronisation du journal n’est à désactiver.</p><h2>Export et suppression</h2><p>Le texte exporté peut être lu par ses destinataires et synchronisé par un service de stockage en ligne. Conservez les copies nécessaires, quittez l’app et retirez le dossier DecisionEchoes situé dans Application Support du conteneur de l’app pour effacer les données locales, copies de récupération comprises. Gérez les exports et sauvegardes séparément.</p><h2>Abonnements Apple</h2><p>Apple traite les achats. StoreKit fournit les informations sur les produits et les transactions. Pour vérifier l’accès, l’app garde localement les identifiants du produit, du groupe et de la transaction confirmée, l’environnement et l’échéance. La suppression des fichiers ne résilie pas l’abonnement. Utilisez « Gérer l’abonnement ».</p><h2>E-mail et site</h2><p>GitHub Pages héberge ce site et journalise les adresses IP à des fins de sécurité.</p></article>",
+        "contact": "<aside class=\"contact\"><p>Votre adresse et votre message restent dans la boîte d’assistance pour permettre une réponse. Vous pouvez en demander la suppression par e-mail.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "DecisionEchoes: diario laboral",
+      "subtitle": "Decisiones y compromisos",
+      "description": "Anota cada decisión en su proyecto, explica el motivo y apunta el siguiente compromiso. Fija una fecha de revisión. Las tareas vencidas siguen a la vista hasta que las completes.\n\nPuedes llevar un diario por proyecto y exportar informes semanales en texto sin formato gratis. Abre varios proyectos en ventanas distintas. Las copias guardadas conservan el texto original.\n\nDecisionEchoes Pro ofrece versiones de plantillas, historial de cambios de rumbo, seguimiento conjunto de proyectos y comparación entre semanas. La suscripción mensual o anual se renueva automáticamente hasta que la canceles. El diario se guarda en este Mac, sin acceso al correo ni al calendario.",
+      "example": "En Muelle Norte, prueba la entrega con dos equipos. Fija el viernes para revisar la lista de entregables. Exporta el informe antes de marcar la tarea como hecha y ábrelo después para ver qué quedaba pendiente.",
+      "support": {
+        "title": "DecisionEchoes · Ayuda",
+        "body": "<article><h2>De la decisión al informe</h2><p>Elige «Nueva decisión». Indica el proyecto, la decisión, el motivo y el compromiso. Fija la fecha de revisión y pulsa «Guardar». Marca las tareas terminadas en «Seguimiento». En «Resumen semanal», selecciona «Exportar informe» para guardar un archivo de texto.</p><h2>¿Por qué no recibí una notificación?</h2><p>La fecha de revisión organiza la lista dentro de la app. No genera avisos del sistema. Selecciona el proyecto y borra la búsqueda en «Seguimiento» para ver los compromisos vencidos.</p><h2>¿Por qué no cambia el informe anterior?</h2><p>«Informes» conserva el texto de cada exportación. Vuelve a la semana correspondiente y exporta un nuevo informe. Si falla la escritura, abre la copia guardada y elige una carpeta con permiso de escritura.</p><h2>Funciones gratuitas y Pro</h2><p>El seguimiento por proyecto y la consulta y exportación de informes son gratuitos. Pro añade versiones de plantillas, cambios de rumbo, seguimiento conjunto y comparación de semanas. Las suscripciones mensuales y anuales se renuevan hasta que las canceles. En «Suscripción», elige «Restaurar compras» o «Gestionar suscripción».</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacto</h2><p>Indica las versiones de la app y de macOS y describe los pasos con datos ficticios. No envíes nombres de clientes, diarios, datos de cuenta ni recibos.</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · Privacidad",
+        "body": "<article><p><time datetime=\"2026-12-30\">Actualizado el 30 de diciembre de 2026</time></p><h2>Datos locales y permisos</h2><p>DecisionEchoes guarda en el contenedor aislado de la app en este Mac los proyectos, decisiones, motivos, fechas, compromisos, cambios, plantillas, informes y copias de recuperación. Procesa el texto que arrastras y puede leer y escribir en los archivos que eliges. No accede al correo ni al calendario ni recopila estadísticas de uso. No hay una sincronización del diario que debas desactivar.</p><h2>Exportación y eliminación</h2><p>Quien reciba el archivo de texto podrá leerlo. Si eliges una carpeta en la nube, el proveedor puede sincronizarlo. Conserva las copias necesarias y cierra la app. Para borrar los datos locales y las copias de recuperación, elimina la carpeta DecisionEchoes de Application Support en el contenedor de la app. Gestiona aparte los archivos exportados y las copias de seguridad.</p><h2>Suscripciones de Apple</h2><p>Apple tramita las compras. StoreKit facilita los datos de los productos y las transacciones. Para comprobar el acceso, la app guarda localmente los identificadores de producto, grupo y transacción confirmada, el entorno y la fecha de vencimiento. Borrar los archivos no cancela la suscripción. Para ello, usa «Gestionar suscripción».</p><h2>Correo y sitio web</h2><p>GitHub Pages aloja este sitio y registra direcciones IP por seguridad.</p></article>",
+        "contact": "<aside class=\"contact\"><p>Tu dirección y mensaje se conservan en el buzón de asistencia para responderte. Puedes solicitar su eliminación por correo.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "DecisionEchoes: diário",
+      "subtitle": "Decisões e tarefas no trabalho",
+      "description": "Registre a decisão, o motivo e o próximo compromisso em cada projeto. Defina uma data de revisão. Mesmo após o prazo, o compromisso continua visível até você marcá-lo como concluído.\n\nRegistre decisões por projeto e exporte relatórios semanais em texto simples gratuitamente. Abra projetos em janelas separadas. Ao exportar uma cópia salva, o texto continua igual.\n\nO DecisionEchoes Pro inclui versões de modelos, histórico de mudanças de rumo, acompanhamento de vários projetos e comparação entre semanas. A assinatura mensal ou anual é renovada automaticamente até o cancelamento. O diário fica neste Mac, sem acesso a e-mails ou ao calendário.",
+      "example": "No Cais Norte, comece a entrega com duas equipes e marque a conferência da lista para sexta-feira. Exporte o relatório, conclua a tarefa e reabra a cópia salva para ver o que ainda estava pendente.",
+      "support": {
+        "title": "DecisionEchoes · Suporte",
+        "body": "<article><h2>Da decisão ao relatório</h2><p>Escolha “Nova decisão”. Preencha o projeto, a decisão, o motivo e o compromisso. Defina a data de revisão e clique em “Salvar”. Marque as tarefas concluídas em “Acompanhamento”. No “Resumo semanal”, use “Exportar relatório” para salvar um arquivo de texto.</p><h2>Por que não recebi um aviso?</h2><p>A data de revisão organiza a lista no app e não dispara notificações do sistema. Selecione o projeto e limpe a busca em “Acompanhamento” para ver também os compromissos em atraso.</p><h2>Por que o relatório antigo não mudou?</h2><p>Em “Relatórios”, cada cópia mantém o texto da exportação. Volte à semana desejada e exporte um novo relatório. Se não conseguir salvar o arquivo, reabra a cópia e escolha uma pasta com permissão de gravação.</p><h2>Recursos gratuitos e Pro</h2><p>O acompanhamento por projeto, a consulta e a exportação de relatórios são gratuitos. O Pro inclui versões de modelos, mudanças de rumo, acompanhamento de vários projetos e comparação entre semanas. A assinatura mensal ou anual se renova até o cancelamento. Em “Assinatura”, escolha “Restaurar compras” ou “Gerenciar assinatura”.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contato</h2><p>Informe as versões do app e do macOS e descreva as etapas com dados fictícios. Não envie nomes de clientes, diários, dados de conta ou recibos.</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · Privacidade",
+        "body": "<article><p><time datetime=\"2026-12-30\">Atualização de 30 de dezembro de 2026</time></p><h2>Dados locais e permissões</h2><p>O DecisionEchoes salva projetos, decisões, motivos, datas, compromissos, alterações, modelos, relatórios e cópias de recuperação no contêiner isolado do app neste Mac. Processa o texto arrastado e pode ler e gravar nos arquivos que você seleciona. Não acessa e-mails nem o calendário e não coleta estatísticas de uso. Não há sincronização do diário para desativar.</p><h2>Exportação e exclusão</h2><p>Quem receber o arquivo de texto poderá lê-lo. Um serviço de nuvem pode sincronizá-lo se você salvar o arquivo nessa pasta. Guarde as cópias necessárias e feche o app. Para apagar os dados locais e as cópias de recuperação, remova a pasta DecisionEchoes em Application Support no contêiner do app. Gerencie as exportações e os backups separadamente.</p><h2>Assinaturas da Apple</h2><p>A Apple processa as compras. O StoreKit fornece dados dos produtos e das transações. Para verificar o acesso, o app guarda localmente os identificadores de produto, grupo e transação confirmada, o ambiente e o vencimento. Apagar arquivos não cancela a assinatura. Use “Gerenciar assinatura”.</p><h2>E-mail e site</h2><p>O GitHub Pages hospeda este site e registra endereços IP para segurança.</p></article>",
+        "contact": "<aside class=\"contact\"><p>Seu endereço e sua mensagem ficam na caixa de entrada do suporte para que possamos responder. Você pode pedir a exclusão por e-mail.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "DecisionEchoes 工作日誌",
+      "subtitle": "回顧專案決策、追蹤承諾並輸出週報",
+      "description": "按專案記下決定、理由和下一步的承諾，設定回顧日期。即使過了期限，未完成的承諾仍會留在清單中，直到你勾選完成。\n\n免費記錄各專案的決定與後續進度，並將週報輸出成純文字。開啟多個視窗即可並排查看不同專案。再次輸出已存的週報時，內容會維持原樣。\n\n訂閱 DecisionEchoes Pro 可管理範本版本、記錄決策轉向、彙整跨專案的承諾及比較不同週次。可選月繳或年繳，取消前會自動續訂。日誌儲存在這部 Mac，不會讀取郵件或行事曆。",
+      "example": "北岸碼頭先由兩個小組試辦交接，週五核對清單。先輸出週報，再勾選完成。重新開啟已存週報，即可查看當時還有哪些承諾尚未完成。",
+      "support": {
+        "title": "DecisionEchoes · 支援",
+        "body": "<article><h2>從決定到週報</h2><p>按一下「記錄決定」，輸入專案、決定、理由和承諾，選好回顧日期後儲存。在「承諾追蹤」勾選已完成的事項。回到「每週回顧」，選擇「輸出週報」並將純文字檔存到指定位置。</p><h2>為何到了回顧日期卻沒收到通知？</h2><p>回顧日期用於整理 App 內的清單，不會觸發系統通知。請選取專案，清空「承諾追蹤」的搜尋欄，即可查看逾期的承諾。</p><h2>為什麼先前的週報沒有更新？</h2><p>「已存週報」保留輸出當下的文字。請回到指定週次，重新輸出一份週報。若無法寫入檔案，請開啟已存週報，另選有寫入權限的檔案夾。</p><h2>免費功能與 Pro</h2><p>單一專案的承諾追蹤、查看已存週報和輸出純文字檔皆免費。Pro 提供範本版本、決策轉向紀錄、跨專案追蹤與週次比較。月繳或年繳訂閱在取消前會自動續訂。請在「訂閱管理」中選擇「回復購買項目」或「管理訂閱」。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡支援</h2><p>請附上 App 和 macOS 版本，以虛構資料說明重現步驟。請勿寄送客戶姓名、工作日誌、帳號資料或收據。</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · 隱私權政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">更新日期為 2026 年 12 月 30 日</time></p><h2>本機資料與權限</h2><p>DecisionEchoes 將專案名稱、決定、理由、日期、承諾、變更紀錄、範本、週報和復原副本儲存在此 Mac 的 App 沙盒。App 會處理您拖入的文字，可讀寫您選取的檔案。不讀取郵件或行事曆，也不蒐集使用分析資料。日誌沒有同步功能，無須另外關閉。</p><h2>輸出與清除</h2><p>收到純文字檔的人可以閱讀內容。若存入雲端檔案夾，雲端服務可能會另行同步。請先保留需要的副本並結束 App，再移除 App 容器中 Application Support 底下的 DecisionEchoes 檔案夾，清除本機資料和復原副本。輸出的檔案及備份需另行管理。</p><h2>Apple 訂閱</h2><p>購買由 Apple 處理。App 透過 StoreKit 取得商品與交易資料，並在本機儲存已確認的商品、訂閱群組、交易識別碼、環境與到期日，以查核使用權益。移除檔案不會取消訂閱，請使用「管理訂閱」。</p><h2>電子郵件與網站</h2><p>本站由 GitHub Pages 託管，GitHub 會基於安全考量記錄 IP 位址。</p></article>",
+        "contact": "<aside class=\"contact\"><p>您的電子郵件地址及來信會保留在支援信箱，以便回覆。您可來信要求刪除。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "DecisionEchoes 업무 일지",
+      "subtitle": "결정 이유와 약속을 담은 주간 보고서",
+      "description": "프로젝트별로 결정 사항과 이유, 다음에 할 일을 기록하고 확인 날짜를 정하세요. 기한이 지난 약속도 완료로 표시할 때까지 목록에 남습니다.\n\n프로젝트별 업무 일지 작성과 후속 확인, 일반 텍스트 형식의 주간 보고서 내보내기는 무료입니다. 여러 윈도우에서 프로젝트를 나란히 살펴보세요. 저장한 보고서는 다시 내보내도 내용이 그대로입니다.\n\nDecisionEchoes Pro로 템플릿 버전을 관리하고 결정 번복 내역을 기록할 수 있습니다. 모든 프로젝트의 약속을 모아 보고 주별로 비교하세요. 월간 또는 연간 구독은 취소할 때까지 자동으로 갱신됩니다. 일지는 이 Mac에 저장되며 메일이나 캘린더에 접근하지 않습니다.",
+      "example": "북부 부두 프로젝트에서 두 팀이 먼저 인수인계를 진행하고 금요일에 목록을 확인하기로 합니다. 보고서를 내보낸 뒤 약속을 완료로 표시하고, 저장한 보고서를 다시 열어 당시 남은 일을 확인하세요.",
+      "support": {
+        "title": "DecisionEchoes · 지원",
+        "body": "<article><h2>결정부터 보고서까지</h2><p>‘결정 기록’을 선택하고 프로젝트, 결정, 이유와 약속을 입력하세요. 확인 날짜를 정한 뒤 저장하세요. ‘후속 확인’에서 끝낸 일을 체크하고 ‘주간 회고’에서 ‘보고서 내보내기’를 선택해 텍스트 파일로 저장하세요.</p><h2>확인 날짜에 알림이 오지 않나요?</h2><p>확인 날짜는 앱 안에서 목록을 정리하는 기준입니다. 시스템 알림은 보내지 않습니다. 프로젝트를 선택한 뒤 ‘후속 확인’의 검색어를 지우면 기한이 지난 약속도 볼 수 있습니다.</p><h2>수정한 내용이 이전 보고서에 보이지 않나요?</h2><p>‘저장한 보고서’에는 내보낼 당시의 문구가 남습니다. 해당 주로 돌아가 새 보고서를 내보내세요. 파일 저장에 실패했다면 기존 보고서를 열어 쓰기 권한이 있는 폴더를 선택하세요.</p><h2>무료 기능과 Pro</h2><p>프로젝트별 후속 확인, 저장한 보고서 열람과 내보내기는 무료입니다. Pro에서는 템플릿 버전, 결정 번복 내역, 여러 프로젝트의 약속과 주별 비교를 확인할 수 있습니다. 월간 또는 연간 구독은 취소할 때까지 갱신됩니다. ‘구독’에서 ‘구입 항목 복원’이나 ‘구독 관리’를 선택하세요.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>문의</h2><p>앱과 macOS 버전을 적고 가상의 예시로 문제를 설명해 주세요. 고객 이름, 업무 일지, 계정 정보나 영수증은 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "DecisionEchoes · 개인정보 처리방침",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026년 12월 30일 업데이트</time></p><h2>로컬 데이터 및 권한</h2><p>DecisionEchoes는 프로젝트 이름, 결정, 이유, 날짜, 약속, 변경 내역, 템플릿, 보고서와 복구용 사본을 이 Mac의 앱 샌드박스에 보관합니다. 끌어다 놓은 텍스트를 처리하며 사용자가 선택한 파일을 읽고 쓸 수 있습니다. 메일과 캘린더에 접근하거나 사용 통계를 수집하지 않습니다. 일지 동기화 기능이 없어 따로 끌 필요가 없습니다.</p><h2>내보내기와 삭제</h2><p>텍스트 파일을 공유하면 받는 사람이 읽을 수 있습니다. 클라우드 폴더에 저장하면 해당 서비스가 동기화할 수 있습니다. 필요한 사본을 보관한 뒤 앱을 종료하고 앱 컨테이너의 Application Support에서 DecisionEchoes 폴더를 제거하면 복구용 사본을 포함한 로컬 데이터가 지워집니다. 내보낸 파일과 백업은 별도로 관리하세요.</p><h2>Apple 구독</h2><p>구입은 Apple에서 처리합니다. 앱은 StoreKit을 통해 제품 및 거래 정보를 받고, 권한 확인을 위해 확인된 제품, 그룹, 거래 식별자와 환경, 만료일을 기기에 저장합니다. 파일을 삭제해도 구독은 해지되지 않습니다. ‘구독 관리’에서 취소하세요.</p><h2>이메일과 웹사이트</h2><p>GitHub Pages가 이 사이트를 호스팅하며 보안을 위해 IP 주소를 기록합니다.</p></article>",
+        "contact": "<aside class=\"contact\"><p>회신을 위해 이메일 주소와 메시지를 지원 메일함에 보관합니다. 이메일로 삭제를 요청할 수 있습니다.</p></aside>"
+      }
+    }
+  }
+}

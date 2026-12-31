@@ -1,0 +1,149 @@
+{
+  "name": "LectureTabs",
+  "locales": {
+    "en-US": {
+      "title": "LectureTabs: Class Notes",
+      "subtitle": "Find a topic by lecture",
+      "description": "Keep a lecture index on your Mac. Add a course and term, import your own PDF or image, and give each lecture a name. Mark a page with a note, correction or supplement. Search names, file names and notes offline. Resize the sidebar for long titles and open a second window to compare pages.\n\nOrganize one course for free. Read saved handouts and export your index as CSV or save a copy of a handout. The optional monthly or yearly LectureTabs Pro subscription adds more courses, multiple editions per lecture and filters for corrections and supplements. Existing marks stay with their edition. Subscriptions renew automatically until canceled.\n\nCopies and notes stay on this Mac. There is no cloud sync or tracking. Apple handles subscriptions.",
+      "example": "Leave page 2 open in a second window. Search for “tangent” in the main window to bring back the note on page 8.",
+      "support": {
+        "title": "LectureTabs support",
+        "body": "<article><h2>Mark a page</h2><p>Choose New Course and enter the term. Use Import Lecture to select an unlocked PDF or a single image. Name the lecture, go to page 8 and choose Mark Page. Save a note containing “tangent”.</p><p>Choose Open in Window on a page you want to keep. Press ⌘F in the index, type “tangent” and select the hit. The main window returns to page 8 while the other window stays on its page.</p><h2>Troubleshooting</h2><p>No matches? Clear the filter and search for a word from your note or lecture title. Search does not read the text inside a PDF.</p><p>Missing copy? If Locate Original appears, select the exact file you imported. A revised PDF cannot replace the edition tied to old marks.</p><h2>Free course and Pro</h2><p>Organize one course free. Reading, basic search, CSV export and handout export remain available. Monthly or yearly Pro adds courses, editions and correction and supplement filters. It renews until canceled. In LectureTabs Pro, use Restore Purchases with the purchasing Apple Account or Manage Subscription to cancel.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact</h2><p>Send your macOS version and the steps to reproduce the issue. Leave out handouts, student details, receipts and passwords.</p></aside>"
+      },
+      "privacy": {
+        "title": "LectureTabs privacy",
+        "body": "<article><p><time datetime=\"2026-12-30\">Updated December 30, 2026</time></p><h2>On this Mac</h2><p>LectureTabs reads files you select or drop and writes exports where you choose. It keeps copies, file names, file fingerprints, courses, terms, editions, page numbers and notes in its local library. It does not upload your materials, track you or sync the library. There is no sync switch.</p><h2>Copies and removal</h2><p>Export anything you need before clearing the library. Quit the app and remove only its LectureTabs/Library folder in the app’s Application Support directory. This also clears the previous index and recovery copies. Originals and exports remain separate. You decide who receives exported files and manage any cloud folder or backup separately.</p><h2>Purchases and support</h2><p>Apple handles billing and subscription management. The app checks signed subscription status with StoreKit. GitHub Pages hosts this page and logs visitor IP addresses for security.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact</h2><p>Support email stays in the support mailbox to answer your request. Write to request deletion.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "LectureTabs 课堂笔记",
+      "subtitle": "按讲次查找讲义页码和批注",
+      "description": "在 Mac 上按课程和学期整理自己的 PDF 或图片。为每一讲命名，在页面上记录批注、纠错和补充内容。离线搜索标题、文件名与笔记。拖宽侧栏查看长标题，或另开一个窗口对照讲义。\n\n免费整理一门课，可阅读已有资料、导出 CSV 索引和讲义副本。按月或按年订阅 LectureTabs Pro 可添加更多课程，为同一讲次保存多个版本，集中筛选纠错和补充。旧页标仍对应原版本。订阅会自动续订，直至取消。\n\n讲义副本和笔记保存在本机，无云同步或行为跟踪。订阅由 Apple 处理。",
+      "example": "让副窗停在第 2 页，在主窗搜索“切线”，回到第 8 页的批注。",
+      "support": {
+        "title": "LectureTabs 使用帮助",
+        "body": "<article><h2>给讲义加页标</h2><p>选择“新建课程”，填写学期。用“导入讲义”选择未加密的 PDF 或单张图片，填写讲次名称。翻到第 8 页，点“标记此页”，记下“比较切线与割线”。</p><p>在要保留的页面选择“在新窗口打开”。回到索引，按 ⌘F 搜索“切线”，点选结果。主窗回到第 8 页，副窗仍停在原页。</p><h2>常见问题</h2><p>找不到批注时，先清除筛选，再查笔记或讲次标题中的词。搜索范围不含 PDF 正文。</p><p>讲义副本丢失时，如果显示“定位原件”，请选择当初导入的同一文件。改版后的 PDF 无法替换旧页标对应的讲义。</p><h2>免费课程与 Pro</h2><p>免费整理一门课程，仍可阅读、基础搜索、导出 CSV 和讲义。按月或按年订阅 Pro 可添加更多课程和版本，筛选纠错与补充。订阅自动续订，直至取消。在 LectureTabs Pro 页面用购买时的 Apple 账户选择“恢复购买”，或在“管理订阅”中取消。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>联系我们</h2><p>请说明 macOS 版本和复现步骤。不要发送讲义、学生资料、收据或密码。</p></aside>"
+      },
+      "privacy": {
+        "title": "LectureTabs 隐私说明",
+        "body": "<article><p><time datetime=\"2026-12-30\">更新于 2026 年 12 月 30 日</time></p><h2>本机资料</h2><p>LectureTabs 读取你选择或拖入的文件，将导出内容写入你选择的位置。本机资料库保存讲义副本、文件名和校验值、课程、学期、版本、页码及笔记。应用不上传教材、不跟踪用户，也没有云同步功能，无需关闭同步。</p><h2>副本与清理</h2><p>清空资料前先导出所需内容。退出应用后，只移除本应用 Application Support 目录下的 LectureTabs/Library 文件夹。上一版索引与恢复副本也会一并清除。原件和已导出文件独立保留。导出后由你决定是否分享，云盘目录和备份由你另行管理。</p><h2>购买与支持</h2><p>Apple 负责扣款与订阅管理，应用通过 StoreKit 核验签名订阅状态。本页由 GitHub Pages 托管，GitHub 出于安全目的记录访客 IP 地址。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>联系我们</h2><p>支持邮箱保留来信用于答复，你可以来信申请删除。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "LectureTabs: Kursnotizen",
+      "subtitle": "Skriptseiten wiederfinden",
+      "description": "Ordnen Sie eigene PDFs und Bilder auf dem Mac nach Kurs und Semester. Benennen Sie jede Vorlesung und merken Sie sich Seiten mit Notizen, Korrekturen oder Ergänzungen. Suchen Sie offline in Titeln, Dateinamen und Notizen. Ziehen Sie die Seitenleiste breiter oder öffnen Sie ein zweites Fenster zum Vergleichen.\n\nEin Kurs ist kostenlos. Gespeicherte Unterlagen bleiben lesbar. Exportieren Sie den Index als CSV oder eine Kopie des Skripts. Das monatliche oder jährliche Abo LectureTabs Pro bietet weitere Kurse, mehrere Fassungen pro Vorlesung und Filter für Korrekturen und Ergänzungen. Markierungen bleiben bei ihrer Fassung. Das Abo verlängert sich bis zur Kündigung automatisch.\n\nKopien und Notizen bleiben auf diesem Mac. Keine Cloud-Synchronisierung und kein Tracking. Apple verwaltet die Abos.",
+      "example": "Lassen Sie Seite 2 im zweiten Fenster geöffnet. Suchen Sie im Hauptfenster nach „Tangente“, um die Notiz auf Seite 8 aufzurufen.",
+      "support": {
+        "title": "LectureTabs – Hilfe",
+        "body": "<article><h2>Eine Seite markieren</h2><p>Wählen Sie „Neuer Kurs“ und tragen Sie das Semester ein. Wählen Sie unter „Skript importieren“ eine ungeschützte PDF-Datei oder ein einzelnes Bild. Geben Sie der Vorlesung einen Titel und speichern Sie auf Seite 8 über „Seite markieren“ die Notiz „Tangente und Sekante vergleichen“.</p><p>Wählen Sie auf der Vergleichsseite „In neuem Fenster öffnen“. Drücken Sie im Index ⌘F, suchen Sie nach „Tangente“ und wählen Sie den Treffer. Nur das Hauptfenster wechselt zu Seite 8.</p><h2>Häufige Fragen</h2><p>Kein Treffer? Setzen Sie den Filter zurück und suchen Sie nach einem Wort aus dem Titel oder der Notiz. Der PDF-Inhalt wird nicht durchsucht.</p><p>Fehlt die Kopie? Falls „Original suchen“ erscheint, wählen Sie genau die importierte Datei. Eine überarbeitete Fassung passt nicht zu den alten Markierungen.</p><h2>Kostenloser Kurs und Pro</h2><p>Ein Kurs ist kostenlos. Lesen, einfache Suche sowie CSV- und Skriptexport bleiben verfügbar. Pro bietet weitere Kurse, mehrere Fassungen und Filter für Korrekturen und Ergänzungen. Das Monats- oder Jahresabo verlängert sich bis zur Kündigung. Wählen Sie in LectureTabs Pro mit dem ursprünglichen Apple Account „Käufe wiederherstellen“. Unter „Abo verwalten“ können Sie kündigen.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Nennen Sie Ihre macOS-Version und die Schritte bis zum Fehler. Bitte senden Sie keine Skripte, persönlichen Daten von Studierenden, Belege oder Passwörter.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz bei LectureTabs",
+        "body": "<article><p><time datetime=\"2026-12-30\">Stand 30. Dezember 2026</time></p><h2>Daten auf diesem Mac</h2><p>LectureTabs liest ausgewählte oder abgelegte Dateien und schreibt Exporte an den gewählten Ort. Die lokale Bibliothek enthält Kopien, Dateinamen, Prüfsummen, Kurse, Semester, Fassungen, Seitenzahlen und Notizen. Die App lädt keine Unterrichtsmaterialien hoch und nutzt kein Tracking. Es gibt keine Cloud-Synchronisierung, die Sie abschalten müssten.</p><h2>Kopien und Löschung</h2><p>Exportieren Sie benötigte Daten und beenden Sie die App. Zum vollständigen Leeren entfernen Sie nur den Ordner LectureTabs/Library unter Application Support der App. Dies löscht auch den vorherigen Index und Wiederherstellungskopien. Originale und Exporte bleiben separat erhalten. Sie entscheiden über die Weitergabe und verwalten Cloud-Ordner oder Sicherungen selbst.</p><h2>Käufe und Support</h2><p>Apple verwaltet Zahlungen und Abos. Die App prüft den signierten Status über StoreKit. GitHub Pages hostet diese Seite. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><p>Anfragen bleiben zur Beantwortung im Support-Postfach. Sie können per E-Mail die Löschung beantragen.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "LectureTabs 講義ノート",
+      "subtitle": "授業ごとに資料とメモを検索",
+      "description": "Macで授業名と学期を登録し、自分のPDFや画像を講義ごとに整理できます。ページにメモや訂正、補足を付けて、タイトルやファイル名、メモをオフラインで検索。長い講義名に合わせてサイドバーを広げたり、別のウインドウで資料を見比べたりできます。\n\n1科目は無料です。保存済みの資料の閲覧、索引のCSV書き出し、資料のコピーの保存ができます。月額または年額の LectureTabs Pro では、複数の授業と講義ごとの新版を追加でき、訂正や補足を絞り込めます。目印は元の版に残ります。解約するまで自動更新されます。\n\n資料のコピーとノートはこのMacに保存されます。クラウド同期や行動の追跡は行いません。登録はAppleが処理します。",
+      "example": "別のウインドウに2ページ目を開いたまま、メイン画面で「接線」を検索して8ページ目のメモに戻れます。",
+      "support": {
+        "title": "LectureTabs サポート",
+        "body": "<article><h2>ページに目印を付ける</h2><p>「授業を追加」で学期を入力します。「講義資料を読み込む」でロックされていない PDF または画像1枚を選び、講義名を付けます。8ページ目で「ページに目印を付ける」を選び、「接線と割線の違い」とメモします。</p><p>残しておきたいページで「別のウインドウで開く」を選びます。索引で ⌘F を押して「接線」を検索し、結果を選ぶとメイン画面だけが8ページ目に戻ります。</p><h2>困ったときは</h2><p>メモが見つからない場合は絞り込みを解除して、講義名かメモの一部を入力してください。PDF 本文は検索対象外です。</p><p>コピーが見つからず「元のファイルを探す」が表示されたら、読み込み時と同じファイルを選んでください。改訂版では元の目印を復元できません。</p><h2>無料で使える範囲と Pro</h2><p>授業1件の整理は無料です。閲覧、基本検索、CSV と資料の書き出しも引き続き使えます。月額または年額の Pro では授業や版の追加、訂正と補足の絞り込みができます。解約するまで自動更新されます。購入時の Apple Account で LectureTabs Pro の「購入を復元」を選びます。解約は「登録を管理」から行えます。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>macOS のバージョンと再現手順をお知らせください。教材、学生の情報、領収書、パスワードは送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "LectureTabs のプライバシー",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026年12月30日更新</time></p><h2>この Mac に保存する情報</h2><p>選択またはドロップしたファイルを読み込み、指定先に書き出します。資料のコピー、ファイル名と照合用の値、授業、学期、版、ページ番号、メモは Mac 内に保存します。教材のアップロードや利用者の追跡は行いません。クラウド同期機能はなく、無効にする操作は不要です。</p><h2>コピーの管理と削除</h2><p>必要な資料を書き出してアプリを終了し、アプリ専用の Application Support にある LectureTabs/Library フォルダだけを削除すると、前の索引と復旧用コピーも消去されます。元のファイルと書き出したファイルは別に残ります。共有先はご自身で決め、クラウドフォルダやバックアップは個別に管理してください。</p><h2>購入とサポート</h2><p>支払いと登録管理は Apple が扱い、アプリは StoreKit で署名済みの登録状況を確認します。このページは GitHub Pages で公開され、GitHub は安全のため訪問者の IP アドレスを記録します。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><p>お問い合わせのメールは返信のためにサポート用メールボックスに保存します。削除のご希望はメールでご連絡ください。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "LectureTabs : notes de cours",
+      "subtitle": "Retrouvez une page par séance",
+      "description": "Sur Mac, classez vos PDF et images par cours et par semestre. Nommez chaque séance, puis ajoutez à une page une note, une correction ou un complément. Recherchez des titres, des noms de fichiers et des notes hors ligne. Élargissez la barre latérale ou comparez deux supports dans des fenêtres distinctes.\n\nUn cours est gratuit. Vous pouvez toujours lire les documents conservés, exporter l’index au format CSV et enregistrer une copie du support. L’abonnement mensuel ou annuel LectureTabs Pro ajoute des cours, plusieurs versions par séance et des filtres pour les corrections et compléments. Chaque repère reste lié à sa version. Renouvellement automatique jusqu’à résiliation.\n\nCopies et notes restent sur ce Mac. Ni synchronisation en ligne ni suivi de votre activité. Apple gère les abonnements.",
+      "example": "Laissez la page 2 ouverte dans une autre fenêtre. Cherchez « tangente » dans la fenêtre principale pour retrouver la note de la page 8.",
+      "support": {
+        "title": "Aide de LectureTabs",
+        "body": "<article><h2>Marquer une page</h2><p>Choisissez « Nouveau cours » et indiquez le semestre. Avec « Importer un support », ouvrez un PDF non verrouillé ou une image unique et nommez la séance. À la page 8, choisissez « Marquer la page » et notez « Comparer la tangente et la sécante ».</p><p>Sur la page à garder sous les yeux, choisissez « Ouvrir dans une fenêtre ». Dans l’index, appuyez sur ⌘F, saisissez « tangente » et ouvrez le résultat. Seule la fenêtre principale revient à la page 8.</p><h2>En cas de problème</h2><p>Aucun résultat ? Effacez le filtre et cherchez un mot de la note ou du titre de la séance. La recherche ne porte pas sur le texte du PDF.</p><p>Copie introuvable ? Si « Localiser l’original » apparaît, sélectionnez le fichier exact que vous aviez importé. Une nouvelle version ne peut pas remplacer celle des anciens repères.</p><h2>Cours gratuit et Pro</h2><p>Un cours est gratuit. La lecture, la recherche simple et l’export des supports et du CSV restent accessibles. Pro ajoute des cours, des versions et des filtres pour les corrections et les compléments. Le forfait mensuel ou annuel se renouvelle jusqu’à résiliation. Dans LectureTabs Pro, choisissez « Restaurer les achats » avec le compte Apple d’origine ou « Gérer l’abonnement » pour résilier.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Nous contacter</h2><p>Indiquez la version de macOS et les étapes pour reproduire le problème. N’envoyez ni supports de cours, ni données d’élèves, ni reçus, ni mots de passe.</p></aside>"
+      },
+      "privacy": {
+        "title": "Confidentialité de LectureTabs",
+        "body": "<article><p><time datetime=\"2026-12-30\">Mise à jour du 30 décembre 2026</time></p><h2>Données sur ce Mac</h2><p>LectureTabs lit les fichiers choisis ou déposés et écrit les exports à l’emplacement indiqué. La bibliothèque locale contient les copies, noms de fichiers, empreintes, cours, semestres, versions, numéros de page et notes. L’app ne transfère pas vos supports et ne vous suit pas. Aucune synchronisation dans le nuage n’est à désactiver.</p><h2>Copies et suppression</h2><p>Exportez les éléments à conserver et quittez l’app. Pour vider la bibliothèque, retirez uniquement le dossier LectureTabs/Library du répertoire Application Support de l’app. L’index précédent et les copies de récupération seront aussi effacés. Les originaux et les exports restent séparés. Vous gérez le partage, les dossiers synchronisés et les sauvegardes.</p><h2>Achats et assistance</h2><p>Apple gère les paiements et les abonnements. L’app vérifie leur état signé via StoreKit. GitHub Pages héberge ce site et GitHub journalise les adresses IP à des fins de sécurité.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Nous contacter</h2><p>Les courriels restent dans la boîte d’assistance pour traiter votre demande. Vous pouvez demander leur suppression par courriel.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "LectureTabs: apuntes",
+      "subtitle": "Busca una página por clase",
+      "description": "Organiza tus PDF e imágenes por curso y semestre en el Mac. Pon título a cada clase y marca páginas con notas, correcciones o material extra. Busca sin conexión por título, nombre de archivo o nota. Amplía la barra lateral para leer títulos largos y abre otra ventana para comparar documentos.\n\nOrganiza un curso gratis. Puedes consultar lo guardado, exportar el índice a CSV y guardar una copia del material. La suscripción mensual o anual a LectureTabs Pro permite añadir cursos, conservar varias versiones por clase y filtrar correcciones y material extra. Las marcas se quedan en su versión. La suscripción se renueva automáticamente hasta que la canceles.\n\nLas copias y las notas se guardan en este Mac. Sin sincronización en la nube ni rastreo. Apple gestiona las suscripciones.",
+      "example": "Deja la página 2 en otra ventana. Busca «tangente» en la ventana principal para volver a la nota de la página 8.",
+      "support": {
+        "title": "Ayuda de LectureTabs",
+        "body": "<article><h2>Marca una página</h2><p>Elige «Nuevo curso» e indica el semestre. Usa «Importar material» para abrir un PDF sin bloqueo o una sola imagen y ponle un título a la clase. En la página 8, elige «Marcar página» y escribe «Comparar la tangente y la secante».</p><p>En la página que quieras mantener a la vista, elige «Abrir en otra ventana». En el índice, pulsa ⌘F, busca «tangente» y selecciona el resultado. Solo la ventana principal vuelve a la página 8.</p><h2>Solución de problemas</h2><p>¿No aparece la nota? Borra el filtro y busca una palabra de la nota o del título. La búsqueda no incluye el contenido del PDF.</p><p>¿Falta la copia? Si aparece «Localizar original», elige el mismo archivo que importaste. Una versión revisada no puede sustituir a la que contiene las marcas anteriores.</p><h2>Curso gratuito y Pro</h2><p>Un curso es gratuito. Sigues teniendo acceso a la lectura, la búsqueda básica y la exportación de CSV y materiales. Pro añade cursos, versiones y filtros de correcciones y material extra. La suscripción mensual o anual se renueva hasta que la canceles. En LectureTabs Pro, elige «Restaurar compras» con la cuenta de Apple de la compra o «Gestionar suscripción» para cancelar.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacto</h2><p>Indica la versión de macOS y los pasos para reproducir el problema. No envíes materiales, datos de estudiantes, recibos ni contraseñas.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidad de LectureTabs",
+        "body": "<article><p><time datetime=\"2026-12-30\">Actualizado el 30 de diciembre de 2026</time></p><h2>Datos en este Mac</h2><p>LectureTabs lee los archivos que seleccionas o arrastras y escribe las exportaciones en el destino elegido. La biblioteca local guarda copias, nombres y huellas de archivos, cursos, semestres, versiones, páginas y notas. La app no sube los materiales ni te rastrea. No hay sincronización en la nube que desactivar.</p><h2>Copias y eliminación</h2><p>Exporta lo que quieras guardar y cierra la app. Para vaciar la biblioteca, elimina únicamente la carpeta LectureTabs/Library del directorio Application Support de la app. También se borrarán el índice anterior y las copias de recuperación. Los originales y las exportaciones se conservan aparte. Tú decides qué compartir y gestionas las carpetas en la nube y las copias de seguridad.</p><h2>Compras y asistencia</h2><p>Apple se encarga de los pagos y las suscripciones. La app verifica el estado firmado mediante StoreKit. GitHub Pages aloja esta página y GitHub registra las direcciones IP por seguridad.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacto</h2><p>Los mensajes quedan en el buzón de asistencia para responder a tu consulta. Puedes pedir que se borren por correo.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "LectureTabs: notas de aula",
+      "subtitle": "Encontre a página por aula",
+      "description": "Organize seus PDFs e imagens por turma e semestre no Mac. Dê um título a cada aula e marque páginas com anotações, correções ou complementos. Busque títulos, nomes de arquivos e anotações offline. Amplie a barra lateral para ler títulos longos e abra outra janela para comparar materiais.\n\nOrganize uma turma grátis. Você pode ler os materiais salvos, exportar o índice em CSV e guardar uma cópia do arquivo. A assinatura mensal ou anual do LectureTabs Pro permite adicionar turmas, manter várias versões por aula e filtrar correções e complementos. As marcações ficam na versão original. A assinatura é renovada automaticamente até o cancelamento.\n\nAs cópias e anotações ficam neste Mac. Sem sincronização na nuvem nem rastreamento. A Apple gerencia as assinaturas.",
+      "example": "Deixe a página 2 aberta em outra janela. Busque “tangente” na janela principal para voltar à anotação da página 8.",
+      "support": {
+        "title": "Ajuda do LectureTabs",
+        "body": "<article><h2>Marque uma página</h2><p>Escolha “Nova turma” e informe o semestre. Em “Importar material”, selecione um PDF desbloqueado ou uma única imagem e dê um título à aula. Na página 8, use “Marcar página” para anotar “Comparar a tangente e a secante”.</p><p>Na página que você quer manter à vista, escolha “Abrir em outra janela”. No índice, pressione ⌘F, busque “tangente” e selecione o resultado. Só a janela principal volta à página 8.</p><h2>Resolução de problemas</h2><p>Não encontrou a anotação? Limpe o filtro e procure uma palavra da anotação ou do título da aula. A busca não inclui o texto do PDF.</p><p>A cópia sumiu? Se aparecer “Localizar original”, selecione o mesmo arquivo que você importou. Um PDF revisado não substitui a versão vinculada às marcações antigas.</p><h2>Turma gratuita e Pro</h2><p>Uma turma é gratuita. A leitura, a busca básica e a exportação de CSV e materiais continuam disponíveis. O Pro permite adicionar turmas e versões e filtrar correções e complementos. A assinatura mensal ou anual é renovada até o cancelamento. Em LectureTabs Pro, use “Restaurar compras” com a Conta Apple da compra ou “Gerenciar assinatura” para cancelar.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contato</h2><p>Informe a versão do macOS e os passos para reproduzir o problema. Não envie materiais de aula, dados de estudantes, recibos ou senhas.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidade do LectureTabs",
+        "body": "<article><p><time datetime=\"2026-12-30\">Atualizado em 30 de dezembro de 2026</time></p><h2>Dados neste Mac</h2><p>O LectureTabs lê os arquivos que você seleciona ou arrasta e grava as exportações no local escolhido. A biblioteca local guarda cópias, nomes e códigos de verificação de arquivos, turmas, semestres, versões, páginas e anotações. O app não envia materiais nem rastreia você. Não há sincronização na nuvem para desativar.</p><h2>Cópias e exclusão</h2><p>Exporte o que quiser manter e encerre o app. Para esvaziar a biblioteca, remova apenas a pasta LectureTabs/Library no diretório Application Support do app. Isso também apaga o índice anterior e as cópias de recuperação. Originais e exportações ficam separados. Você decide o que compartilhar e gerencia as pastas na nuvem e os backups.</p><h2>Compras e suporte</h2><p>A Apple gerencia pagamentos e assinaturas. O app verifica o status assinado pelo StoreKit. O GitHub Pages hospeda esta página e o GitHub registra endereços IP por segurança.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contato</h2><p>As mensagens ficam na caixa de entrada do suporte para responder à sua solicitação. Você pode pedir a exclusão por e-mail.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "LectureTabs 課堂筆記",
+      "subtitle": "依堂次查找講義頁面與註記",
+      "description": "在 Mac 依課程與學期整理自己的 PDF 或圖片。為每堂課命名，在頁面記下註記、勘誤及補充內容。離線搜尋標題、檔名與筆記。拉寬側邊欄查看長標題，或另開視窗比對兩份講義。\n\n免費整理一門課，隨時閱讀已儲存的資料、輸出 CSV 索引及講義副本。按月或按年訂閱 LectureTabs Pro，即可新增更多課程，為同一堂課保留多個版本，並篩選勘誤及補充資料。舊書籤仍指向原版本。訂閱將自動續訂，直到取消為止。\n\n講義副本和筆記保存在這部 Mac，沒有雲端同步或行為追蹤。訂閱由 Apple 處理。",
+      "example": "讓另一個視窗停在第 2 頁，在主視窗搜尋「切線」，回到第 8 頁的註記。",
+      "support": {
+        "title": "LectureTabs 使用支援",
+        "body": "<article><h2>在講義加入書籤</h2><p>選取「新增課程」並填入學期。使用「匯入講義」選取未鎖定的 PDF 或單張圖片，替堂次命名。翻到第 8 頁，按一下「加入書籤」，寫下「比較切線與割線」。</p><p>在想保留的頁面選取「在新視窗打開」。回到索引按 ⌘F 搜尋「切線」並點選結果。主視窗會回到第 8 頁，另一個視窗仍停在原頁。</p><h2>疑難排解</h2><p>找不到註記時，請先清除篩選條件，再輸入註記或堂次標題裡的字詞。搜尋不包含 PDF 內文。</p><p>講義副本遺失時，若畫面有「尋找原檔」，請選取當初匯入的同一份檔案。新版 PDF 無法取代舊書籤對應的版本。</p><h2>免費課程與 Pro</h2><p>可免費整理一門課，閱讀、基本搜尋、輸出 CSV 與講義仍可使用。按月或按年訂閱 Pro 可增加課程與版本，並篩選勘誤和補充。訂閱會自動續訂，直到取消。用原購買的 Apple 帳號，在 LectureTabs Pro 選「回復購買項目」，或前往「管理訂閱」取消。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡我們</h2><p>請附上 macOS 版本與重現步驟。請勿傳送講義、學生資料、收據或密碼。</p></aside>"
+      },
+      "privacy": {
+        "title": "LectureTabs 隱私權說明",
+        "body": "<article><p><time datetime=\"2026-12-30\">更新日期 2026 年 12 月 30 日</time></p><h2>此 Mac 上的資料</h2><p>LectureTabs 讀取你選取或拖入的檔案，將輸出的內容寫入指定位置。此 Mac 的資料庫保留講義副本、檔名與檢查碼、課程、學期、版本、頁碼及註記。App 不會上傳教材或追蹤你。沒有雲端同步功能，無須關閉。</p><h2>副本與清除方式</h2><p>清除前請先輸出所需資料。結束 App 後，只移除此 App 的 Application Support 目錄中的 LectureTabs/Library 資料夾。這也會清除上一版索引與修復副本。原檔與已輸出的檔案會另外保留。你可自行決定是否分享，並另行管理雲端資料夾與備份。</p><h2>購買與支援</h2><p>Apple 處理付款與訂閱管理。App 透過 StoreKit 驗證有簽章的訂閱狀態。本頁由 GitHub Pages 託管，GitHub 基於安全考量記錄訪客 IP 位址。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡我們</h2><p>支援信箱會保留來信用於回覆，你可來信要求刪除。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "LectureTabs 강의 노트",
+      "subtitle": "차시별로 강의 자료와 메모 찾기",
+      "description": "Mac에서 직접 만든 PDF와 이미지를 강좌와 학기별로 정리하세요. 차시별 제목을 정하고 페이지에 메모나 정정 및 보충 내용을 남길 수 있습니다. 오프라인에서 제목, 파일 이름과 메모를 검색하세요. 긴 제목은 사이드바를 넓혀 보고, 두 자료는 별도 윈도우로 열어 비교할 수 있습니다.\n\n강좌 하나는 무료입니다. 저장한 자료를 읽고 색인을 CSV로 내보내거나 자료 사본을 저장할 수 있습니다. LectureTabs Pro를 월간 또는 연간으로 구독하면 강좌와 차시별 판본을 추가하고 정정 및 보충 자료를 필터링할 수 있습니다. 책갈피는 원래 판본에 남습니다. 취소할 때까지 자동 갱신됩니다.\n\n사본과 노트는 이 Mac에 보관됩니다. 클라우드 동기화나 활동 추적은 하지 않습니다. 구독은 Apple이 처리합니다.",
+      "example": "다른 윈도우에는 2쪽을 띄워 두고 기본 윈도우에서 “접선”을 검색해 8쪽의 메모로 돌아갑니다.",
+      "support": {
+        "title": "LectureTabs 지원",
+        "body": "<article><h2>책갈피 추가하기</h2><p>“새 강좌”를 선택하고 학기를 입력합니다. “강의 자료 가져오기”에서 잠겨 있지 않은 PDF 또는 이미지 한 장을 선택하고 차시 이름을 입력합니다. 8쪽에서 “책갈피 추가”를 눌러 “접선과 할선 비교”라고 기록합니다.</p><p>계속 볼 페이지에서 “새 윈도우에서 열기”를 선택합니다. 색인에서 ⌘F를 누르고 “접선”을 검색한 뒤 결과를 선택하면 기본 윈도우만 8쪽으로 돌아갑니다.</p><h2>문제 해결</h2><p>메모를 찾을 수 없으면 필터를 지우고 메모나 차시 제목에 들어 있는 단어를 검색하세요. PDF 본문은 검색되지 않습니다.</p><p>사본이 없을 때 “원본 찾기”가 표시되면 처음 가져온 파일과 같은 파일을 선택하세요. 개정된 PDF로 이전 책갈피에 연결된 판본을 대체할 수 없습니다.</p><h2>무료 강좌와 Pro</h2><p>강좌 한 개는 무료로 정리할 수 있습니다. 읽기, 기본 검색, CSV 및 강의 자료 내보내기는 계속 이용할 수 있습니다. 월간 또는 연간 Pro 구독으로 강좌와 판본을 추가하고 정정 및 보충 자료를 필터링할 수 있습니다. 취소 전까지 자동 갱신됩니다. LectureTabs Pro에서 처음 구입한 Apple 계정으로 “구입 항목 복원”을 선택하거나 “구독 관리”에서 취소하세요.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>문의</h2><p>macOS 버전과 문제가 발생한 순서를 알려 주세요. 강의 자료, 학생 정보, 영수증, 암호는 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "LectureTabs 개인정보 처리방침",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026년 12월 30일 업데이트</time></p><h2>이 Mac에 저장되는 정보</h2><p>LectureTabs는 선택하거나 드래그한 파일을 읽고 지정한 위치에 파일을 내보냅니다. 자료 사본, 파일 이름과 검증값, 강좌, 학기, 판본, 쪽 번호 및 메모를 이 Mac의 보관함에 저장합니다. 앱은 자료를 업로드하거나 사용자를 추적하지 않습니다. 클라우드 동기화 기능이 없어 따로 끌 필요가 없습니다.</p><h2>사본 관리와 삭제</h2><p>보관할 항목을 내보내고 앱을 종료합니다. 보관함을 비우려면 앱 전용 Application Support 디렉터리의 LectureTabs/Library 폴더만 삭제하세요. 이전 색인과 복구용 사본도 함께 삭제됩니다. 원본과 내보낸 파일은 별도로 남습니다. 공유 대상은 사용자가 결정하며 클라우드 폴더와 백업은 별도로 관리합니다.</p><h2>구입 및 지원</h2><p>결제와 구독은 Apple이 관리하며 앱은 StoreKit을 통해 서명된 구독 상태를 확인합니다. 이 페이지는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 방문자의 IP 주소를 기록합니다.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>문의</h2><p>문의 메일은 답변을 위해 지원 메일함에 보관합니다. 삭제를 원하면 메일로 요청하세요.</p></aside>"
+      }
+    }
+  }
+}

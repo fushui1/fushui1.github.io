@@ -48,10 +48,14 @@ APPS = {os:{p.stem:json.loads(p.read_text(encoding='utf-8')) for p in sorted((RO
 # Apps with support and privacy URLs can be published before a store listing.
 GUIDES={p.stem:json.loads(p.read_text()) for p in sorted((ROOT/'content/ios-help').glob('*.json'))}
 GUIDE_LANGS={**LOCALES['ios'],'zh-Hans':'zh-hans'}
-assert not set(GUIDES).intersection(APPS['ios'])
-UI['zh-Hans']=dict(language='简体中文',all='全部工具',extensions='浏览器扩展',ios='iOS 应用',mac='Mac 应用',skip='跳到正文',contact='联系开发者')
+MAC_GUIDES={p.stem:json.loads(p.read_text()) for p in sorted((ROOT/'content/mac-help').glob('*.json'))}
+HELP_APPS={'ios':GUIDES,'mac':MAC_GUIDES}
+HELP_LANGS={'ios':GUIDE_LANGS,'mac':{**LOCALES['mac'],'zh-Hans':'zh-Hans'}}
+for platform,apps in HELP_APPS.items():
+    assert not set(apps).intersection(APPS[platform])
+UI['zh-Hans']=dict(language='简体中文',example='操作示例',all='全部工具',extensions='浏览器扩展',ios='iOS 应用',mac='Mac 应用',skip='跳到正文',contact='联系开发者')
 def language_paths(os,slug):
-    return GUIDE_LANGS if os=='ios' and slug in GUIDES else LOCALES[os]
+    return HELP_LANGS[os] if slug in HELP_APPS[os] else LOCALES[os]
 
 RELATIONS = [
     'hourweft meetspur', 'citesprig issuegrove', 'takethread issuegrove',
@@ -70,7 +74,7 @@ def path(os, lang=EN, slug='', mode=''):
         return base + folder + '/' + mode + '/'
     if mode:
         base += mode + '/'
-    return base + (folder+'/' if lang in LOCALES[os] and lang != EN else '')
+    return base + (folder+'/' if lang in language_paths(os,slug) and lang != EN else '')
 
 
 def link(route, text, cls=''):
@@ -224,16 +228,16 @@ def home():
            '<div class="wrap lead"><h1>Page not found</h1><p>Find your app, its support page or its privacy policy in the directory.</p>'+link('/','All tools →','button')+'</div>',index=False)
 
 
-def guides(lang):
+def guides(os,lang):
     cards=[]
-    for slug,app in GUIDES.items():
+    for slug,app in HELP_APPS[os].items():
         rec=app['locales'][lang]
-        links=''.join(link(path('ios',lang,slug,k),rec[k]['title']) for k in ('support','privacy'))
-        cards.append(f'''<div class="card" data-item="{h(app['name']+' '+rec['subtitle'])}">{icon('ios',slug)}
-<span><a href="{path('ios',lang,slug,'support')}"><strong>{h(app['name'])}</strong><span>{h(rec['subtitle'])}</span></a>
+        links=''.join(link(path(os,lang,slug,k),rec[k]['title']) for k in ('support','privacy'))
+        cards.append(f'''<div class="card" data-item="{h(app['name']+' '+rec['subtitle'])}">{icon(os,slug)}
+<span><a href="{path(os,lang,slug,'support')}"><strong>{h(app['name'])}</strong><span>{h(rec['subtitle'])}</span></a>
 <span class="shortcuts">{links}</span></span></div>''')
-    title=next(iter(GUIDES.values()))['locales'][lang]
-    return f'''<section class="wrap group ios" data-group id="guides"><div class="row"><h2>{h(title['support']['title'])} · {h(title['privacy']['title'])}</h2></div><div class="grid">{''.join(cards)}</div></section>'''
+    title=next(iter(HELP_APPS[os].values()))['locales'][lang]
+    return f'''<section class="wrap group {os}" data-group id="guides"><div class="row"><h2>{h(title['support']['title'])} · {h(title['privacy']['title'])}</h2></div><div class="grid">{''.join(cards)}</div></section>'''
 
 
 def directory(os,lang):
@@ -246,14 +250,14 @@ def directory(os,lang):
 <p>{desc}</p>{finder(t)}</div><div class="swatch">{icons}</div></div></section>'''
     route=path(os,lang)
     render(route,title+' · '+t['contact']+' | Fushui',desc,
-           body+empty(t)+group(os,lang)+(guides(lang) if os=='ios' and GUIDES else ''),os=os,lang=lang,search=True,structured=collection(entries),
+           body+empty(t)+group(os,lang)+(guides(os,lang) if HELP_APPS[os] else ''),os=os,lang=lang,search=True,structured=collection(entries),
            crumbs=[(route,title)],image='/'+os+'/assets/'+next(iter(APPS[os]))+'.png')
 
 
 def product(os,lang,key,mode=''):
     t=UI[lang]
-    guide=os=='ios' and key in GUIDES
-    app=GUIDES[key] if guide else APPS[os][key]
+    guide=key in HELP_APPS[os]
+    app=HELP_APPS[os][key] if guide else APPS[os][key]
     r=app['locales'][lang]
     name=app['name']
     root=path(os,lang,key)
@@ -300,6 +304,8 @@ def product(os,lang,key,mode=''):
         topic=quote(name+' '+info['title'])
         mail=link('mailto:'+EMAIL+'?subject='+topic,EMAIL,'email')
         contact=info['contact']
+        if guide and '<h2>' not in contact:
+            contact=re.sub(r'(<aside[^>]*>)',lambda m:m[1]+'<h2>'+h(t['contact'])+'</h2>',contact,count=1)
         if EMAIL not in re.sub(r'<[^>]*>','',contact):
             contact=contact.replace('</aside>',mail+'</aside>')
         body=f'''<div class="reading"><div>{info['body']}{extra}</div>{contact}</div>'''
@@ -353,11 +359,11 @@ def build():
                 assert re.fullmatch('[a-z0-9-]+',key) and set(app['locales'])==set(langs)
                 for mode in ('','support','privacy'):
                     product(os,lang,key,mode)
-    for key,app in GUIDES.items():
-        assert re.fullmatch('[a-z0-9-]+',key) and set(app['locales'])==set(GUIDE_LANGS)
-        for lang in GUIDE_LANGS:
-            for mode in ('support','privacy'):
-                product('ios',lang,key,mode)
+        for key,app in HELP_APPS[os].items():
+            assert re.fullmatch('[a-z0-9-]+',key) and set(app['locales'])==set(HELP_LANGS[os])
+            for lang in HELP_LANGS[os]:
+                for mode in ('support','privacy'):
+                    product(os,lang,key,mode)
     for section,urls in INDEX.items():
         prefix='' if section=='root' else section+'/'
         if not prefix:

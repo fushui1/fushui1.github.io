@@ -1,0 +1,149 @@
+{
+  "name": "FileRehearsal",
+  "locales": {
+    "en-US": {
+      "title": "FileRehearsal: File Manager",
+      "subtitle": "Preview copies and conflicts",
+      "description": "Select files from multiple sources, then add one or more local destination folders. Review each proposed name. Keep both versions with a numbered name or skip duplicates. Originals stay in place.\n\nCopy files, review history and export a JSON list for free. Pro saves destination rules by client, reopens unfinished work from history and reuses batches for revisions. Apple manages monthly and yearly auto-renewing subscriptions.",
+      "example": "Choose two files and add Print and Web as destinations. Only Web has a file with the same name. Check all four copies in the queue and confirm that only the Web copy gets a number.",
+      "support": {
+        "title": "Support",
+        "body": "<article><p>Queue Cover.pdf from the left pane, add a local folder on the right and check the proposed name. If Cover.pdf already exists, Keep both proposes Cover 2.pdf when available. Copy, then check the count and export the JSON list.</p><p>Unexpected number? Other queued files also reserve names. Choose Skip to omit conflicts. If a folder is missing or read-only, reconnect it and check write access. Review remaining before copying again. Check the destination yourself for any uncertain item.</p><p>Preview, copying, history and JSON export are free. Pro saves and applies rules, resumes unfinished work from History and reuses batches. To check an existing subscription, choose Restore purchases in FileRehearsal Pro with the same Apple Account.</p></article>",
+        "contact": "<aside><p>Email your app and macOS versions with fictional names. Leave out personal files, paths, lists and receipts. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Support\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>The app reads selected files and folders, checks timestamps and free space, and writes copies in the destinations you choose. We do not receive the files or track usage.</p><p>Paths, access bookmarks, rules and batch progress stay in Application Support/FileRehearsal in the app container. Clear queue leaves history intact. To erase those records, quit the app and remove that data folder in Finder. Manage copies and exports separately.</p><p>JSON lists contain file and folder names, results and any errors. Review them before sharing. There is no in-app sync. If you choose a synced folder, control syncing through its provider.</p><p>Apple processes subscriptions. The app checks verified entitlements. Manage renewal with Apple.</p></article>",
+        "contact": "<aside><p>GitHub Pages hosts this site and logs IP addresses for security. Support email stays in the mailbox for replies. To request deletion, write to <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Privacy%20policy\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "FileRehearsal 文件管理",
+      "subtitle": "双栏预演批量复制与重名",
+      "description": "从不同目录选择普通文件，再添加一个或多个本地目标文件夹。双栏对照文件，逐项预演复制后的名字。保留两份时自动编号，已有文件和原件都保持不变。\n\n免费复制、查看历史并导出 JSON 清单。Pro 可按客户保存分发规则、从历史继续未完成项，或在改版时复用批次。可选月度或年度自动续订，由 Apple 管理。",
+      "example": "选两个文件，分别发往“印刷”和“网站”。若只有“网站”中存在一个同名文件，检查队列里的四项，确认只有发往“网站”的那份需要编号。",
+      "support": {
+        "title": "使用帮助",
+        "body": "<article><p>在左栏把封面.pdf 加入队列，在右栏添加本地目标。若目标已有同名文件，选“保留两份”。若编号可用，预演显示封面 2.pdf。复制后核对完成数，可导出 JSON 清单。</p><p>编号跳号时，请检查队列中是否已有同名项，也可选“跳过”。目标失联或只读时，先重新连接并确认写权限，再点“预演未完成项”。结果不确定的文件请先在目标中核对。</p><p>预演、复制、查看批次记录及导出清单免费。Pro 可保存和应用规则、从批次记录继续未完成项及复用批次。已有订阅时，请用原 Apple 账户在 FileRehearsal Pro 中点“恢复购买”。</p></article>",
+        "contact": "<aside><p>来信请附应用和 macOS 版本，用虚构文件名说明步骤。请勿发送原件、真实路径、清单或收据。 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%E4%BD%BF%E7%94%A8%E5%B8%AE%E5%8A%A9\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>应用读取你选择的文件和文件夹，检查时间戳与剩余空间，在选定目标写入副本。开发者不接收这些文件，也不跟踪使用行为。</p><p>路径、访问书签、规则和批次进度留在应用容器的 Application Support/FileRehearsal 中。清空队列会保留记录。要清除这些记录，退出应用后在访达移除该数据文件夹。副本和导出文件需另行管理。</p><p>JSON 清单含文件名、文件夹名、结果和可能的错误。分享前请检查。应用没有内置同步功能。若所选文件夹由其他服务同步，请在对应服务中管理或关闭。</p><p>Apple 处理订阅，应用核对已验证的权益。续订可在 Apple 订阅设置中管理。</p></article>",
+        "contact": "<aside><p>本站由 GitHub Pages 托管，出于安全目的记录 IP 地址。联系邮箱会保留来信以便回复。如需删除来信，请联系 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "FileRehearsal: Dateimanager",
+      "subtitle": "Kopien vorab prüfen",
+      "description": "Wählen Sie Dateien aus mehreren Quellen und fügen Sie lokale Zielordner hinzu. Die Vorschau zeigt jeden geplanten Namen. Bei Konflikten können Sie die neue Kopie nummerieren oder überspringen. Die Originale bleiben erhalten.\n\nKopieren, Verlauf und JSON-Export sind kostenlos. Mit Pro sichern Sie Regeln pro Kunde, setzen offene Aufträge aus dem Verlauf fort und verwenden Listen erneut. Monatlich oder jährlich automatisch verlängerbares Abo über Apple.",
+      "example": "Wählen Sie zwei Dateien für die Ordner „Druck“ und „Web“. Nur in „Web“ ist ein Name schon vergeben. Prüfen Sie, ob nur die betroffene Kopie in „Web“ eine Nummer erhält.",
+      "support": {
+        "title": "Hilfe",
+        "body": "<article><p>Fügen Sie Titel.pdf links zur Liste hinzu und wählen Sie rechts einen lokalen Zielordner. Gibt es die Datei schon, schlägt „Beide behalten“ den freien Namen Titel 2.pdf vor. Prüfen Sie nach dem Kopieren die Anzahl und exportieren Sie die JSON-Liste.</p><p>Fehlt eine Nummer? Auch Einträge in der Liste belegen Namen. Mit „Überspringen“ lassen Sie Konflikte aus. Ist das Ziel getrennt oder schreibgeschützt, prüfen Sie Verbindung und Schreibzugriff. Wählen Sie „Rest prüfen“ und kontrollieren Sie unklare Fälle im Ziel.</p><p>Vorschau, Kopieren, Verlauf und JSON-Export sind kostenlos. Pro speichert und nutzt Regeln, setzt offene Kopien aus dem Verlauf fort und verwendet Aufträge erneut. Wählen Sie mit demselben Apple Account in FileRehearsal Pro „Käufe wiederherstellen“.</p></article>",
+        "contact": "<aside><p>Nennen Sie die App- und macOS-Version mit erfundenen Beispielen. Senden Sie keine Dateien, Pfade, Listen oder Belege. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Hilfe\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>Die App liest ausgewählte Dateien und Ordner, prüft Zeitstempel und freien Platz und schreibt Kopien in die gewählten Ziele. Wir erhalten keine Dateien und verfolgen die Nutzung nicht.</p><p>Pfade, Zugriffslesezeichen, Regeln und Fortschritt bleiben im App-Container unter Application Support/FileRehearsal. „Liste leeren“ erhält den Verlauf. Zum Löschen der Daten beenden Sie die App und entfernen diesen Ordner im Finder. Kopien und Exporte bleiben separat.</p><p>JSON-Listen enthalten Datei- und Ordnernamen, Ergebnisse und mögliche Fehler. Prüfen Sie die Liste vor der Weitergabe. Die App synchronisiert nichts. Für synchronisierte Ordner lässt sich die Funktion beim Anbieter deaktivieren.</p><p>Apple wickelt Abos ab. Die App prüft bestätigte Berechtigungen. Verwalten Sie die Verlängerung bei Apple.</p></article>",
+        "contact": "<aside><p>GitHub Pages hostet diese Website und protokolliert IP-Adressen zur Sicherheit. E-Mails bleiben zur Beantwortung im Postfach. Löschanfragen bitte an <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Datenschutz\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "ja": {
+      "title": "FileRehearsal ファイル管理",
+      "subtitle": "同名ファイルを確認して一括コピー",
+      "description": "複数の場所からファイルを選び、ローカルのコピー先を追加します。左右のフォルダを見比べて、コピー後の名前を確認。同名の場合は連番で両方残すか、スキップできます。元のファイルは変更しません。\n\nコピー、履歴の閲覧、JSON一覧の書き出しは無料です。Proなら取引先別のルールを保存し、履歴から未完了のコピーを再開したり、改訂版に同じバッチを再利用したりできます。月額または年額で自動更新され、Appleが管理します。",
+      "example": "2つのファイルを「印刷」と「ウェブ」にコピーします。「ウェブ」だけに同名のファイルが1つあるときは、キューの4件のうちその1件だけに番号が付くことを確認します。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><p>左側で表紙.pdfをキューに追加し、右側でローカルのコピー先を選びます。同名のファイルがあるときは「両方残す」を選ぶと、空いていれば表紙 2.pdfと表示されます。コピー後に件数を確認し、JSON一覧を書き出せます。</p><p>番号が飛ぶ場合はキュー内の同名ファイルを確認してください。「スキップ」も選べます。コピー先が見つからない、または読み出し専用の場合は、接続と書き込み権限を確認して「残りを確認」を選びます。結果が不明な場合は先にコピー先を確認してください。</p><p>プレビュー、コピー、履歴の閲覧、JSONの書き出しは無料です。Proではルールの保存と適用、履歴からの再開、バッチの再利用ができます。以前の購入は同じApple AccountでFileRehearsal Proの「購入を復元」を選んでください。</p></article>",
+        "contact": "<aside><p>アプリとmacOSのバージョン、架空の名前を使った手順をお知らせください。実際のファイル、パス、一覧、領収書は送らないでください。 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>選択したファイルやフォルダを読み取り、日時と空き容量を確認して指定先にコピーします。開発者はファイルを受け取らず、利用状況を追跡しません。</p><p>パス、アクセス用ブックマーク、ルール、進捗はアプリのコンテナ内のApplication Support/FileRehearsalに保存されます。キューを空にしても履歴は残ります。記録を消すにはアプリを終了してFinderでこのフォルダを削除します。コピーと書き出した一覧は別途管理してください。</p><p>JSONにはファイル名、フォルダ名、結果、エラーが含まれます。共有前に確認してください。アプリに同期機能はありません。同期対象のフォルダを使う場合、同期は提供元で停止できます。</p><p>サブスクリプションはAppleが処理し、アプリは検証済みの利用権を確認します。自動更新はAppleで管理できます。</p></article>",
+        "contact": "<aside><p>このサイトはGitHub Pagesでホストされ、安全のためIPアドレスが記録されます。メールは返信のため受信箱に保管します。削除のご依頼はこちらへ。 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "FileRehearsal: Fichiers",
+      "subtitle": "Vérifier avant de copier",
+      "description": "Sélectionnez des fichiers à plusieurs endroits et ajoutez des dossiers locaux. Comparez les deux volets. En cas de nom identique, conservez les deux versions avec un numéro ou ignorez la copie. Les originaux restent intacts.\n\nLa copie, l’historique et l’export JSON sont gratuits. Pro mémorise les règles par client et permet de reprendre un lot inachevé depuis l’historique ou de le réutiliser. Abonnement mensuel ou annuel à renouvellement automatique géré par Apple.",
+      "example": "Choisissez deux fichiers et les dossiers Impression et Web. Un seul nom existe déjà dans Web. Vérifiez les quatre copies prévues. Seul le fichier concerné dans Web doit recevoir un numéro.",
+      "support": {
+        "title": "Aide",
+        "body": "<article><p>Ajoutez Couverture.pdf à la file à gauche et choisissez un dossier local à droite. Si ce nom existe, « Garder les deux » propose Couverture 2.pdf quand ce nom est libre. Après la copie, vérifiez le nombre de fichiers puis exportez la liste JSON.</p><p>Numéro inattendu ? La file réserve aussi les noms des autres copies. « Ignorer » évite les doublons. Si le dossier est déconnecté ou en lecture seule, vérifiez la connexion et les droits d’écriture, puis choisissez « Vérifier le reste ». En cas de doute, vérifiez d’abord le dossier cible.</p><p>L’aperçu, la copie, l’historique et l’export JSON sont gratuits. Pro permet d’enregistrer et d’appliquer des règles, de reprendre un lot depuis l’historique et de le réutiliser. Avec le même compte Apple, choisissez « Restaurer les achats » dans FileRehearsal Pro.</p></article>",
+        "contact": "<aside><p>Indiquez les versions de l’app et de macOS avec des noms fictifs. N’envoyez aucun fichier, chemin, liste ou reçu. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Aide\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>L’app lit les fichiers et dossiers choisis, vérifie les dates et l’espace disponible puis écrit les copies aux emplacements sélectionnés. Nous ne recevons pas ces fichiers et ne suivons pas votre activité.</p><p>Chemins, signets d’accès, règles et progression restent dans Application Support/FileRehearsal du conteneur de l’app. Vider la file conserve l’historique. Pour effacer ces données, quittez l’app et supprimez ce dossier dans le Finder. Gérez séparément les copies et les exports.</p><p>Le JSON contient les noms de fichiers et de dossiers, les résultats et les erreurs éventuelles. Vérifiez-le avant partage. L’app ne synchronise rien. Si un autre service synchronise le dossier, désactivez la synchronisation auprès de ce service.</p><p>Apple traite les abonnements. L’app vérifie les droits validés. Gérez le renouvellement auprès d’Apple.</p></article>",
+        "contact": "<aside><p>GitHub Pages héberge ce site et journalise les adresses IP pour la sécurité. Les messages restent dans la boîte de réception pour le suivi. Pour demander leur suppression, écrivez à <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Politique%20de%20confidentialit%C3%A9\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "FileRehearsal: Archivos",
+      "subtitle": "Revisa nombres antes de copiar",
+      "description": "Elige archivos de varias ubicaciones y añade carpetas locales de destino. Compara ambos paneles y revisa cada nombre. Si uno ya existe, guarda una copia numerada u omítela. Los originales se conservan.\n\nLa copia, el historial y la exportación JSON son gratuitos. Pro guarda reglas por cliente, permite retomar lotes pendientes desde el historial y reutilizarlos para revisiones. Suscripción mensual o anual de renovación automática gestionada por Apple.",
+      "example": "Elige dos archivos para Imprenta y Web. Solo hay un nombre repetido en Web. Revisa las cuatro copias y comprueba que solo se numere la que coincide en Web.",
+      "support": {
+        "title": "Ayuda",
+        "body": "<article><p>Añade Portada.pdf a la cola de la izquierda y elige una carpeta local a la derecha. Si el nombre ya existe, «Conservar ambos» propone Portada 2.pdf si está libre. Tras copiar, comprueba el total y exporta la lista JSON.</p><p>¿Falta un número? La cola también reserva nombres. Con «Omitir» puedes saltarte los duplicados. Si el destino está desconectado o es de solo lectura, revisa la conexión y los permisos de escritura. Elige «Revisar pendientes». Comprueba antes cualquier resultado dudoso en el destino.</p><p>La vista previa, la copia, el historial y la exportación JSON son gratuitos. Pro permite guardar y aplicar reglas, reanudar lotes desde el historial y reutilizarlos. Con la misma cuenta de Apple, usa «Restaurar compras» en FileRehearsal Pro.</p></article>",
+        "contact": "<aside><p>Indica las versiones de la app y de macOS con ejemplos ficticios. No envíes archivos, rutas, listas ni recibos. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Ayuda\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>La app lee los archivos y carpetas que eliges, comprueba las fechas y el espacio libre y guarda copias en los destinos seleccionados. No recibimos tus archivos ni rastreamos tu actividad.</p><p>Las rutas, los marcadores de acceso, las reglas y el progreso se guardan en Application Support/FileRehearsal en el contenedor de la app. Vaciar la cola conserva el historial. Para borrar estos datos, cierra la app y elimina esa carpeta en Finder. Gestiona las copias y exportaciones por separado.</p><p>El JSON incluye nombres de archivos y carpetas, resultados y posibles errores. Revísalo antes de compartirlo. La app no sincroniza datos. Si otro servicio sincroniza la carpeta, puedes desactivarlo desde ese servicio.</p><p>Apple tramita las suscripciones. La app comprueba los derechos verificados. Gestiona la renovación con Apple.</p></article>",
+        "contact": "<aside><p>GitHub Pages aloja este sitio y registra direcciones IP por seguridad. Conservamos los correos en el buzón para responder. Para solicitar su eliminación, escribe a <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Pol%C3%ADtica%20de%20privacidad\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "FileRehearsal: Arquivos",
+      "subtitle": "Confira nomes antes de copiar",
+      "description": "Escolha arquivos de várias origens e adicione pastas locais de destino. Compare os dois painéis e confira cada nome. Se houver conflito, numere a cópia ou pule o arquivo. Os originais são preservados.\n\nCopie, veja o histórico e exporte listas em JSON de graça. O Pro salva regras por cliente, retoma lotes pendentes pelo histórico e reutiliza lotes para revisões. Assinatura mensal ou anual com renovação automática gerenciada pela Apple.",
+      "example": "Escolha dois arquivos para as pastas Gráfica e Site. Há um único nome repetido em Site. Confira as quatro cópias e veja se apenas a cópia afetada em Site recebe um número.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><p>Adicione Capa.pdf à fila à esquerda e escolha uma pasta local à direita. Se o nome já existir, “Manter ambos” sugere Capa 2.pdf quando disponível. Depois de copiar, confira a quantidade e exporte a lista JSON.</p><p>O número pulou? A fila também reserva nomes. Use “Pular” para ignorar conflitos. Se a pasta estiver desconectada ou for somente leitura, confira a conexão e a permissão de escrita. Use “Revisar pendências”. Se o resultado for incerto, verifique primeiro o destino.</p><p>A prévia, a cópia, o histórico e a exportação JSON são gratuitos. Com o Pro você salva e aplica regras, retoma lotes pelo histórico e reutiliza lotes. Se já assinou, use “Restaurar compras” no FileRehearsal Pro com a mesma Conta Apple.</p></article>",
+        "contact": "<aside><p>Informe as versões do app e do macOS e use exemplos fictícios. Não envie arquivos, caminhos, listas nem recibos. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Suporte\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>O app lê os arquivos e as pastas selecionados, verifica datas e espaço livre e grava cópias nos destinos escolhidos. Não recebemos os arquivos nem rastreamos seu uso.</p><p>Caminhos, marcadores de acesso, regras e progresso ficam em Application Support/FileRehearsal no contêiner do app. Limpar a fila mantém o histórico. Para apagar esses dados, encerre o app e remova essa pasta no Finder. Gerencie cópias e exportações separadamente.</p><p>O JSON inclui nomes de arquivos e pastas, resultados e eventuais erros. Confira a lista antes de compartilhar. O app não sincroniza dados. Se outro serviço sincroniza a pasta, você pode desativar a sincronização nele.</p><p>A Apple processa as assinaturas. O app confere os direitos verificados. Gerencie a renovação com a Apple.</p></article>",
+        "contact": "<aside><p>O GitHub Pages hospeda este site e registra endereços IP por segurança. Os e-mails ficam na caixa de entrada para resposta. Para solicitar a exclusão, escreva para <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20Pol%C3%ADtica%20de%20privacidade\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "FileRehearsal 檔案管理",
+      "subtitle": "雙欄預覽批次拷貝與同名檔案",
+      "description": "從不同位置選取檔案，加入一個或多個本機檔案夾。透過雙欄比對內容，逐項預覽拷貝後的檔名。保留兩份時會自動編號，不會覆寫現有檔案或更動原始檔。\n\n免費拷貝、查看紀錄並輸出 JSON 清單。Pro 可依客戶儲存分送規則、從紀錄繼續未完成的批次，或在改版時重用批次。月訂閱或年訂閱會自動續訂，由 Apple 管理。",
+      "example": "選兩個檔案，分送至「印刷」和「網站」。若只有「網站」中有一個同名檔案，檢查佇列中的四份拷貝，確認只有那一份加上編號。",
+      "support": {
+        "title": "支援",
+        "body": "<article><p>將左欄的封面.pdf 加入佇列，在右欄加入本機目的地。若已有同名檔案，選「兩者皆保留」。如編號可用，就會預覽封面 2.pdf。拷貝後核對完成數量，可輸出 JSON 清單。</p><p>編號跳號時，請檢查佇列中是否有其他同名檔案，也可選「略過」。目的地失聯或唯讀時，先檢查連線與寫入權限，再選「預覽未完成項目」。結果不確定時，請先查看目的地。</p><p>預覽、拷貝、查看批次紀錄和輸出清單免費。Pro 可儲存與套用規則、從紀錄繼續未完成項目及重用批次。已有訂閱時，請以原 Apple 帳號在 FileRehearsal Pro 選「回復購買項目」。</p></article>",
+        "contact": "<aside><p>來信請附上 App 和 macOS 版本，以虛構檔名描述步驟。請勿傳送原始檔、真實路徑、清單或收據。 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>App 讀取你選取的檔案與檔案夾，檢查時間戳記與可用空間，再將拷貝寫入所選目的地。我們不會收到這些檔案或追蹤使用情形。</p><p>路徑、存取書籤、規則與進度存放在 App 容器的 Application Support/FileRehearsal。清空佇列會保留紀錄。若要清除紀錄，請結束 App，再用 Finder 移除該資料夾。拷貝和輸出的檔案需另外管理。</p><p>JSON 清單含檔名、檔案夾名稱、結果和可能的錯誤。分享前請先檢查。App 沒有內建同步功能。若其他服務會同步所選檔案夾，可在該服務關閉同步。</p><p>Apple 處理訂閱，App 會核對已驗證的權益。可在 Apple 訂閱設定中管理續訂。</p></article>",
+        "contact": "<aside><p>本站由 GitHub Pages 託管，基於安全目的記錄 IP 位址。來信會保留在信箱以便回覆。若需刪除來信，請聯絡 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E6%94%BF%E7%AD%96\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    },
+    "ko": {
+      "title": "FileRehearsal 파일 관리자",
+      "subtitle": "복사 전 중복 파일 이름 확인",
+      "description": "여러 위치에서 파일을 선택하고 로컬 대상 폴더를 추가하세요. 두 패널을 비교하면서 복사할 이름을 확인합니다. 중복된 이름에 번호를 붙여 둘 다 유지하거나 건너뛸 수 있습니다. 원본은 그대로 유지됩니다.\n\n복사, 기록 확인, JSON 목록 내보내기는 무료입니다. Pro에서는 고객별 규칙 저장, 기록에서 미완료 작업 이어 하기, 수정본에 이전 작업 재사용이 가능합니다. 월간 또는 연간 구독은 자동 갱신되며 Apple에서 관리합니다.",
+      "example": "파일 두 개를 인쇄 폴더와 웹 폴더에 복사합니다. 웹 폴더에만 이름이 같은 파일이 하나 있다면, 대기열의 복사본 네 개 중 웹 폴더의 해당 파일에만 번호가 붙는지 확인하세요.",
+      "support": {
+        "title": "지원",
+        "body": "<article><p>왼쪽에서 표지.pdf를 대기열에 추가하고 오른쪽에서 로컬 대상 폴더를 선택하세요. 같은 이름이 있으면 ‘둘 다 유지’를 선택하세요. 표지 2.pdf를 사용할 수 있으면 미리보기에 표시됩니다. 복사 후 완료 수를 확인하고 JSON 목록을 내보내세요.</p><p>번호가 건너뛰었나요? 대기열의 다른 파일도 이름을 예약합니다. ‘건너뛰기’로 중복을 제외할 수 있습니다. 폴더 연결이 끊겼거나 읽기 전용이면 연결과 쓰기 권한을 점검하고 ‘남은 항목 확인’을 선택하세요. 결과가 불확실하면 먼저 대상 폴더를 확인하세요.</p><p>미리보기, 복사, 기록 확인과 JSON 내보내기는 무료입니다. Pro는 규칙 저장과 적용, 기록에서 이어 하기, 작업 재사용을 지원합니다. 이미 구독했다면 같은 Apple 계정으로 FileRehearsal Pro에서 ‘구입 항목 복원’을 선택하세요.</p></article>",
+        "contact": "<aside><p>앱과 macOS 버전을 적고 가상의 파일 이름으로 설명해 주세요. 실제 파일, 경로, 목록이나 영수증은 보내지 마세요. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a></p></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><p><time datetime=\"2026-12-30\">FileRehearsal · 2026-12-30</time></p><p>앱은 선택한 파일과 폴더를 읽고 시간 정보와 여유 공간을 확인한 뒤 지정한 위치에 복사본을 저장합니다. 개발자는 파일을 받거나 사용 기록을 추적하지 않습니다.</p><p>경로, 접근 책갈피, 규칙과 진행 상황은 앱 컨테이너의 Application Support/FileRehearsal에 저장됩니다. 대기열을 비워도 기록은 유지됩니다. 기록을 지우려면 앱을 종료하고 Finder에서 이 폴더를 제거하세요. 복사본과 내보낸 파일은 별도로 관리하세요.</p><p>JSON에는 파일과 폴더 이름, 결과와 오류가 포함될 수 있습니다. 공유하기 전에 확인하세요. 앱에 동기화 기능은 없습니다. 다른 서비스가 폴더를 동기화하는 경우 해당 서비스에서 동기화를 끌 수 있습니다.</p><p>Apple이 구독을 처리하고 앱은 검증된 구독 권한을 확인합니다. 자동 갱신은 Apple에서 관리하세요.</p></article>",
+        "contact": "<aside><p>GitHub Pages에서 이 사이트를 호스팅하며 보안을 위해 IP 주소를 기록합니다. 답변을 위해 이메일을 받은 편지함에 보관합니다. 삭제 요청은 다음 주소로 보내 주세요. <a href=\"mailto:aiprocessingrobot@gmail.com?subject=FileRehearsal%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8\">aiprocessingrobot@gmail.com</a></p></aside>"
+      }
+    }
+  }
+}

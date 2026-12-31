@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fushui1.github.io/ios/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/aisledocket/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/batchpetal/</loc></url>
   <url><loc>https://fushui1.github.io/ios/batchpetal/de/</loc></url>
   <url><loc>https://fushui1.github.io/ios/batchpetal/de/privacy/</loc></url>
@@ -22,6 +38,102 @@
   <url><loc>https://fushui1.github.io/ios/batchpetal/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/batchpetal/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/batchpetal/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/billthimble/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/birderfold/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/breathinlay/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cardgraft/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/casttandem/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/checkquarry/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/chordharbor/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/chordharbor/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/chordharbor/en/privacy/</loc></url>
@@ -38,6 +150,54 @@
   <url><loc>https://fushui1.github.io/ios/chordharbor/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/chordharbor/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/chordharbor/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/choreturnip/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cityreprise/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/coincubbies/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/courtfork/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/courtfork/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/courtfork/en/privacy/</loc></url>
@@ -70,6 +230,22 @@
   <url><loc>https://fushui1.github.io/ios/cueferry/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/cueferry/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/cueferry/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/cuepaws/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/dartquay/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/dartquay/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/dartquay/en/privacy/</loc></url>
@@ -109,6 +285,54 @@
   <url><loc>https://fushui1.github.io/ios/drawpivot/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/drawpivot/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/es/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/factorpebble/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/feedlantern/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ferncadence/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/formlilt/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/formlilt/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/formlilt/en/privacy/</loc></url>
@@ -142,6 +366,22 @@
   <url><loc>https://fushui1.github.io/ios/frameduet/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/frameduet/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/frameduet/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/frostparcel/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/gambittwig/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/gambittwig/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/gambittwig/en/privacy/</loc></url>
@@ -202,6 +442,22 @@
   <url><loc>https://fushui1.github.io/ios/jambtrace/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/jambtrace/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/jambtrace/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/kinturnstile/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/linemurmur/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/linemurmur/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/linemurmur/en/privacy/</loc></url>
@@ -234,6 +490,22 @@
   <url><loc>https://fushui1.github.io/ios/loaftempo/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/loaftempo/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/loaftempo/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/loopbarline/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/menusprig/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/menusprig/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/menusprig/en/privacy/</loc></url>
@@ -250,6 +522,70 @@
   <url><loc>https://fushui1.github.io/ios/menusprig/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/menusprig/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/menusprig/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/mileselvedge/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moodtessera/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/moonetch/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ninedivot/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/odobinder/</loc></url>
   <url><loc>https://fushui1.github.io/ios/odobinder/de/</loc></url>
   <url><loc>https://fushui1.github.io/ios/odobinder/de/privacy/</loc></url>
@@ -271,6 +607,38 @@
   <url><loc>https://fushui1.github.io/ios/odobinder/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/odobinder/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/odobinder/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pacelattice/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/pagependulum/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/pinrill/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/pinrill/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/pinrill/en/privacy/</loc></url>
@@ -287,6 +655,22 @@
   <url><loc>https://fushui1.github.io/ios/pinrill/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/pinrill/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/pinrill/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/plateglimpse/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/printinlay/</loc></url>
   <url><loc>https://fushui1.github.io/ios/printinlay/de/</loc></url>
   <url><loc>https://fushui1.github.io/ios/printinlay/de/privacy/</loc></url>
@@ -330,6 +714,38 @@
   <url><loc>https://fushui1.github.io/ios/purlrelay/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/purlrelay/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/purlrelay/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/recipebower/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/reelrevisit/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/refillchime/</loc></url>
   <url><loc>https://fushui1.github.io/ios/refillchime/de/</loc></url>
   <url><loc>https://fushui1.github.io/ios/refillchime/de/privacy/</loc></url>
@@ -351,6 +767,22 @@
   <url><loc>https://fushui1.github.io/ios/refillchime/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/refillchime/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/refillchime/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/ritualgroove/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/roamquill/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/roamquill/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/roamquill/en/privacy/</loc></url>
@@ -367,6 +799,22 @@
   <url><loc>https://fushui1.github.io/ios/roamquill/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/roamquill/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/roamquill/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/rollparcel/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/rotanook/</loc></url>
   <url><loc>https://fushui1.github.io/ios/rotanook/de/</loc></url>
   <url><loc>https://fushui1.github.io/ios/rotanook/de/privacy/</loc></url>
@@ -388,6 +836,38 @@
   <url><loc>https://fushui1.github.io/ios/rotanook/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/rotanook/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/rotanook/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/routeswatch/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sethandoff/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/shelfbirch/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/shelfbirch/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/shelfbirch/en/privacy/</loc></url>
@@ -404,6 +884,22 @@
   <url><loc>https://fushui1.github.io/ios/shelfbirch/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/shelfbirch/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/shelfbirch/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/sipvessel/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/slipquire/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/slipquire/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/slipquire/en/privacy/</loc></url>
@@ -420,6 +916,22 @@
   <url><loc>https://fushui1.github.io/ios/slipquire/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/slipquire/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/slipquire/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/slopesegments/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/snagquill/</loc></url>
   <url><loc>https://fushui1.github.io/ios/snagquill/de/</loc></url>
   <url><loc>https://fushui1.github.io/ios/snagquill/de/privacy/</loc></url>
@@ -441,6 +953,22 @@
   <url><loc>https://fushui1.github.io/ios/snagquill/pt-br/</loc></url>
   <url><loc>https://fushui1.github.io/ios/snagquill/pt-br/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/snagquill/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stepseptet/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/stoptrellis/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/stoptrellis/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/stoptrellis/en/privacy/</loc></url>
@@ -457,6 +985,38 @@
   <url><loc>https://fushui1.github.io/ios/stoptrellis/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/stoptrellis/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/stoptrellis/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/stridesplice/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/studyquanta/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/sunvane/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/sunvane/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/sunvane/en/privacy/</loc></url>
@@ -489,6 +1049,22 @@
   <url><loc>https://fushui1.github.io/ios/takesplice/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/takesplice/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/takesplice/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/tempolumen/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/tintledger/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/tintledger/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/tintledger/en/privacy/</loc></url>
@@ -521,6 +1097,54 @@
   <url><loc>https://fushui1.github.io/ios/tiploom/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/tiploom/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/tiploom/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/twointurn/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/vocalfolio/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wearcarousel/zh-hans/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/whistlemark/de/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/whistlemark/de/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/whistlemark/en/privacy/</loc></url>
@@ -537,4 +1161,20 @@
   <url><loc>https://fushui1.github.io/ios/whistlemark/pt-br/support/</loc></url>
   <url><loc>https://fushui1.github.io/ios/whistlemark/zh-hans/privacy/</loc></url>
   <url><loc>https://fushui1.github.io/ios/whistlemark/zh-hans/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/de/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/de/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/en/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/en/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/es/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/es/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/fr/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/fr/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/it/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/it/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/ja/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/ja/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/pt-br/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/pt-br/support/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/zh-hans/privacy/</loc></url>
+  <url><loc>https://fushui1.github.io/ios/wordwicket/zh-hans/support/</loc></url>
 </urlset>

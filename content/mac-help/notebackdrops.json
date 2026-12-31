@@ -1,0 +1,149 @@
+{
+  "name": "NoteBackdrops",
+  "locales": {
+    "en-US": {
+      "title": "NoteBackdrops: Sticky Notes",
+      "subtitle": "Change notes with your project",
+      "description": "Keep a proofing reminder beside the page and a question next to the map. Write a sticky note, drag it into place and hide the whole desk when you finish. Reconnect a display to bring its notes back to their saved positions.\n\nOne workspace is free, including colors, manual archiving and text or JSON export. NoteBackdrops Pro adds project workspaces, saved layouts, version history and scheduled archiving while the app runs. Restoring a layout keeps your latest text.\n\nMonthly and yearly subscriptions renew automatically until canceled. Manage them in the App Store. If it ends, keep using your first workspace, edit the text of existing notes elsewhere and export all your notes.",
+      "example": "Press ⌘N and write “Check map scale”. Drag the top of the note next to the map. Add “Proof the cover” beside the cover. Press ⇧⌘H twice to hide both notes and bring them back in place.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Place two notes</h2><p>Press ⌘N and write “Check map scale”. Drag the top of the note next to the map. Add “Proof the cover” beside the cover. Press ⇧⌘H twice to hide both notes and bring them back in place.</p><h2>Where are my notes?</h2><p>Choose the right project in Workspaces, then click the note in the list. If a display is disconnected, the note moves into view temporarily. Reconnect the display before moving the note to keep its original position.</p><h2>Why won’t my edits save?</h2><p>If another copy has changed the library, use More → Export to save your draft elsewhere before reopening. If storage is full, free space and retry.</p><h2>Plans and purchases</h2><p>One workspace and TXT or JSON export are free. Monthly or yearly Pro adds workspaces, layout snapshots, versions and scheduled archiving while the app runs. In NoteBackdrops Pro, choose Restore Purchases with the original Apple Account. Use Manage Subscription to cancel renewal.</p><p>Include the app and macOS versions and steps with made-up notes. Omit names, note contents, paths and account details.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-30\">December 30, 2026</time><h2>On this Mac</h2><p>Your library, previous copy, note history, archive dates, layouts, display identifiers and positions stay on this Mac. Apple processes subscriptions. The app keeps a local digest of the last confirmed order. No analytics or tracking.</p><h2>Control your copies</h2><p>The app has no cloud sync to turn off. It can write to export locations you select. Copies you place in a shared or synced folder follow that folder’s settings. Archiving keeps the text. To clear local data, export what you need, quit, then remove the app’s Application Support/NoteBackdrops folder in its container. Manage exported files and backups separately.</p><h2>Email and this site</h2><p>Support uses your email address and message to reply. They remain in the support mailbox. Write to request deletion. GitHub Pages hosts this site and logs IP addresses for security.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contact</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "NoteBackdrops 桌面便笺",
+      "subtitle": "按项目切换便笺，记住多屏位置",
+      "description": "写下便笺，拖到顺手的位置。切换任务时可整组收起或召回。副屏断开后，便笺暂时移到可见范围；重新连接，未手动移走的便笺会回到原位。\n\n免费使用一个工作区，可改色、手动归档，导出文本或 JSON。订阅 NoteBackdrops Pro 后可按项目添加工作区、保存布局、回看版本，并在应用运行时自动归档到期便笺。还原布局只移动位置，保留最新文字。\n\n可选月订阅或年订阅，取消前自动续订。可在 App Store 管理。订阅到期后仍可使用首个工作区、修改其他工作区的旧便笺文字并导出全部便笺。",
+      "example": "按 ⌘N 写下“核对比例尺”，拖住便笺顶部移到地图旁。再把“校对封面”放到封面旁。按两次 ⇧⌘H，先收起两张便笺，再让它们回到原位。",
+      "support": {
+        "title": "使用帮助",
+        "body": "<article><h2>摆好两张便笺</h2><p>按 ⌘N 写下“核对比例尺”，拖住便笺顶部移到地图旁。再把“校对封面”放到封面旁。按两次 ⇧⌘H，先收起两张便笺，再让它们回到原位。</p><h2>便笺去哪了？</h2><p>在“工作区”选对项目，点列表里的便笺。断开副屏时，便笺会暂时移到可见范围。想保留原位置，请先接回副屏，再手动移动便笺。</p><h2>改动保存不了怎么办？</h2><p>如提示另一份应用改过资料库，先从“更多”选择“导出”，把草稿另存到其他文件夹，再重新打开。空间不足时请腾出空间后重试。</p><h2>订阅与恢复</h2><p>免费使用一个工作区并导出 TXT 或 JSON。按月或按年订阅 Pro，可添加工作区、保存布局和历史版本，并在应用运行时自动归档到期便笺。在 NoteBackdrops Pro 中用原购买账户选择“恢复购买”。要取消续订，请选“管理订阅”。</p><p>请说明应用和 macOS 版本，用虚构例子描述操作。请勿附上真实便笺、姓名、路径或账户资料。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>联系开发者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "body": "<article><time datetime=\"2026-12-30\">2026年12月30日</time><h2>本机处理</h2><p>资料库、上一次保存的副本、便笺历史、归档时间、布局、显示器标识和位置均保存在这台 Mac 上。Apple 处理订阅，应用在本机保留上次确认的订单摘要。应用不跟踪用户或收集分析数据。</p><h2>管理副本</h2><p>应用没有云同步功能，无需关闭。应用可写入你选择的导出位置。共享或云盘文件夹中的副本受该文件夹设置影响。归档会保留正文。若要清除本地数据，先导出所需内容并退出应用，再移除应用容器内的 Application Support/NoteBackdrops 文件夹。导出件和备份需另行管理。</p><h2>邮件和网站</h2><p>开发者用邮件地址和来信内容答复你的问题，邮件保留在支持邮箱。可来信要求删除。本站由 GitHub Pages 托管，GitHub 会出于安全目的记录 IP 地址。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>联系开发者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "NoteBackdrops: Haftnotizen",
+      "subtitle": "Notizen je Projekt wechseln",
+      "description": "Schreib eine Haftnotiz und zieh sie dorthin, wo du sie brauchst. Blende alle Zettel gemeinsam aus und wieder ein. Wenn du den Monitor erneut anschließt, kehren die Notizen an ihren Platz zurück.\n\nEin Arbeitsbereich mit Farben, manuellem Archiv und Export als Text oder JSON ist kostenlos. NoteBackdrops Pro bietet weitere Arbeitsbereiche, gespeicherte Layouts, frühere Versionen und zeitgesteuertes Archivieren bei laufender App. Das Wiederherstellen eines Layouts lässt den aktuellen Text unverändert.\n\nDas Monats- oder Jahresabo verlängert sich bis zur Kündigung automatisch. Verwalte es im App Store. Nach Ablauf kannst du den ersten Bereich weiter nutzen, den Text vorhandener Notizen in anderen Bereichen ändern und alle Notizen exportieren.",
+      "example": "Drücke ⌘N und schreibe „Maßstab prüfen“. Ziehe den Zettel am oberen Rand neben die Karte. Lege „Titel prüfen“ neben das Titelbild. Mit ⇧⌘H blendest du beide aus und mit demselben Kürzel wieder ein.",
+      "support": {
+        "title": "Hilfe",
+        "body": "<article><h2>Zwei Notizen platzieren</h2><p>Drücke ⌘N und schreibe „Maßstab prüfen“. Ziehe den Zettel am oberen Rand neben die Karte. Lege „Titel prüfen“ neben das Titelbild. Mit ⇧⌘H blendest du beide aus und mit demselben Kürzel wieder ein.</p><h2>Wo ist mein Zettel?</h2><p>Wähle unter „Arbeitsbereiche“ das Projekt und klicke auf den Eintrag in der Liste. Fehlt ein Monitor, erscheint der Zettel vorübergehend auf einem anderen Bildschirm. Schließe den Monitor wieder an, bevor du den Zettel verschiebst, damit er an seinen alten Platz zurückkehrt.</p><h2>Änderungen werden nicht gesichert?</h2><p>Hat eine andere Instanz die Daten geändert, sichere den Entwurf über „Mehr“ → „Exportieren“ in einem anderen Ordner, bevor du die App erneut öffnest. Bei Platzmangel gib Speicher frei und versuche es erneut.</p><h2>Abo und Wiederherstellung</h2><p>Ein Arbeitsbereich und der Export als TXT oder JSON sind kostenlos. Das Monats- oder Jahresabo Pro bietet weitere Bereiche, Layouts, Versionen und eine automatische Archivierung bei laufender App. Wähle in NoteBackdrops Pro mit dem ursprünglichen Apple Account „Käufe wiederherstellen“. Über „Abo verwalten“ kannst du kündigen.</p><p>Nenne die App- und macOS-Version und beschreibe die Schritte mit erfundenen Beispielen. Sende keine echten Zettel, Namen, Pfade oder Kontodaten.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "body": "<article><time datetime=\"2026-12-30\">30. Dezember 2026</time><h2>Auf deinem Mac</h2><p>Bibliothek, vorherige Kopie, Versionen, Archivtermine, Layouts, Bildschirmkennungen und Positionen bleiben auf diesem Mac. Apple wickelt Abos ab. Die App speichert einen Prüfwert der zuletzt bestätigten Bestellung lokal. Kein Tracking und keine Analyse.</p><h2>Kopien verwalten</h2><p>Es gibt keine Cloud-Synchronisierung, die du abschalten müsstest. Die App darf Exporte an den von dir gewählten Ort schreiben. Für freigegebene oder synchronisierte Ordner gelten deren Einstellungen. Beim Archivieren bleibt der Text erhalten. Um lokale Daten zu löschen, exportiere zuerst alles Wichtige, beende die App und entferne den Ordner Application Support/NoteBackdrops im App-Container. Verwalte Exporte und Sicherungen separat.</p><h2>E-Mail und Website</h2><p>Deine E-Mail-Adresse und Nachricht dienen der Beantwortung deiner Anfrage und bleiben im Supportpostfach. Du kannst per E-Mail um Löschung bitten. GitHub Pages hostet diese Website und protokolliert IP-Adressen aus Sicherheitsgründen.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Kontakt</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ja": {
+      "title": "NoteBackdrops デスクトップ付箋",
+      "subtitle": "作業ごとにメモの配置を切り替え",
+      "description": "メモを書いたら好きな場所へドラッグ。作業が終わればまとめて隠せます。外部ディスプレイをつなぎ直すと、手動で移動していない付箋は元の位置に戻ります。\n\n1つのワークスペースは無料です。色の変更、手動アーカイブ、テキストとJSONの書き出しができます。NoteBackdrops Proでは作業別のスペース追加、配置の保存、過去のバージョンの確認、アプリ起動中の自動アーカイブが可能です。配置を戻しても最新の文章は残ります。\n\n月額または年額で、解約するまで自動更新されます。App Storeで管理できます。終了後も最初のスペースを利用でき、ほかのスペースで既存のメモの文章を編集したり、すべてのメモを書き出したりできます。",
+      "example": "⌘N で「縮尺を確認」と入力し、メモの上部をドラッグして地図の横に置きます。「表紙を校正」というメモも表紙の横に置きます。⇧⌘H で2枚を隠し、もう一度押すと元の位置に表示されます。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>メモを2枚並べる</h2><p>⌘N で「縮尺を確認」と入力し、メモの上部をドラッグして地図の横に置きます。「表紙を校正」というメモも表紙の横に置きます。⇧⌘H で2枚を隠し、もう一度押すと元の位置に表示されます。</p><h2>メモが見つからないとき</h2><p>「ワークスペース」で作業を選び、一覧のメモをクリックします。外部画面を外すとメモは一時的にほかの画面に移ります。元の位置に戻すには、手で移動する前に画面をつなぎ直してください。</p><h2>変更を保存できないとき</h2><p>別のウインドウでデータが変更された場合は、開き直す前に「その他」から「書き出す」を選び、下書きを別のフォルダに保存します。空き容量が足りない場合は容量を確保してから再試行してください。</p><h2>サブスクリプションと復元</h2><p>ワークスペース1つと TXT・JSON への書き出しは無料です。月額または年額の Pro では作業スペースの追加、配置の保存、履歴の確認、アプリ起動中の自動アーカイブができます。購入時の Apple Account で NoteBackdrops Pro の「購入を復元」を選びます。更新を止めるには「登録を管理」を開きます。</p><p>アプリと macOS のバージョン、架空の例を使った手順をお知らせください。実際のメモや氏名、パス、アカウント情報は送らないでください。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-30\">2026年12月30日</time><h2>この Mac での処理</h2><p>ライブラリ、前回保存したコピー、メモの履歴、アーカイブ日時、配置、画面の識別子と位置はこの Mac に保存されます。登録の決済は Apple が行います。最後に確認した注文の照合用ハッシュを端末に保存します。追跡や利用状況の分析は行いません。</p><h2>コピーの管理</h2><p>アプリにクラウド同期機能はなく、無効にする操作は不要です。指定した書き出し先への書き込みが可能です。共有・同期フォルダに置いたコピーにはそのフォルダの設定が適用されます。アーカイブしても本文は残ります。ローカルデータを消去するには、必要な内容を書き出してアプリを終了し、アプリのコンテナ内の Application Support/NoteBackdrops フォルダを削除します。書き出したファイルとバックアップは別に管理してください。</p><h2>メールとウェブサイト</h2><p>メールアドレスと受信内容は返信に使用し、サポート用のメールボックスに保管します。削除はメールでご依頼ください。このサイトは GitHub Pages でホストされており、セキュリティのため IP アドレスが記録されます。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>お問い合わせ</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "NoteBackdrops : pense-bêtes",
+      "subtitle": "Vos notes pour chaque projet",
+      "description": "Écrivez une note et placez-la où vous en avez besoin. Masquez toutes les notes d’un projet en une fois. Une fois l’écran reconnecté, les notes retrouvent leur place.\n\nUn espace est gratuit, avec les couleurs, l’archivage manuel et l’exportation en texte ou JSON. NoteBackdrops Pro ajoute des espaces par projet, des dispositions enregistrées, l’historique et l’archivage à échéance quand l’app est ouverte. Rétablir une disposition conserve le texte actuel.\n\nL’abonnement mensuel ou annuel se renouvelle automatiquement sauf résiliation. Gérez-le dans l’App Store. À son expiration, vous gardez le premier espace et pouvez modifier le texte des notes existantes dans les autres espaces et exporter toutes vos notes.",
+      "example": "Appuyez sur ⌘N et écrivez « Vérifier l’échelle ». Faites glisser le haut de la note près de la carte. Placez une autre note, « Relire le titre », près de la couverture. Appuyez sur ⇧⌘H pour masquer les deux notes, puis à nouveau pour les retrouver à leur place.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Placer deux notes</h2><p>Appuyez sur ⌘N et écrivez « Vérifier l’échelle ». Faites glisser le haut de la note près de la carte. Placez une autre note, « Relire le titre », près de la couverture. Appuyez sur ⇧⌘H pour masquer les deux notes, puis à nouveau pour les retrouver à leur place.</p><h2>Où est passée ma note ?</h2><p>Dans « Espaces de travail », sélectionnez le projet, puis cliquez sur la note dans la liste. Si vous débranchez un écran, les notes se déplacent temporairement. Rebranchez-le avant de les déplacer à la main pour retrouver leur disposition.</p><h2>Impossible d’enregistrer les modifications ?</h2><p>Si une autre instance a modifié la bibliothèque, choisissez « Plus » → « Exporter » pour sauvegarder le brouillon ailleurs avant de rouvrir l’app. Si le disque est plein, libérez de l’espace et réessayez.</p><h2>Abonnement et restauration</h2><p>Un espace et l’export TXT ou JSON sont gratuits. L’abonnement Pro mensuel ou annuel ajoute des espaces, la sauvegarde des dispositions, les versions et l’archivage programmé quand l’app est ouverte. Dans NoteBackdrops Pro, choisissez « Restaurer les achats » avec le compte Apple d’origine ou « Gérer l’abonnement » pour arrêter le renouvellement.</p><p>Indiquez les versions de l’app et de macOS et décrivez les étapes avec un exemple fictif. N’envoyez ni notes personnelles, ni noms, ni chemins d’accès, ni identifiants.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Nous contacter</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-30\">30 décembre 2026</time><h2>Sur ce Mac</h2><p>La bibliothèque, la copie précédente, les versions, les dates d’archivage, les dispositions, les identifiants d’écran et les positions restent sur ce Mac. Apple traite les abonnements. L’app conserve localement une empreinte de la dernière commande confirmée. Aucun suivi ni analyse d’utilisation.</p><h2>Gérer les copies</h2><p>L’app ne comporte aucune synchronisation cloud à désactiver. Elle peut écrire dans le dossier d’export choisi. Les copies placées dans un dossier partagé ou synchronisé suivent ses réglages. Archiver conserve le texte. Pour effacer les données locales, exportez ce que vous souhaitez garder, quittez l’app et retirez le dossier Application Support/NoteBackdrops du conteneur de l’app. Gérez séparément les exports et sauvegardes.</p><h2>Courriel et site</h2><p>Votre adresse et votre message servent à répondre à votre demande et restent dans la boîte d’assistance. Vous pouvez demander leur suppression par courriel. GitHub Pages héberge ce site et journalise les adresses IP à des fins de sécurité.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Nous contacter</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "NoteBackdrops: notas adhesivas",
+      "subtitle": "Un escritorio por proyecto",
+      "description": "Escribe una nota y arrástrala a su sitio. Oculta todas las notas al terminar y recupéralas cuando vuelvas. Al conectar de nuevo el monitor, las notas recuperan su posición.\n\nUn espacio es gratuito e incluye colores, archivo manual y exportación a texto o JSON. NoteBackdrops Pro añade espacios por proyecto, distribuciones guardadas, historial de versiones y archivo programado con la app abierta. Restaurar una distribución mantiene el texto actual.\n\nLa suscripción mensual o anual se renueva automáticamente hasta que la canceles. Gestiónala en el App Store. Cuando termine, podrás seguir usando el primer espacio, editar el texto de las notas existentes en los demás y exportarlas todas.",
+      "example": "Pulsa ⌘N y escribe «Comprobar la escala». Arrastra la nota por la parte superior hasta el mapa. Coloca «Revisar el título» junto a la portada. Pulsa ⇧⌘H para ocultar ambas notas y vuelve a pulsarlo para recuperarlas en su sitio.",
+      "support": {
+        "title": "Ayuda",
+        "body": "<article><h2>Coloca dos notas</h2><p>Pulsa ⌘N y escribe «Comprobar la escala». Arrastra la nota por la parte superior hasta el mapa. Coloca «Revisar el título» junto a la portada. Pulsa ⇧⌘H para ocultar ambas notas y vuelve a pulsarlo para recuperarlas en su sitio.</p><h2>¿Dónde está mi nota?</h2><p>En «Espacios de trabajo», elige el proyecto y haz clic en la nota de la lista. Si desconectas un monitor, sus notas pasan temporalmente a otra pantalla. Vuelve a conectarlo antes de moverlas para recuperar la posición original.</p><h2>¿No se guardan los cambios?</h2><p>Si otra instancia ha modificado la biblioteca, ve a «Más» → «Exportar» y guarda el borrador en otra carpeta antes de volver a abrir la app. Si el disco está lleno, libera espacio y vuelve a intentarlo.</p><h2>Suscripción y restauración</h2><p>Un espacio y la exportación en TXT o JSON son gratis. Pro mensual o anual añade espacios, distribuciones guardadas, versiones y archivo programado mientras la app está abierta. En NoteBackdrops Pro, elige «Restaurar compras» con la cuenta de Apple original. Para cancelar la renovación, usa «Gestionar suscripción».</p><p>Indica las versiones de la app y macOS y los pasos con ejemplos ficticios. Omite notas personales, nombres, rutas y datos de la cuenta.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacto</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-30\">30 de diciembre de 2026</time><h2>En este Mac</h2><p>La biblioteca, la copia anterior, las versiones, las fechas de archivo, las distribuciones, los identificadores de pantalla y las posiciones se guardan en este Mac. Apple gestiona las suscripciones. La app guarda una huella local del último pedido confirmado. Sin seguimiento ni análisis de uso.</p><h2>Gestionar las copias</h2><p>La app no tiene sincronización en la nube que debas desactivar. Puede escribir en la carpeta de exportación que elijas. Las copias en carpetas compartidas o sincronizadas siguen los ajustes de esas carpetas. Archivar conserva el texto. Para borrar los datos locales, exporta lo necesario, cierra la app y elimina la carpeta Application Support/NoteBackdrops de su contenedor. Gestiona las exportaciones y copias de seguridad por separado.</p><h2>Correo y sitio web</h2><p>Tu dirección y tu mensaje se usan para responderte y se conservan en el buzón de soporte. Puedes solicitar su eliminación por correo. GitHub Pages aloja este sitio y registra direcciones IP por seguridad.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contacto</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "NoteBackdrops: notas adesivas",
+      "subtitle": "Troque de notas por projeto",
+      "description": "Escreva uma nota e arraste para onde quiser. Oculte as notas ao terminar e traga tudo de volta quando precisar. Ao reconectar o monitor, as notas voltam ao lugar.\n\nUm espaço é grátis, com cores, arquivamento manual e exportação em texto ou JSON. O NoteBackdrops Pro inclui espaços por projeto, disposições salvas, histórico e arquivamento agendado enquanto o app está aberto. Restaurar a disposição mantém o texto atual.\n\nA assinatura mensal ou anual é renovada automaticamente até o cancelamento. Gerencie na App Store. Quando a assinatura terminar, você poderá manter o primeiro espaço, editar o texto das notas já criadas nos outros espaços e exportar todas as notas.",
+      "example": "Pressione ⌘N e escreva “Conferir a escala”. Arraste a nota pela parte de cima até o mapa. Coloque “Revisar o título” ao lado da capa. Pressione ⇧⌘H para ocultar as duas notas e pressione novamente para vê-las no mesmo lugar.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Posicione duas notas</h2><p>Pressione ⌘N e escreva “Conferir a escala”. Arraste a nota pela parte de cima até o mapa. Coloque “Revisar o título” ao lado da capa. Pressione ⇧⌘H para ocultar as duas notas e pressione novamente para vê-las no mesmo lugar.</p><h2>Minha nota sumiu. Onde está?</h2><p>Em “Espaços de trabalho”, escolha o projeto e clique na nota na lista. Se desconectar um monitor, as notas dele vão temporariamente para outra tela. Reconecte o monitor antes de movê-las para recuperar as posições originais.</p><h2>Não consegue salvar?</h2><p>Se outra instância alterou a biblioteca, acesse “Mais” → “Exportar” e salve o rascunho em outra pasta antes de reabrir o app. Se o disco estiver cheio, libere espaço e tente de novo.</p><h2>Assinatura e restauração</h2><p>Um espaço e a exportação em TXT ou JSON são grátis. O Pro mensal ou anual oferece mais espaços, disposições salvas, versões e arquivamento agendado com o app aberto. Em NoteBackdrops Pro, selecione “Restaurar compras” com a Conta Apple usada na compra. Use “Gerenciar assinatura” para cancelar a renovação.</p><p>Informe as versões do app e do macOS e descreva os passos com exemplos fictícios. Não envie notas reais, nomes, caminhos de arquivos ou dados da conta.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contato</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-30\">30 de dezembro de 2026</time><h2>Neste Mac</h2><p>A biblioteca, a cópia anterior, as versões, as datas de arquivamento, as disposições, os identificadores de tela e as posições ficam neste Mac. A Apple processa as assinaturas. O app guarda um resumo criptográfico local do último pedido confirmado. Sem rastreamento ou análise de uso.</p><h2>Gerencie as cópias</h2><p>O app não tem sincronização na nuvem para desativar. Ele pode gravar na pasta de exportação escolhida. Cópias em pastas compartilhadas ou sincronizadas seguem os ajustes dessas pastas. Arquivar mantém o texto. Para apagar os dados locais, exporte o que precisa, encerre o app e remova a pasta Application Support/NoteBackdrops do contêiner do app. Gerencie exportações e backups separadamente.</p><h2>E-mail e site</h2><p>Seu endereço e sua mensagem são usados para responder à solicitação e ficam na caixa de e-mail de suporte. Você pode solicitar a exclusão por e-mail. O GitHub Pages hospeda este site e registra endereços IP por segurança.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>Contato</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "NoteBackdrops 桌面便條",
+      "subtitle": "依專案切換便條，記住多螢幕位置",
+      "description": "寫下便條，拖曳到順手的位置。工作告一段落時，一次隱藏整組便條。重新接上螢幕後，未手動移動的便條會回到原位。\n\n免費使用一個工作區，可更換顏色、手動封存，並輸出文字或 JSON。訂閱 NoteBackdrops Pro 後可依專案新增工作區、儲存排列、查看歷史版本，並在 App 執行期間自動封存到期的便條。還原排列會保留最新文字。\n\n提供月訂閱及年訂閱，取消前自動續訂，可在 App Store 管理。到期後仍可使用第一個工作區、編輯其他工作區的既有便條文字，並輸出所有便條。",
+      "example": "按 ⌘N 寫下「核對比例尺」，拖曳便條頂端移到地圖旁。再把「校對封面」放在封面旁。按兩次 ⇧⌘H，先隱藏整組便條，再讓它們回到原位。",
+      "support": {
+        "title": "使用說明",
+        "body": "<article><h2>放好兩張便條</h2><p>按 ⌘N 寫下「核對比例尺」，拖曳便條頂端移到地圖旁。再把「校對封面」放在封面旁。按兩次 ⇧⌘H，先隱藏整組便條，再讓它們回到原位。</p><h2>找不到便條？</h2><p>在「工作區」選取專案，再點選清單中的便條。拔掉外接螢幕時，便條會暫時移到看得見的地方。若想保留原來的位置，請先接回螢幕再移動便條。</p><h2>無法儲存修改？</h2><p>如果另一個視窗已更改資料庫，請先在「更多」中選「輸出」，將草稿另存到其他檔案夾，再重新開啟。若空間不足，請騰出空間後重試。</p><h2>訂閱與回復</h2><p>一個工作區和 TXT 或 JSON 輸出功能可免費使用。按月或按年訂閱 Pro 可新增工作區、儲存排列與版本，並在 App 執行時自動封存到期便條。在 NoteBackdrops Pro 中使用原購買帳號選擇「回復購買項目」。要取消續訂，請選「管理訂閱」。</p><p>請註明 App 和 macOS 版本，以虛構範例說明操作。請勿寄送真實便條、姓名、路徑或帳號資料。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-30\">2026年12月30日</time><h2>在 Mac 上處理</h2><p>資料庫、上次儲存的副本、便條歷史版本、封存時間、排列、螢幕識別碼與位置都保留在這部 Mac 上。Apple 處理訂閱，App 在本機保留上次確認的訂單摘要。App 不追蹤使用者，也不蒐集分析資料。</p><h2>管理副本</h2><p>App 沒有雲端同步功能，無須關閉。App 可寫入你指定的輸出位置。共享或同步檔案夾中的副本受該檔案夾設定影響。封存仍會保留文字。若要清除本機資料，請先輸出需要的內容並結束 App，再移除 App 容器內的 Application Support/NoteBackdrops 檔案夾。輸出檔與備份需另行管理。</p><h2>電子郵件與網站</h2><p>開發者會使用你的電郵地址和來信內容回覆問題，信件會留在支援信箱。你可以來信要求刪除。本站由 GitHub Pages 代管，GitHub 會基於安全考量記錄 IP 位址。</p></article>",
+        "contact": "<aside class=\"contact\"><h2>聯絡開發者</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    },
+    "ko": {
+      "title": "NoteBackdrops 스티커 메모",
+      "subtitle": "프로젝트에 맞춰 데스크탑 메모 전환",
+      "description": "메모를 작성해 원하는 곳으로 드래그하세요. 작업이 끝나면 한 번에 가리고 필요할 때 다시 표시할 수 있습니다. 모니터를 다시 연결하면 직접 옮기지 않은 메모는 원래 위치로 돌아갑니다.\n\n작업 공간 하나와 색상 변경, 수동 보관, 텍스트 또는 JSON 내보내기는 무료입니다. NoteBackdrops Pro를 구독하면 프로젝트별 공간 추가, 배치 저장, 버전 확인이 가능합니다. 앱이 실행 중이면 지정한 시각에 메모를 자동으로 보관합니다. 배치를 복원해도 최신 내용은 유지됩니다.\n\n월간 또는 연간 구독은 취소할 때까지 자동으로 갱신됩니다. App Store에서 관리하세요. 구독이 끝나도 첫 작업 공간을 계속 사용하고 다른 공간의 기존 메모 내용을 수정하거나 모든 메모를 내보낼 수 있습니다.",
+      "example": "⌘N을 누르고 ‘축척 확인’을 입력하세요. 메모 위쪽을 끌어 지도 옆에 놓고 ‘표지 교정’ 메모는 표지 옆에 두세요. ⇧⌘H를 한 번 누르면 두 메모가 사라지고 다시 누르면 제자리로 돌아옵니다.",
+      "support": {
+        "title": "지원",
+        "body": "<article><h2>메모 두 장 배치하기</h2><p>⌘N을 누르고 ‘축척 확인’을 입력하세요. 메모 위쪽을 끌어 지도 옆에 놓고 ‘표지 교정’ 메모는 표지 옆에 두세요. ⇧⌘H를 한 번 누르면 두 메모가 사라지고 다시 누르면 제자리로 돌아옵니다.</p><h2>메모가 보이지 않나요?</h2><p>‘작업 공간’에서 프로젝트를 선택하고 목록에서 메모를 클릭하세요. 보조 화면을 분리하면 다른 화면에 메모가 잠시 표시됩니다. 원래 위치로 되돌리려면 메모를 옮기기 전에 화면을 다시 연결하세요.</p><h2>변경 내용이 저장되지 않나요?</h2><p>다른 창에서 자료가 변경됐다면 ‘더 보기’의 ‘내보내기’로 초안을 다른 폴더에 저장한 뒤 다시 여세요. 저장 공간이 부족하다면 공간을 확보한 후 다시 시도하세요.</p><h2>구독 및 복원</h2><p>작업 공간 하나와 TXT 또는 JSON 내보내기는 무료입니다. 월간 또는 연간 Pro 구독으로 작업 공간을 추가하고 배치와 버전을 저장할 수 있으며 앱 실행 중에는 기한이 지난 메모가 자동 보관됩니다. 구입할 때 사용한 Apple 계정으로 NoteBackdrops Pro에서 ‘구입 항목 복원’을 선택하세요. 자동 갱신은 ‘구독 관리’에서 취소하세요.</p><p>앱과 macOS 버전, 가상의 예시로 재현한 순서를 알려 주세요. 실제 메모, 이름, 경로, 계정 정보는 보내지 마세요.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Support\">aiprocessingrobot@gmail.com</a></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-30\">2026년 12월 30일</time><h2>이 Mac에서 처리하는 정보</h2><p>자료 보관함, 직전 저장본, 메모 기록, 보관 시각, 배치, 화면 식별자와 위치는 이 Mac에 저장됩니다. 구독 결제는 Apple이 처리하며 앱은 마지막으로 확인한 주문의 대조용 해시를 기기에 저장합니다. 추적이나 사용 분석은 하지 않습니다.</p><h2>사본 관리</h2><p>앱에는 클라우드 동기화 기능이 없어 따로 끌 필요가 없습니다. 앱은 사용자가 지정한 위치에 파일을 쓸 수 있습니다. 공유 또는 동기화 폴더에 둔 사본에는 해당 폴더 설정이 적용됩니다. 보관해도 내용은 남습니다. 로컬 데이터를 지우려면 필요한 자료를 내보내고 앱을 종료한 뒤 앱 컨테이너의 Application Support/NoteBackdrops 폴더를 제거하세요. 내보낸 파일과 백업은 별도로 관리하세요.</p><h2>이메일과 웹사이트</h2><p>이메일 주소와 문의 내용은 답변에 사용되며 지원 메일함에 보관됩니다. 이메일로 삭제를 요청할 수 있습니다. GitHub Pages에서 이 사이트를 호스팅하며 보안을 위해 IP 주소를 기록합니다.</p></article>",
+        "contact": "<aside class=\"contact\"><h2>문의하기</h2><a class=\"mail\" href=\"mailto:aiprocessingrobot@gmail.com?subject=NoteBackdrops%20Privacy\">aiprocessingrobot@gmail.com</a></aside>"
+      }
+    }
+  }
+}

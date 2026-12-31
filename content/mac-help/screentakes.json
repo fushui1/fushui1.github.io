@@ -1,0 +1,149 @@
+{
+  "name": "ScreenTakes",
+  "locales": {
+    "en-US": {
+      "title": "ScreenTakes: Screen Recorder",
+      "subtitle": "Check audio and recover takes",
+      "description": "Choose one Mac window, check your picture and voice, then record a lesson one chapter at a time. Each finished take has its own MP4 file. If a later take is interrupted, reopen the library to review the earlier chapters. An unfinished file may not play.\n\nRecord with the microphone or in silence. System audio is excluded. Use the floating Stop control while you teach. Recording, playback and basic export are free.\n\nScreenTakes Pro adds separate courses, chapter duration targets, retakes with earlier versions, and a reusable export filename prefix. Monthly and yearly plans renew automatically until canceled.",
+      "example": "For a lesson on transitions, run a five-second check. Record the introduction and the example separately. Reopen the introduction and export its MP4 before you redo the example.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Get started</h2><p>Select one lesson window. Turn on the microphone for narration, or turn it off for a silent video. Run the 5s check and play it back. Record one chapter at a time, stop with the floating button and select a chapter to export an MP4 copy.</p><h2>No image?</h2><p>Choose an unprotected window again. If access was denied, review screen recording for ScreenTakes in System Settings under Privacy &amp; Security.</p><h2>No voice or a cut-off chapter?</h2><p>Check the microphone permission and level, then repeat the short check while speaking. After an interruption, reopen the library and play the completed chapters first. The last file may be incomplete.</p><h2>Free and Pro</h2><p>Recording, playback and basic export are free. Pro adds separate courses, duration targets, retakes with earlier versions and export prefixes. Monthly and annual subscriptions renew until canceled. Use Restore Purchases in the Pro window with the original Apple Account. Manage or cancel in the App Store.</p></article>",
+        "contact": "<aside><h2>Contact</h2><p>Send the app and macOS versions and steps with a fictional example. Leave out recordings, student details, receipts and passwords.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Local recording</h2><p>ScreenTakes processes the selected window and, with permission, microphone audio on this Mac. It does not record system audio. Stop with the floating control, switch off the microphone or revoke access in System Settings. The app checks available space before and during capture.</p><h2>Storage and copies</h2><p>Videos, earlier takes, names and the chapter index stay in the app’s local library. Archiving keeps files. To clear the library, export what you want to keep, quit the app and remove its ScreenTakes/Media folder from the app’s Application Support directory. Export and drag create separate copies. Delete those at their destinations. ScreenTakes does not upload or sync lessons. A destination such as iCloud Drive may sync copies under its own settings.</p><h2>Subscriptions</h2><p>Apple handles payments, renewals and restoration. An app-only preference remembers the last confirmed order, plan and expiry to compare with verified access when offline. It does not grant access by itself. Clearing local app data does not cancel a subscription. ScreenTakes does not track you.</p><h2>Email and hosting</h2><p>GitHub Pages hosts this site and logs IP addresses for security.</p></article>",
+        "contact": "<aside><p>Your address and message are used to answer your request and remain in the support mailbox. To request deletion, email the address below.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "ScreenTakes 教程录屏",
+      "subtitle": "先试录五秒，按章节保存窗口视频",
+      "description": "选择 Mac 上的一个窗口，按章节录制教程。每个录完的章节独立保存为 MP4。后续录制意外中断时，重新打开资料库即可检查前面的章节。中断当时的文件可能无法播放。\n\n可用麦克风讲解，也可关闭麦克风静音录制。不录系统音频。讲课时可用悬浮停止键收尾。录制、回放和基础导出免费。\n\nScreenTakes Pro 支持分课整理、检查章节时长、原位补录并保留旧版，还能记住导出文件名前缀。月度和年度订阅会自动续订，直至取消。",
+      "example": "录制转场教程时，先试录五秒，再分开录制开场和示范。重开开场片段，导出 MP4，再决定是否重录示范。",
+      "support": {
+        "title": "使用支持",
+        "body": "<article><h2>开始录制</h2><p>选取一个教程窗口。需要讲解时打开麦克风，静音录制时将它关闭。做一次五秒预检并回放，确认后逐章录制。用悬浮停止键结束，选中章节即可导出 MP4 副本。</p><h2>为什么没有画面？</h2><p>重新选取允许录制的窗口。若之前拒绝了访问，请在系统设置的“隐私与安全性”中检查 ScreenTakes 的录屏权限。</p><h2>没有人声或某章中断了怎么办？</h2><p>检查麦克风权限和电平，边说话边重新试录。若录制中断，请重开资料库，先回放已完成的章节。最后一个文件可能不完整。</p><h2>免费功能与 Pro</h2><p>录制、回放和基础导出免费。Pro 支持分课整理、章节时长目标、保留旧版的补录和导出文件名前缀。月订阅和年订阅会自动续订，直至取消。使用原购买 Apple 账户，在 Pro 窗口选择“恢复购买”。可在 App Store 管理或取消订阅。</p></article>",
+        "contact": "<aside><h2>联系支持</h2><p>请提供应用和 macOS 版本，并用虚构示例说明操作步骤。请勿发送录屏、学生信息、收据或密码。</p></aside>"
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>本机录制</h2><p>ScreenTakes 在本机处理所选窗口的画面和获准使用的麦克风声音，不录系统音频。可用悬浮键停止，关闭麦克风，或在系统设置中撤销权限。录制前和录制中会检查可用磁盘空间。</p><h2>存储和副本</h2><p>视频、旧版片段、名称和章节索引保存在本机应用资料库。归档仍会保留文件。如需清空资料库，请先导出要保留的片段，退出应用，再移除应用专用 Application Support 目录下的 ScreenTakes/Media 文件夹。导出或拖出会生成独立副本，请在目标位置另行管理和删除。应用不上传或同步课程。若选择 iCloud 云盘等目录，副本可能按该服务的设置同步。</p><h2>订阅</h2><p>付款、续订和恢复由 Apple 处理。应用在自己的偏好设置中保存上次确认的订单、方案及到期时间，供离线时与已验证权益核对。仅有该记录不能解锁。清除本机应用数据不会取消订阅。ScreenTakes 不跟踪用户。</p><h2>邮件与网站托管</h2><p>本网站由 GitHub Pages 托管，该服务会出于安全目的记录 IP 地址。</p></article>",
+        "contact": "<aside><p>联系时提供的邮箱地址和内容用于回复，保存在支持邮箱。如需删除来信，请联系下方邮箱。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "ScreenTakes: Bildschirmvideo",
+      "subtitle": "Ton prüfen, Kapitel aufnehmen",
+      "description": "Wähle ein Fenster auf dem Mac und nimm deinen Kurs kapitelweise auf. Jedes fertige Kapitel hat eine eigene MP4-Datei. Bricht die nächste Aufnahme ab, kannst du frühere Kapitel nach dem Neustart prüfen. Unfertige Dateien sind eventuell nicht abspielbar.\n\nNimm mit Mikrofon oder ohne Ton auf. Systemton wird nicht aufgezeichnet. Die schwebende Stopptaste bleibt griffbereit. Aufnahme, Wiedergabe und einfacher Export sind kostenlos.\n\nScreenTakes Pro bietet getrennte Kurse, Zieldauern für Kapitel, neue Aufnahmen mit Versionsverlauf und ein wiederverwendbares Dateipräfix. Monats- und Jahresabos verlängern sich automatisch bis zur Kündigung.",
+      "example": "Teste die Aufnahme fünf Sekunden lang. Nimm für eine Lektion über Übergänge die Einführung und das Beispiel getrennt auf. Spiele die Einführung ab und exportiere sie als MP4, bevor du das Beispiel neu aufnimmst.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Erste Schritte</h2><p>Wähle ein Kursfenster. Für Kommentare schaltest du das Mikrofon ein, für ein stummes Video aus. Starte den 5-Sek.-Test und spiele ihn ab. Nimm jedes Kapitel einzeln auf. Beende die Aufnahme mit der schwebenden Stopptaste und exportiere das gewählte Kapitel als MP4-Kopie.</p><h2>Kein Bild?</h2><p>Wähle erneut ein Fenster ohne Aufnahmeschutz. Wurde die Aufnahme verweigert, prüfe in den Systemeinstellungen unter „Datenschutz &amp; Sicherheit“ die Berechtigung für Bildschirmaufnahmen.</p><h2>Kein Ton oder eine unterbrochene Aufnahme?</h2><p>Prüfe die Mikrofonfreigabe und den Pegel. Sprich beim nächsten Test. Öffne nach einem Abbruch die Mediathek erneut und spiele zuerst die fertigen Kapitel ab. Die letzte Datei kann unvollständig sein.</p><h2>Kostenlos und Pro</h2><p>Aufnahme, Wiedergabe und einfacher Export sind kostenlos. Pro bietet getrennte Kurse, Zeitvorgaben, Neuaufnahmen mit Versionsverlauf und Dateipräfixe. Monats- und Jahresabos verlängern sich bis zur Kündigung automatisch. Wähle mit dem ursprünglichen Apple Account im Pro-Fenster „Käufe wiederherstellen“. Verwalten oder kündigen kannst du im App Store.</p></article>",
+        "contact": "<aside><h2>Kontakt</h2><p>Nenne die App- und macOS-Version und beschreibe die Schritte mit einem erfundenen Beispiel. Schicke keine Videos, Daten von Lernenden, Belege oder Passwörter.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Aufnahme auf dem Mac</h2><p>ScreenTakes verarbeitet das ausgewählte Fenster und mit deiner Erlaubnis das Mikrofonsignal auf diesem Mac. Systemton wird nicht aufgenommen. Du kannst die Aufnahme über die schwebende Taste stoppen, das Mikrofon ausschalten oder Berechtigungen in den Systemeinstellungen entziehen. Die App prüft vor und während der Aufnahme den freien Speicherplatz.</p><h2>Mediathek und Kopien</h2><p>Videos, frühere Aufnahmen, Namen und Kapitelindex bleiben in der lokalen Mediathek. Archivieren erhält die Dateien. Um die Mediathek zu leeren, exportiere zuerst die gewünschten Videos, beende die App und entferne den Ordner ScreenTakes/Media im app-eigenen Verzeichnis Application Support. Beim Exportieren oder Herausziehen entstehen separate Kopien. Lösche diese am Zielort. ScreenTakes lädt keine Kurse hoch und synchronisiert sie nicht. Dienste wie iCloud Drive können Kopien je nach Einstellung synchronisieren.</p><h2>Abonnements</h2><p>Apple wickelt Zahlung, Verlängerung und Wiederherstellung ab. Die App speichert die letzte bestätigte Bestellung, den Tarif und das Ablaufdatum in ihren eigenen Einstellungen. Offline vergleicht sie diese mit dem verifizierten Anspruch. Der Eintrag allein schaltet Pro nicht frei. Das Löschen lokaler Daten kündigt kein Abo. ScreenTakes verwendet kein Tracking.</p><h2>E-Mail und Hosting</h2><p>GitHub Pages hostet diese Website und protokolliert IP-Adressen aus Sicherheitsgründen.</p></article>",
+        "contact": "<aside><p>Zur Beantwortung deiner Anfrage bleiben deine Adresse und Nachricht im Supportpostfach. Die Löschung kannst du unter der folgenden Adresse anfordern.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "ScreenTakes 画面録画",
+      "subtitle": "5秒で音声を確認、章ごとに動画を保存",
+      "description": "Macのウインドウをひとつ選び、講座を章ごとに録画。完了した章は個別のMP4ファイルになります。次の録画が中断しても、開き直して前の章を確認できます。中断したファイルは再生できない場合があります。\n\nマイクで解説を入れるほか、無音での録画も可能。システム音は録音しません。停止ボタンは手前に表示されます。録画、再生、基本の書き出しは無料です。\n\nScreenTakes Proではコース別の整理、各章の長さの確認、以前の録画を残した録り直し、書き出し時の接頭辞の保存ができます。月額・年額プランは解約まで自動更新されます。",
+      "example": "画面の切り替え方を教えるときは、まず5秒テストを行い、導入と実演を別々に収録します。実演を撮り直す前に、導入を再生してMP4で書き出してみましょう。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>使い始める</h2><p>授業で使うウインドウを1つ選びます。解説を入れる場合はマイクをオンにし、無音で録画する場合はオフにします。5秒テストを再生して確認し、章ごとに収録します。フローティングボタンで停止し、章を選ぶとMP4のコピーを書き出せます。</p><h2>映像が表示されないとき</h2><p>保護されていないウインドウを選び直します。アクセスを拒否した場合は、「システム設定」の「プライバシーとセキュリティ」で画面収録の許可を確認してください。</p><h2>声が入らない、または収録が中断したとき</h2><p>マイクの許可と音量を確認し、話しながらもう一度テストします。中断後はライブラリを開き直し、収録済みの章から再生してください。最後のファイルは未完成の場合があります。</p><h2>無料機能とPro</h2><p>録画、再生、基本の書き出しは無料です。Proではコース別の整理、目標時間の設定、旧版を残した録り直し、ファイル名の接頭辞の保存ができます。月額・年額プランは解約まで自動更新されます。購入時のApple AccountでPro画面から購入を復元できます。管理と解約はApp Storeで行います。</p></article>",
+        "contact": "<aside><h2>お問い合わせ</h2><p>アプリとmacOSのバージョンを添え、架空の例で手順をお知らせください。録画、受講者の情報、領収書、パスワードは送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Mac上での録画</h2><p>ScreenTakesは、選択したウインドウの映像と、許可された場合のみマイクの音声をこのMac上で処理します。システム音声は収録しません。フローティングボタンで停止したり、マイクをオフにしたり、システム設定で許可を取り消したりできます。収録前と収録中にディスクの空き容量を確認します。</p><h2>保存とコピー</h2><p>動画、以前の録画、名前、章の索引はアプリ内のローカルライブラリに保存されます。アーカイブしてもファイルは残ります。ライブラリを消去するには、必要な動画を書き出し、アプリを終了してから、アプリ専用のApplication Support内のScreenTakes/Mediaフォルダを削除します。ドラッグや書き出しで作成したコピーは保存先で個別に削除してください。アプリは講座をアップロードしたり同期したりしません。iCloud Driveなどを保存先にすると、サービス側の設定に従ってコピーが同期される場合があります。</p><h2>サブスクリプション</h2><p>支払い、更新、復元はAppleが処理します。オフライン時に検証済みの利用資格と照合するため、前回確認した注文、プラン、有効期限をアプリ専用の設定に保存します。この記録だけではProを利用できません。ローカルデータを消去しても解約にはなりません。ScreenTakesはトラッキングを行いません。</p><h2>メールとサイトの運営</h2><p>このサイトはGitHub Pagesでホストされ、セキュリティのためにIPアドレスが記録されます。</p></article>",
+        "contact": "<aside><p>お問い合わせのアドレスと本文は返信に使用し、サポートのメールボックスに保管します。削除をご希望の場合は下記までご連絡ください。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "ScreenTakes : filmer l’écran",
+      "subtitle": "Vérifiez le son de vos cours",
+      "description": "Choisissez une fenêtre sur Mac et filmez votre cours chapitre par chapitre. Chaque prise terminée a son propre fichier MP4. Après une interruption, rouvrez la bibliothèque pour revoir les chapitres précédents. La prise interrompue peut être illisible.\n\nEnregistrez avec le micro ou sans son. Le son du système est exclu. Un bouton flottant permet de vous arrêter. L’enregistrement, la lecture et l’export simple sont gratuits.\n\nScreenTakes Pro permet de séparer les cours, de vérifier la durée des chapitres, de refaire une prise en gardant les versions précédentes et de réutiliser un préfixe à l’export. Les abonnements mensuels et annuels se renouvellent automatiquement jusqu’à résiliation.",
+      "example": "Pour un cours sur les transitions, faites un test de cinq secondes. Enregistrez séparément l’introduction et l’exemple. Relisez l’introduction et exportez son MP4 avant de refaire l’exemple.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Premiers pas</h2><p>Sélectionnez la fenêtre du cours. Activez le micro pour commenter ou désactivez-le pour une vidéo muette. Lancez le test de 5 s et écoutez la prise. Enregistrez ensuite un chapitre à la fois. Utilisez le bouton d’arrêt flottant, puis sélectionnez le chapitre pour exporter une copie MP4.</p><h2>Pas d’image ?</h2><p>Sélectionnez à nouveau une fenêtre non protégée. En cas de refus, vérifiez l’autorisation d’enregistrement de l’écran dans Réglages Système, sous Confidentialité et sécurité.</p><h2>Voix absente ou chapitre interrompu ?</h2><p>Vérifiez l’accès au micro et son niveau. Parlez pendant un nouveau test. Après une interruption, rouvrez la bibliothèque et relisez d’abord les chapitres terminés. Le dernier fichier peut être incomplet.</p><h2>Accès gratuit et Pro</h2><p>L’enregistrement, la lecture et l’export simple sont gratuits. Pro ajoute le classement par cours, les durées cibles, les nouvelles prises avec historique et les préfixes de fichier. Les abonnements mensuels et annuels se renouvellent jusqu’à résiliation. Avec le compte Apple utilisé pour l’achat, choisissez « Restaurer les achats » dans la fenêtre Pro. Gérez ou résiliez l’abonnement dans l’App Store.</p></article>",
+        "contact": "<aside><h2>Contact</h2><p>Indiquez les versions de l’app et de macOS et décrivez les étapes avec un exemple fictif. N’envoyez ni vidéo, ni données d’élèves, ni reçu, ni mot de passe.</p></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Enregistrement local</h2><p>ScreenTakes traite sur ce Mac la fenêtre sélectionnée et, avec votre accord, le son du micro. Le son du système n’est pas enregistré. Utilisez le bouton flottant pour arrêter, coupez le micro ou retirez les autorisations dans Réglages Système. L’app vérifie l’espace libre avant et pendant l’enregistrement.</p><h2>Bibliothèque et copies</h2><p>Les vidéos, anciennes prises, noms et index des chapitres restent dans la bibliothèque locale. L’archivage conserve les fichiers. Pour vider la bibliothèque, exportez les vidéos à garder, quittez l’app et retirez le dossier ScreenTakes/Media du répertoire Application Support propre à l’app. L’export ou le glisser-déposer crée des copies à supprimer séparément à destination. ScreenTakes ne transfère ni ne synchronise les cours. Un emplacement tel qu’iCloud Drive peut synchroniser les copies selon vos réglages.</p><h2>Abonnements</h2><p>Apple gère les paiements, renouvellements et restaurations. Les préférences de l’app conservent la dernière commande confirmée, la formule et l’échéance pour les comparer hors ligne aux droits vérifiés. Cette trace seule n’active pas Pro. Effacer les données locales ne résilie pas l’abonnement. ScreenTakes n’effectue aucun suivi.</p><h2>E-mail et hébergement</h2><p>GitHub Pages héberge ce site et journalise les adresses IP à des fins de sécurité.</p></article>",
+        "contact": "<aside><p>Votre adresse et votre message servent à vous répondre et restent dans la boîte d’assistance. Pour demander leur suppression, écrivez à l’adresse ci-dessous.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "ScreenTakes: graba la pantalla",
+      "subtitle": "Prueba el audio de tus clases",
+      "description": "Elige una ventana del Mac y graba tu curso por capítulos. Cada toma terminada se guarda en un MP4 aparte. Si se interrumpe la siguiente, vuelve a abrir la biblioteca para revisar las anteriores. Es posible que el archivo interrumpido no se pueda reproducir.\n\nGraba con el micrófono o en silencio, sin el audio del sistema. Usa el botón flotante para detener la grabación. Grabar, reproducir y exportar sin ajustes es gratis.\n\nScreenTakes Pro organiza las tomas por curso, comprueba la duración, permite repetir un capítulo sin perder versiones anteriores y guarda un prefijo de exportación. Las suscripciones mensuales y anuales se renuevan automáticamente hasta que las canceles.",
+      "example": "Para una clase sobre transiciones, haz una prueba de cinco segundos y graba la introducción y el ejemplo por separado. Reproduce la introducción y exporta el MP4 antes de repetir el ejemplo.",
+      "support": {
+        "title": "Soporte",
+        "body": "<article><h2>Primeros pasos</h2><p>Elige la ventana de la clase. Activa el micrófono para narrar o apágalo para grabar sin sonido. Haz la prueba de 5 s y reprodúcela. Graba un capítulo cada vez. Usa el botón flotante para detener la grabación y selecciona el capítulo para exportar una copia en MP4.</p><h2>¿No hay imagen?</h2><p>Vuelve a elegir una ventana sin protección. Si se denegó el acceso, comprueba el permiso de grabación de pantalla en Privacidad y seguridad, dentro de Ajustes del Sistema.</p><h2>¿Falta la voz o se ha interrumpido un capítulo?</h2><p>Revisa el permiso del micrófono y su nivel. Habla durante una nueva prueba. Tras una interrupción, abre de nuevo la biblioteca y reproduce primero los capítulos terminados. El último archivo podría estar incompleto.</p><h2>Funciones gratuitas y Pro</h2><p>La grabación, la reproducción y la exportación básica son gratuitas. Pro añade cursos separados, objetivos de duración, nuevas tomas con historial y prefijos de archivo. Las suscripciones mensuales y anuales se renuevan hasta que las canceles. Con la cuenta de Apple de la compra, usa la opción de restaurar compras en la ventana Pro. Gestiona o cancela la suscripción en el App Store.</p></article>",
+        "contact": "<aside><h2>Contacto</h2><p>Indica las versiones de la app y de macOS y explica los pasos con un ejemplo ficticio. No envíes grabaciones, datos de estudiantes, recibos ni contraseñas.</p></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Grabación local</h2><p>ScreenTakes procesa en este Mac la ventana elegida y, con tu permiso, el audio del micrófono. No graba el sonido del sistema. Puedes detener la grabación con el botón flotante, apagar el micrófono o revocar permisos en Ajustes del Sistema. La app comprueba el espacio libre antes y durante la grabación.</p><h2>Biblioteca y copias</h2><p>Los vídeos, las tomas anteriores, los nombres y el índice permanecen en la biblioteca local. Archivar conserva el archivo. Para vaciar la biblioteca, exporta lo que quieras conservar, cierra la app y elimina la carpeta ScreenTakes/Media de su directorio Application Support. Al exportar o arrastrar un vídeo se crea una copia independiente. Elimínala en el destino. ScreenTakes no sube ni sincroniza las clases. Servicios como iCloud Drive pueden sincronizar las copias según tus ajustes.</p><h2>Suscripciones</h2><p>Apple gestiona los pagos, las renovaciones y la restauración. Las preferencias de la app guardan el último pedido confirmado, el plan y su vencimiento para compararlos sin conexión con los derechos verificados. Ese registro por sí solo no activa Pro. Borrar los datos locales no cancela la suscripción. ScreenTakes no realiza seguimiento.</p><h2>Correo y alojamiento</h2><p>GitHub Pages aloja este sitio y registra direcciones IP por seguridad.</p></article>",
+        "contact": "<aside><p>Usamos tu dirección y mensaje para responderte y los conservamos en el buzón de soporte. Para solicitar su eliminación, escribe a la dirección que figura abajo.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "ScreenTakes: gravador de tela",
+      "subtitle": "Teste o áudio antes da aula",
+      "description": "Escolha uma janela no Mac e grave seu curso por capítulos. Cada gravação concluída fica em um arquivo MP4 separado. Se a próxima for interrompida, reabra a biblioteca para rever as anteriores. O arquivo interrompido pode não abrir.\n\nGrave com o microfone ou sem som. O áudio do sistema fica de fora. Use o botão flutuante para parar. Gravação, reprodução e exportação básica são grátis.\n\nO ScreenTakes Pro organiza capítulos por curso, verifica a duração, permite regravar sem perder versões anteriores e salva um prefixo para exportar. Planos mensais e anuais são renovados automaticamente até o cancelamento.",
+      "example": "Em uma aula de transições, faça um teste de cinco segundos e grave a introdução e o exemplo em separado. Reproduza a introdução e exporte o MP4 antes de regravar o exemplo.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Primeiros passos</h2><p>Selecione a janela da aula. Ative o microfone para narrar ou desligue-o para gravar sem som. Faça o teste de 5 s e reproduza a gravação. Grave um capítulo por vez. Use o botão flutuante para parar e selecione o capítulo para exportar uma cópia em MP4.</p><h2>Sem imagem?</h2><p>Escolha novamente uma janela sem proteção. Se o acesso foi negado, confira a permissão de gravação de tela em Privacidade e Segurança nos Ajustes do Sistema.</p><h2>Sem voz ou com um capítulo interrompido?</h2><p>Confira a permissão e o nível do microfone e fale enquanto repete o teste. Depois de uma interrupção, reabra a biblioteca e reproduza primeiro os capítulos concluídos. O último arquivo pode estar incompleto.</p><h2>Recursos gratuitos e Pro</h2><p>Gravar, reproduzir e fazer a exportação básica é grátis. O Pro inclui cursos separados, metas de duração, regravação com histórico e prefixos de arquivo. As assinaturas mensais e anuais são renovadas até o cancelamento. Use a Conta Apple da compra e restaure as compras na janela Pro. Gerencie ou cancele a assinatura na App Store.</p></article>",
+        "contact": "<aside><h2>Contato</h2><p>Informe as versões do app e do macOS e descreva os passos com um exemplo fictício. Não envie vídeos, dados de alunos, recibos ou senhas.</p></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Gravação local</h2><p>O ScreenTakes processa neste Mac a janela selecionada e, com sua permissão, o áudio do microfone. Não grava o áudio do sistema. Use o botão flutuante para parar, desligue o microfone ou revogue as permissões nos Ajustes do Sistema. O app verifica o espaço livre antes e durante a gravação.</p><h2>Biblioteca e cópias</h2><p>Os vídeos, as versões anteriores, os nomes e o índice dos capítulos ficam na biblioteca local. Arquivar mantém o arquivo. Para esvaziar a biblioteca, exporte o que quiser guardar, encerre o app e remova a pasta ScreenTakes/Media do diretório Application Support do app. Exportar ou arrastar o vídeo cria uma cópia separada. Apague as cópias no destino. O ScreenTakes não envia nem sincroniza aulas. Serviços como o iCloud Drive podem sincronizar as cópias conforme seus ajustes.</p><h2>Assinaturas</h2><p>A Apple processa pagamentos, renovações e restauração. As preferências do app guardam o último pedido confirmado, o plano e a validade para comparação com o acesso verificado quando o Mac está offline. O registro sozinho não libera o Pro. Apagar os dados locais não cancela a assinatura. O ScreenTakes não rastreia você.</p><h2>E-mail e hospedagem</h2><p>O GitHub Pages hospeda o site e registra endereços IP por segurança.</p></article>",
+        "contact": "<aside><p>O endereço de e-mail e a mensagem são usados para responder e ficam na caixa de suporte. Para solicitar a exclusão, escreva ao endereço abaixo.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "ScreenTakes 螢幕錄影",
+      "subtitle": "先試錄 5 秒，再分章儲存教學影片",
+      "description": "選取 Mac 上的一個視窗，分章錄製教學影片。每個完成的章節都會各自儲存為 MP4。下一章若錄製中斷，重新開啟資料庫即可檢查之前的章節。中斷當下的檔案可能無法播放。\n\n可用麥克風講解，也可關閉麥克風錄製無聲影片。不錄製系統音訊。使用浮動按鈕就能停止錄影。錄製、播放與基本輸出功能免費。\n\nScreenTakes Pro 可依課程整理、檢查章節長度、保留舊版並重錄單一章節，也能儲存輸出檔名前綴。月訂閱與年訂閱會自動續訂，直到取消為止。",
+      "example": "錄製轉場教學時，先試錄 5 秒，再分別錄製開場和示範。重新開啟開場片段並輸出 MP4，再決定是否重錄示範。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>開始錄製</h2><p>選取一個教學視窗。需要旁白時開啟麥克風，若要錄製無聲影片則關閉。執行 5 秒測試並播放確認，再逐章錄製。用浮動停止鍵結束，選取章節即可輸出 MP4 副本。</p><h2>為何沒有畫面？</h2><p>重新選取可錄製的視窗。若先前拒絕了存取，請在「系統設定」的「隱私權與安全性」中檢查 ScreenTakes 的螢幕錄製權限。</p><h2>沒有旁白或錄製中斷了？</h2><p>檢查麥克風權限和音量，邊說話邊重新試錄。若錄製中斷，請重新開啟資料庫，先播放已完成的章節。最後一個檔案可能不完整。</p><h2>免費功能與 Pro</h2><p>錄製、播放與基本輸出免費。Pro 支援依課程整理、設定章節目標長度、保留舊版並重錄，以及儲存輸出檔名前綴。月訂閱與年訂閱會自動續訂，直到取消為止。請使用原購買的 Apple 帳號，在 Pro 視窗選取「回復購買項目」。可在 App Store 管理或取消訂閱。</p></article>",
+        "contact": "<aside><h2>聯絡支援</h2><p>請提供 App 和 macOS 版本，並用虛構範例說明操作。請勿寄送錄影、學生資料、收據或密碼。</p></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>在 Mac 上錄製</h2><p>ScreenTakes 在這部 Mac 上處理所選視窗的畫面及經授權的麥克風聲音，不會錄製系統音訊。可按浮動鍵停止、關閉麥克風或在「系統設定」撤銷權限。錄製前及錄製時會檢查可用磁碟空間。</p><h2>儲存與副本</h2><p>影片、舊版片段、名稱及章節索引保存在本機 App 資料庫。封存會保留檔案。若要清空資料庫，請先輸出要保留的片段，結束 App，再移除 App 專屬 Application Support 目錄下的 ScreenTakes/Media 檔案夾。輸出或拖出會建立獨立副本，請在目的地另行管理或刪除。App 不會上傳或同步課程。若選取 iCloud 雲碟等位置，該服務可能依設定同步副本。</p><h2>訂閱</h2><p>付款、續訂與回復由 Apple 處理。App 在專屬偏好設定中保存上次確認的訂單、方案與到期日，供離線時與已驗證的權益核對。此紀錄本身無法解鎖。清除本機 App 資料不會取消訂閱。ScreenTakes 不會追蹤使用者。</p><h2>電子郵件與網站代管</h2><p>本網站由 GitHub Pages 代管，該服務基於安全目的記錄 IP 位址。</p></article>",
+        "contact": "<aside><p>您的電子郵件地址與來信內容用於回覆並保留在支援信箱。如需刪除來信，請寄信至下方地址。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "ScreenTakes 화면 녹화",
+      "subtitle": "5초 오디오 테스트와 챕터별 저장",
+      "description": "Mac에서 윈도우 하나를 선택하고 강의를 챕터별로 녹화하세요. 완료된 챕터는 각각 별도 MP4 파일로 저장됩니다. 다음 녹화가 중단되어도 보관함을 다시 열어 이전 챕터를 확인할 수 있습니다. 중단된 파일은 재생되지 않을 수 있습니다.\n\n마이크를 켜서 해설을 녹음하거나 무음으로 녹화하세요. 시스템 소리는 녹음하지 않습니다. 화면 위의 중지 버튼으로 녹화를 마칠 수 있습니다. 녹화, 재생, 기본 내보내기는 무료입니다.\n\nScreenTakes Pro로 강의별 정리, 챕터 길이 확인, 이전 버전을 보관한 채 다시 녹화, 파일 이름 접두어 저장이 가능합니다. 월간 및 연간 구독은 취소할 때까지 자동 갱신됩니다.",
+      "example": "화면 전환을 설명할 때는 먼저 5초 테스트를 하고 도입부와 시범을 따로 녹화하세요. 시범을 다시 녹화하기 전에 도입부를 재생하고 MP4로 내보내 보세요.",
+      "support": {
+        "title": "지원",
+        "body": "<article><h2>시작하기</h2><p>수업에 사용할 윈도우를 하나 선택하세요. 해설을 넣으려면 마이크를 켜고 무음으로 녹화하려면 끄세요. 5초 테스트를 재생해 확인한 다음 챕터별로 녹화하세요. 플로팅 정지 버튼으로 녹화를 마치고 챕터를 선택하면 MP4 사본을 내보낼 수 있습니다.</p><h2>화면이 보이지 않나요?</h2><p>보호되지 않은 윈도우를 다시 선택하세요. 권한을 거부했다면 시스템 설정의 개인정보 보호 및 보안에서 화면 녹화 권한을 확인하세요.</p><h2>목소리가 들리지 않거나 녹화가 중단됐나요?</h2><p>마이크 권한과 음량을 확인하고 말을 하면서 다시 테스트하세요. 녹화가 중단되었다면 보관함을 다시 열고 완료된 챕터부터 재생하세요. 마지막 파일은 불완전할 수 있습니다.</p><h2>무료 기능과 Pro</h2><p>녹화, 재생, 기본 내보내기는 무료입니다. Pro에서는 강의별 정리, 목표 시간 설정, 이전 버전을 보관하는 재녹화, 파일 이름 접두어 저장이 가능합니다. 월간 및 연간 구독은 취소할 때까지 자동 갱신됩니다. 구입할 때 쓴 Apple 계정으로 Pro 창에서 구입 항목을 복원하세요. App Store에서 구독을 관리하거나 취소할 수 있습니다.</p></article>",
+        "contact": "<aside><h2>문의</h2><p>앱과 macOS 버전 및 문제 발생 단계를 가상의 예시로 알려 주세요. 녹화본, 수강생 정보, 영수증, 비밀번호는 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Mac에서 녹화</h2><p>ScreenTakes는 선택한 윈도우의 화면과 권한을 허용한 마이크의 오디오를 이 Mac에서 처리합니다. 시스템 오디오는 녹음하지 않습니다. 플로팅 버튼으로 중지하거나 마이크를 끄고 시스템 설정에서 권한을 철회할 수 있습니다. 앱은 녹화 전과 도중에 디스크 여유 공간을 확인합니다.</p><h2>보관함과 사본</h2><p>동영상, 이전 버전, 이름, 챕터 색인은 앱의 로컬 보관함에 저장됩니다. 보관 처리해도 파일은 남습니다. 보관함을 비우려면 필요한 영상을 내보내고 앱을 종료한 다음 앱 전용 Application Support 디렉터리의 ScreenTakes/Media 폴더를 제거하세요. 내보내거나 드래그해서 만든 사본은 저장한 곳에서 따로 삭제하세요. ScreenTakes는 강의를 업로드하거나 동기화하지 않습니다. iCloud Drive 등을 선택하면 서비스 설정에 따라 사본이 동기화될 수 있습니다.</p><h2>구독</h2><p>결제, 갱신 및 복원은 Apple이 처리합니다. 오프라인일 때 검증된 이용 권한과 대조할 수 있도록 마지막으로 확인한 주문, 요금제, 만료일을 앱 전용 설정에 보관합니다. 이 기록만으로는 Pro가 활성화되지 않습니다. 로컬 데이터를 지워도 구독은 취소되지 않습니다. ScreenTakes는 사용자를 추적하지 않습니다.</p><h2>이메일과 호스팅</h2><p>이 사이트는 GitHub Pages에서 호스팅하며 보안을 위해 IP 주소를 기록합니다.</p></article>",
+        "contact": "<aside><p>문의에 회신하기 위해 이메일 주소와 메시지를 사용하며 지원 메일함에 보관합니다. 삭제를 원하시면 아래 주소로 문의하세요.</p></aside>"
+      }
+    }
+  }
+}

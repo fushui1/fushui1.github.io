@@ -1,0 +1,117 @@
+{
+  "name": "RollParcel",
+  "locales": {
+    "en-US": {
+      "title": "RollParcel: Photo Organizer",
+      "subtitle": "Sort by month, undo a swipe",
+      "support": {
+        "title": "RollParcel Support",
+        "body": "<section><h2>Sort a month</h2><ol><li>Practice with sample photos or allow access to Photos and pick a month.</li><li>Choose an existing album. Swipe right to queue a photo or left to decide later. On iPad, select several photos together.</li><li>Review the destinations, then confirm. The receipt shows the albums and counts. Your originals stay in Photos.</li></ol></section><section><h2>Why is a photo or album missing?</h2><p>Limited access shows only allowed photos. Check access in Settings, then refresh. Choose an editable personal album. Shared albums are excluded.</p></section><section><h2>Can I fix a wrong swipe?</h2><p>Tap Undo before confirming. After confirmation, open History for that month and choose Undo last batch. Only the links added by that batch are removed. Review the returned picks and choose a different album.</p></section><section><h2>Free sorting and Pro</h2><p>Manual sorting, review, undo, history and log export are free. Monthly and yearly Pro plans add progress across months, new and missed photos, and reusable album rules.</p><p>With the original Apple Account, choose Restore purchases. Check your subscriptions before buying again. Manage or cancel renewal in your Apple Account. Deleting the app won’t cancel a subscription.</p><p>Restoring Pro does not restore a deleted sorting log.</p></section>",
+        "contact": "<aside><h2>Contact</h2><p>Describe the steps, device and system version. Leave out photos, logs, account details and receipts.</p></aside>"
+      },
+      "privacy": {
+        "title": "RollParcel Privacy Policy",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">December 30, 2026</time></p><section><h2>Device storage and Photos</h2><p>Photos stay in Photos. RollParcel stores photo and album IDs, sorting decisions and rules on this device. No tracking or developer uploads. Photos may sync via iCloud. Export shares dates, counts and album names with the destination you choose. Change access in Settings. Removing the app clears its log, not your albums. Apple handles subscriptions. For offline access, this device also keeps the last verified subscription’s transaction IDs, plan and expiration date.</p><p>Photos access lets RollParcel read capture dates and previews, check album membership and apply confirmed changes. The app does not sync its log. You can turn off iCloud Photos in system settings. Exported JSON files and copies are managed separately wherever you saved them.</p></section><section><h2>Email and website</h2><p>GitHub Pages hosts this site and may record visitor IP addresses for security.</p></section>",
+        "contact": "<aside><p>We use your address and message to answer support requests.</p><p>Describe the steps, device and system version. Leave out photos, logs, account details and receipts.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "RollParcel 照片整理",
+      "subtitle": "按月归入相册，误划随时撤销",
+      "support": {
+        "title": "RollParcel 使用帮助",
+        "body": "<section><h2>按月整理照片</h2><ol><li>可先用示例照片体验，或连接照片图库后选择月份。</li><li>选择已有相册，右划暂存，左划留待稍后。在 iPad 上可点“多选”一起核对。</li><li>检查每张照片的去向，点“添加到相册”并确认。结果页会列出相册和数量，原图仍在图库。</li></ol></section><section><h2>为什么看不到某张照片或某个相册？</h2><p>受限访问只统计已授权的照片。在系统设置中核对权限，返回后刷新。请选择可编辑的个人相册，共享相册不在列表内。</p></section><section><h2>划错了怎么改？</h2><p>确认前点撤销箭头。确认后回到对应月份，在“归档记录”点“撤回上一批”。只移除那批新增的相册关联，退回核对后可重新选相册。</p></section><section><h2>免费功能与 Pro</h2><p>手动归类、核对、撤销、查看和导出记录均免费。月度和年度 Pro 都可查看跨月进度、回看新增与漏分照片、复用相册规则。</p><p>用原购买账户点“恢复购买”。再次购买前先核对已有订阅。在 Apple 账户中可管理或取消续订，删除应用不会取消订阅。</p><p>恢复 Pro 权益无法找回已删除的本地归档记录。</p></section>",
+        "contact": "<aside><h2>联系我们</h2><p>请说明操作步骤、设备和系统版本。请勿发送照片、归档记录、账号信息或收据。</p></aside>"
+      },
+      "privacy": {
+        "title": "RollParcel 隐私政策",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">2026 年 12 月 30 日</time></p><section><h2>设备存储和照片权限</h2><p>原图留在“照片”。本机保存照片与相册标识、归类记录及规则。无跟踪，不上传至开发者。照片可经 iCloud 同步。导出时由你选择接收日期、数量和相册名的目标。可在设置中更改权限。移除应用会清除本地记录，相册保留。订阅由 Apple 处理。为离线核对权益，本机还保存最近一次已验证订阅的交易标识、方案和到期日。</p><p>照片权限用于读取拍摄日期、预览和相册归属，并应用确认过的更改。应用不跨设备同步记录。可在系统设置中关闭 iCloud 照片。导出的 JSON 文件及其副本需在保存位置另行管理。</p></section><section><h2>邮件与网页</h2><p>网站由 GitHub Pages 托管，GitHub 可能出于安全目的记录访客 IP 地址。</p></section>",
+        "contact": "<aside><p>我们使用来信地址和内容答复问题。</p><p>请说明操作步骤、设备和系统版本。请勿发送照片、归档记录、账号信息或收据。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "RollParcel: Fotos sortieren",
+      "subtitle": "Monat für Monat ins Album",
+      "support": {
+        "title": "Hilfe zu RollParcel",
+        "body": "<section><h2>Fotos eines Monats sortieren</h2><ol><li>Probiere die Beispielfotos aus oder erlaube den Zugriff auf Fotos und wähle einen Monat.</li><li>Wähle ein vorhandenes Album. Wische zum Vormerken nach rechts, für später nach links. Auf dem iPad kannst du mehrere Bilder auswählen.</li><li>Prüfe die Zuordnung und bestätige sie. Die Übersicht zeigt die Alben mit der jeweiligen Anzahl. Die Originale bleiben in Fotos.</li></ol></section><section><h2>Warum fehlt ein Bild oder Album?</h2><p>Bei begrenztem Zugriff zählen nur freigegebene Bilder. Prüfe den Zugriff in den Einstellungen und aktualisiere die Ansicht. Wähle ein bearbeitbares eigenes Album. Geteilte Alben sind ausgenommen.</p></section><section><h2>Wie korrigiere ich einen Wisch?</h2><p>Tippe vor dem Bestätigen auf den Rückgängig-Pfeil. Danach kannst du im Verlauf des Monats den letzten Durchgang rückgängig machen. Nur die neuen Zuordnungen werden entfernt. Prüfe die Auswahl erneut.</p></section><section><h2>Kostenlose Funktionen und Pro</h2><p>Manuelles Sortieren, Prüfen, Rückgängig machen, Verlauf und Export sind kostenlos. Das Monats- und das Jahresabo bieten Monatsvergleiche, neue und übersehene Bilder sowie Regeln für mehrere Alben.</p><p>Nutze den ursprünglichen Apple Account und tippe auf „Käufe wiederherstellen“. Prüfe deine Abos vor einem erneuten Kauf. Verwalten und kündigen kannst du das Abo im Apple Account. Das Löschen der App beendet es nicht.</p><p>Die Wiederherstellung von Pro bringt keinen gelöschten Verlauf zurück.</p></section>",
+        "contact": "<aside><h2>Kontakt</h2><p>Nenne die Schritte, das Gerät und die Systemversion. Sende keine Fotos, Protokolle, Kontodaten oder Belege.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz bei RollParcel",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">30. Dezember 2026</time></p><section><h2>Lokale Daten und Zugriff auf Fotos</h2><p>Fotos bleiben in Fotos. Foto- und Album-IDs, Verlauf und Regeln bleiben auf dem Gerät. Kein Tracking oder Upload an den Entwickler. Fotos kann iCloud nutzen. Exportiert werden Daten, Anzahlen und Albumnamen an das gewählte Ziel. Zugriff in den Einstellungen ändern. Deinstallation entfernt den Verlauf, Alben bleiben. Apple verwaltet Abos. Für die Offline-Nutzung speichert das Gerät die Transaktionsnummern, den Tarif und das Ablaufdatum des zuletzt bestätigten Abos.</p><p>Der Zugriff dient der Anzeige von Aufnahmedaten, Vorschaubildern und Albumzuordnungen sowie der Umsetzung bestätigter Änderungen. Die App synchronisiert den Verlauf nicht. iCloud-Fotos kannst du in den Systemeinstellungen ausschalten. Verwalte exportierte JSON-Dateien und Kopien am jeweiligen Speicherort.</p></section><section><h2>E-Mail und Website</h2><p>GitHub Pages hostet die Website. GitHub kann zur Sicherheit IP-Adressen von Besuchern erfassen.</p></section>",
+        "contact": "<aside><p>Wir verwenden deine Nachricht und Adresse zur Beantwortung deiner Anfrage.</p><p>Nenne die Schritte, das Gerät und die Systemversion. Sende keine Fotos, Protokolle, Kontodaten oder Belege.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "RollParcel: Ordena fotos",
+      "subtitle": "Del carrete al álbum por mes",
+      "support": {
+        "title": "Ayuda de RollParcel",
+        "body": "<section><h2>Ordena un mes de fotos</h2><ol><li>Prueba con los ejemplos o permite el acceso a Fotos y elige un mes.</li><li>Selecciona un álbum existente. Desliza a la derecha para preparar una foto o a la izquierda para decidir luego. En el iPad puedes seleccionar varias.</li><li>Revisa el destino y confirma. Verás los álbumes y las cantidades. Los originales se conservan en Fotos.</li></ol></section><section><h2>¿Por qué falta una foto o un álbum?</h2><p>Con acceso limitado solo se cuentan las fotos permitidas. Revisa los permisos en Ajustes y actualiza la vista. Elige un álbum personal editable. Los compartidos quedan fuera.</p></section><section><h2>¿Cómo corrijo un gesto equivocado?</h2><p>Antes de confirmar, pulsa la flecha de deshacer. Después, abre el historial del mes y deshaz el último lote. Solo se quitan las asignaciones nuevas de ese lote. Revisa las fotos y cambia el álbum.</p></section><section><h2>Funciones gratuitas y Pro</h2><p>La clasificación manual, la revisión, la opción de deshacer, el historial y su exportación son gratuitos. Con Pro mensual o anual puedes comparar meses, revisar fotos nuevas y pendientes y reutilizar reglas entre álbumes.</p><p>Con la cuenta de Apple original, pulsa «Restaurar compras». Comprueba las suscripciones antes de volver a comprar. Puedes gestionar o cancelar la renovación desde tu cuenta. Eliminar la app no cancela el plan.</p><p>Restaurar Pro no recupera un historial eliminado.</p></section>",
+        "contact": "<aside><h2>Contacto</h2><p>Indica los pasos, el dispositivo y la versión del sistema. No envíes fotos, registros, datos de la cuenta ni recibos.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidad de RollParcel",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">30 de diciembre de 2026</time></p><section><h2>Almacenamiento y acceso a Fotos</h2><p>Las fotos siguen en Fotos. Los identificadores, el historial y las reglas se guardan en el dispositivo. Sin rastreo ni envíos al desarrollador. Fotos puede usar iCloud. La exportación comparte fechas, cantidades y nombres de álbumes con el destino elegido. Cambia el acceso en Ajustes. Desinstalar borra el historial y conserva los álbumes. Apple gestiona las suscripciones. Para comprobar el acceso sin conexión, el dispositivo guarda los identificadores de transacción, el plan y la fecha de caducidad de la última suscripción verificada.</p><p>El permiso permite consultar fechas, vistas previas y álbumes, y aplicar cambios confirmados. La app no sincroniza el historial. Puedes desactivar Fotos en iCloud en Ajustes. Gestiona los archivos JSON exportados y sus copias en el destino elegido.</p></section><section><h2>Correo y sitio web</h2><p>GitHub Pages aloja el sitio y GitHub puede registrar las direcciones IP de los visitantes por seguridad.</p></section>",
+        "contact": "<aside><p>Usamos tu dirección y tu mensaje para responderte.</p><p>Indica los pasos, el dispositivo y la versión del sistema. No envíes fotos, registros, datos de la cuenta ni recibos.</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "RollParcel : Trier ses photos",
+      "subtitle": "Un mois, plusieurs albums",
+      "support": {
+        "title": "Assistance RollParcel",
+        "body": "<section><h2>Trier les photos d’un mois</h2><ol><li>Essayez les exemples ou autorisez l’accès à Photos et choisissez un mois.</li><li>Sélectionnez un album existant. Balayez vers la droite pour préparer l’ajout, vers la gauche pour décider plus tard. Sur iPad, sélectionnez plusieurs photos à la fois.</li><li>Vérifiez les destinations puis confirmez. Le bilan indique le nombre de photos par album. Les originaux restent dans Photos.</li></ol></section><section><h2>Pourquoi manque-t-il une photo ou un album ?</h2><p>En accès limité, seules les photos autorisées sont comptées. Vérifiez l’accès dans Réglages puis actualisez. Choisissez un album personnel modifiable. Les albums partagés sont exclus.</p></section><section><h2>Comment corriger un mauvais geste ?</h2><p>Avant de confirmer, touchez la flèche d’annulation. Après confirmation, ouvrez l’historique du mois et annulez le dernier lot. Seuls les ajouts de ce lot sont retirés. Vous pouvez alors revoir la sélection.</p></section><section><h2>Fonctions gratuites et Pro</h2><p>Le tri manuel, la vérification, l’annulation, l’historique et son export sont gratuits. Pro mensuel ou annuel permet de comparer les mois, de repérer les nouveautés et les oublis et de réutiliser des règles entre albums.</p><p>Avec le compte Apple d’origine, choisissez « Restaurer les achats ». Vérifiez vos abonnements avant tout nouvel achat. Gérez ou résiliez l’abonnement dans votre compte Apple. Supprimer l’app ne le résilie pas.</p><p>Restaurer Pro ne récupère pas un historique supprimé.</p></section>",
+        "contact": "<aside><h2>Contact</h2><p>Précisez les étapes, l’appareil et la version du système. N’envoyez ni photos, ni journaux, ni identifiants, ni reçus.</p></aside>"
+      },
+      "privacy": {
+        "title": "Confidentialité de RollParcel",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">30 décembre 2026</time></p><section><h2>Stockage et accès à Photos</h2><p>Les originaux restent dans Photos. Les identifiants des photos et albums, le tri et les règles restent sur l’appareil. Aucun suivi ni envoi au développeur. Photos peut utiliser iCloud. L’export partage dates, quantités et noms d’albums avec la destination choisie. Modifiez l’accès dans Réglages. La désinstallation efface le journal et préserve les albums. Apple gère les abonnements. Pour les vérifications hors ligne, l’appareil conserve les identifiants de transaction, la formule et la date d’expiration du dernier abonnement vérifié.</p><p>L’accès sert à consulter les dates de prise de vue, les aperçus et les albums et à appliquer les changements confirmés. L’app ne synchronise pas l’historique. Désactivez Photos iCloud dans Réglages si vous le souhaitez. Gérez les fichiers JSON exportés et leurs copies à l’emplacement choisi.</p></section><section><h2>Courriel et site web</h2><p>GitHub Pages héberge le site. GitHub peut enregistrer les adresses IP des visiteurs à des fins de sécurité.</p></section>",
+        "contact": "<aside><p>Votre adresse et votre message servent à vous répondre.</p><p>Précisez les étapes, l’appareil et la version du système. N’envoyez ni photos, ni journaux, ni identifiants, ni reçus.</p></aside>"
+      }
+    },
+    "it": {
+      "title": "RollParcel: Ordina foto",
+      "subtitle": "Riordina gli album per mese",
+      "support": {
+        "title": "Assistenza RollParcel",
+        "body": "<section><h2>Ordina le foto di un mese</h2><ol><li>Prova le foto di esempio o consenti l’accesso a Foto e scegli un mese.</li><li>Scegli un album esistente. Scorri a destra per preparare l’aggiunta e a sinistra per decidere dopo. Su iPad puoi selezionare più foto insieme.</li><li>Controlla le destinazioni e conferma. Il riepilogo indica quante foto sono state assegnate a ogni album. Gli originali restano in Foto.</li></ol></section><section><h2>Perché manca una foto o un album?</h2><p>Con accesso limitato vengono contate solo le foto autorizzate. Controlla i permessi in Impostazioni e aggiorna la vista. Scegli un album personale modificabile. Gli album condivisi sono esclusi.</p></section><section><h2>Come correggo un gesto sbagliato?</h2><p>Prima di confermare, tocca la freccia per annullare. Dopo la conferma, apri la cronologia del mese e annulla l’ultimo gruppo. Vengono rimossi solo i nuovi collegamenti di quel gruppo. Puoi ricontrollare le scelte.</p></section><section><h2>Funzioni gratuite e Pro</h2><p>Ordinamento manuale, verifica, annullamento, cronologia ed esportazione sono gratuiti. Con Pro mensile o annuale puoi confrontare i mesi, rivedere le foto nuove e in sospeso e riutilizzare le regole tra album.</p><p>Con l’Apple Account originale scegli “Ripristina acquisti”. Controlla gli abbonamenti prima di acquistare di nuovo. Gestisci o disdici il rinnovo dal tuo account. Eliminare l’app non annulla l’abbonamento.</p><p>Ripristinare Pro non recupera la cronologia eliminata.</p></section>",
+        "contact": "<aside><h2>Contatti</h2><p>Indica i passaggi, il dispositivo e la versione del sistema. Non inviare foto, registri, dati dell’account o ricevute.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy di RollParcel",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">30 dicembre 2026</time></p><section><h2>Archiviazione e accesso a Foto</h2><p>Gli originali restano in Foto. ID di foto e album, cronologia e regole restano sul dispositivo. Nessun tracciamento o invio allo sviluppatore. Foto può usare iCloud. Esporti date, conteggi e nomi degli album dove scegli tu. Cambia i permessi in Impostazioni. Disinstallando perdi il registro e conservi gli album. Apple gestisce gli abbonamenti. Per la verifica offline, il dispositivo conserva gli identificativi delle transazioni, il piano e la scadenza dell’ultimo abbonamento verificato.</p><p>Il permesso serve a leggere date di scatto, anteprime e album e ad applicare i cambiamenti confermati. L’app non sincronizza la cronologia. Puoi disattivare Foto di iCloud in Impostazioni. Gestisci i file JSON esportati e le copie dove li hai salvati.</p></section><section><h2>Email e sito</h2><p>GitHub Pages ospita il sito. GitHub può registrare gli indirizzi IP dei visitatori per motivi di sicurezza.</p></section>",
+        "contact": "<aside><p>Usiamo il messaggio e il tuo indirizzo per risponderti.</p><p>Indica i passaggi, il dispositivo e la versione del sistema. Non inviare foto, registri, dati dell’account o ricevute.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "RollParcel 写真整理",
+      "subtitle": "月ごとにアルバムへ。誤操作も取り消せる",
+      "support": {
+        "title": "RollParcel サポート",
+        "body": "<section><h2>ひと月ずつ整理する</h2><ol><li>サンプルで試すか、写真へのアクセスを許可して月を選びます。</li><li>既存のアルバムを選び、追加する候補は右へ、あとで決める写真は左へスワイプします。iPad では複数の写真を選択できます。</li><li>追加先を確認して確定すると、アルバムごとの件数が表示されます。元の写真は写真アプリに残ります。</li></ol></section><section><h2>写真やアルバムが見つからない場合は？</h2><p>アクセス制限中は許可した写真だけが集計されます。設定で権限を確認してから表示を更新してください。共有アルバムは対象外です。編集できる個人のアルバムを選んでください。</p></section><section><h2>スワイプを間違えたら？</h2><p>確定前は取り消しの矢印をタップします。確定後はその月の履歴で直前の一括操作を取り消します。その回に追加した関連付けだけが解除され、確認画面で選び直せます。</p></section><section><h2>無料でできることと Pro</h2><p>手動の整理、確認、取り消し、履歴の表示と書き出しは無料です。月額または年額の Pro では月ごとの比較、新着や未整理の写真の確認、アルバム間のルールの再利用ができます。</p><p>購入時の Apple Account で「購入を復元」を選びます。再購入の前に登録状況を確認してください。更新の管理や解約は Apple Account で行います。アプリを削除しても解約にはなりません。</p><p>Pro を復元しても削除した履歴は戻りません。</p></section>",
+        "contact": "<aside><h2>お問い合わせ</h2><p>操作手順、機種、システムのバージョンをお知らせください。写真、履歴、アカウント情報、領収書は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "RollParcel プライバシーポリシー",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">2026年12月30日</time></p><section><h2>端末での保存と写真の権限</h2><p>写真は写真アプリに残ります。写真とアルバムの ID、履歴、ルールは端末に保存されます。追跡や開発元への送信はありません。写真は iCloud と同期する場合があります。書き出す日付、件数とアルバム名の共有先は自分で選べます。権限は設定で変更できます。アプリを削除すると履歴が消え、アルバムは残ります。登録は Apple が管理します。オフラインで利用状況を確認するため、最後に確認した登録の取引 ID、プラン、有効期限も端末に保存します。</p><p>写真の権限は撮影日、プレビュー、アルバムの確認と、確定した変更の反映に使用します。アプリは履歴を同期しません。iCloud 写真は設定でオフにできます。書き出した JSON ファイルとコピーは保存先で別途管理してください。</p></section><section><h2>メールとウェブサイト</h2><p>このサイトは GitHub Pages でホストされ、セキュリティのために GitHub が訪問者の IP アドレスを記録することがあります。</p></section>",
+        "contact": "<aside><p>メールアドレスと本文はお問い合わせへの返信に使用します。</p><p>操作手順、機種、システムのバージョンをお知らせください。写真、履歴、アカウント情報、領収書は送らないでください。</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "RollParcel: Organize fotos",
+      "subtitle": "Do rolo da câmera ao álbum",
+      "support": {
+        "title": "Suporte do RollParcel",
+        "body": "<section><h2>Organize um mês de fotos</h2><ol><li>Experimente as fotos de exemplo ou permita o acesso ao Fotos e escolha um mês.</li><li>Escolha um álbum existente. Deslize para a direita para separar a foto ou para a esquerda para decidir depois. No iPad, selecione várias de uma vez.</li><li>Confira os destinos e confirme. O resumo mostra quantas fotos foram para cada álbum. Os originais ficam no Fotos.</li></ol></section><section><h2>Por que não vejo uma foto ou um álbum?</h2><p>Com acesso limitado, só as fotos permitidas entram na contagem. Confira o acesso nos Ajustes e atualize a tela. Escolha um álbum pessoal editável. Os álbuns compartilhados ficam de fora.</p></section><section><h2>Como corrijo um deslize?</h2><p>Antes de confirmar, toque na seta de desfazer. Depois, abra o histórico do mês e desfaça o último lote. Apenas os novos vínculos desse lote são desfeitos. Confira novamente a seleção.</p></section><section><h2>Recursos gratuitos e Pro</h2><p>A organização manual, a conferência, a opção de desfazer, o histórico e a exportação são gratuitos. Com o Pro mensal ou anual, compare meses, reveja fotos novas e pendentes e reutilize regras entre álbuns.</p><p>Com a Conta Apple da compra, toque em “Restaurar compras”. Confira suas assinaturas antes de comprar de novo. Gerencie ou cancele a renovação na sua conta. Apagar o app não cancela a assinatura.</p><p>Restaurar o Pro não recupera o histórico apagado.</p></section>",
+        "contact": "<aside><h2>Contato</h2><p>Informe as etapas, o aparelho e a versão do sistema. Não envie fotos, registros, dados da conta ou recibos.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidade do RollParcel",
+        "body": "<p class=\"date\"><time datetime=\"2026-12-30\">30 de dezembro de 2026</time></p><section><h2>Armazenamento e acesso ao Fotos</h2><p>As fotos ficam no Fotos. IDs de fotos e álbuns, histórico e regras ficam no aparelho. Sem rastreamento ou envio ao desenvolvedor. O Fotos pode usar o iCloud. A exportação envia datas, quantidades e nomes de álbuns ao destino escolhido. Altere o acesso nos Ajustes. Desinstalar apaga o histórico e preserva os álbuns. A Apple gerencia as assinaturas. Para conferir o acesso offline, o aparelho guarda os IDs de transação, o plano e a data de vencimento da última assinatura verificada.</p><p>A permissão serve para consultar datas, prévias e álbuns e aplicar as alterações confirmadas. O app não sincroniza o histórico. Você pode desativar o Fotos do iCloud nos Ajustes. Gerencie os arquivos JSON exportados e as cópias no local escolhido.</p></section><section><h2>E-mail e site</h2><p>O site é hospedado pelo GitHub Pages. O GitHub pode registrar os endereços IP dos visitantes por segurança.</p></section>",
+        "contact": "<aside><p>Usamos seu endereço e sua mensagem para responder.</p><p>Informe as etapas, o aparelho e a versão do sistema. Não envie fotos, registros, dados da conta ou recibos.</p></aside>"
+      }
+    }
+  }
+}

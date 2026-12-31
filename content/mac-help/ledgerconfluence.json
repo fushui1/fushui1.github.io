@@ -1,0 +1,149 @@
+{
+  "name": "LedgerConfluence",
+  "locales": {
+    "en-US": {
+      "title": "LedgerConfluence: Cash Flow",
+      "subtitle": "Match transfers across files",
+      "description": "Start with UTF-8 CSV statements in one currency. Review new entries and likely duplicates before importing. See equal, opposite amounts from different accounts within three days. Only confirmed pairs leave your income and spending totals.\n\nTrace uncategorized entries back to their file and record number. Mark refunds, split a purchase between two categories and export a month as a new CSV for free.\n\nOptional Pro subscriptions add merchant rules, reusable split ratios, historical recalculation and category changes from the previous month. Monthly and yearly plans renew automatically until canceled. Manage them in the App Store.\n\nYour ledger stays on this Mac. No bank login or automatic bank connection.",
+      "example": "Confirm the $850 transfer in the sample ledger. Income and spending each fall by $850, and both original entries remain available.",
+      "support": {
+        "title": "LedgerConfluence · Support",
+        "body": "<article><h2>Check a transfer</h2><p>Choose Import CSV and preview statements in one currency. Give each account a distinct name and review duplicates. In Match transfers, check both sides before choosing Confirm pair. Open Monthly report to see spending after refunds.</p><p>Confirm the $850 transfer in the sample ledger. Income and spending each fall by $850, and both original entries remain available.</p><h2>Why did import fail?</h2><p>Save a UTF-8 CSV copy with Date, Description and Amount. Use 2026-06-12 for dates and -25.69 for spending. Omit currency signs and thousands separators.</p><h2>Why is a transfer missing?</h2><p>Check for different accounts, equal amounts with opposite signs and dates no more than three days apart. Refunds and confirmed entries are excluded from suggestions.</p><h2>Free tools and Pro</h2><p>Manual matching, splits, refunds, monthly totals and monthly CSV export are free. Monthly and yearly Pro subscriptions renew automatically and add merchant rules, split templates, historical recalculation and comparisons with the previous month. Choose Restore purchases in Pro with the purchasing Apple Account. Manage or cancel in the App Store.</p></article>",
+        "contact": "<aside><p>Include the app and macOS versions and use fictional rows only. Keep statements, account numbers, receipts and credentials private.</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · Privacy policy",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Your files and ledger</h2><p>With access to files you select, the app reads dates, amounts, account names, merchants, identifiers and sources. Entries, categories, splits, matches and rules stay on this Mac with a previous copy for recovery. Recovery may also keep a damaged file. There is no bank connection, ledger upload, analytics or app cloud sync to disable.</p><p>Undo an import immediately in the same session. To erase local records, keep any copies you need, quit and remove the LedgerConfluence folder under Application Support in the app container. Source files stay untouched. Exports create new files at your chosen destination. You control sharing, cloud folder sync and removal of copies.</p><p>Apple handles billing and restores. The app reads product information and verified subscription status. GitHub Pages hosts this site and may log IP addresses for security.</p></article>",
+        "contact": "<aside><p>Support email and sender addresses stay in the support mailbox for replies. Email to request deletion.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "LedgerConfluence 多账户流水",
+      "subtitle": "合并 CSV 账单，核对内部转账",
+      "description": "导入同一币种的 UTF-8 CSV 流水，先查看新增与重复项。不同账户间相隔三天以内、金额相同且方向相反的两笔会并排显示。只有你确认后，才会从收支中排除。\n\n免费追溯未分类流水的来源文件与记录号、标记退款、把一笔消费分到两个类别，并把当月明细另存为 CSV。\n\nPro 订阅可保存商户规则与分拆比例、重算历史流水、逐项比较本月和上月的支出。月度或年度方案会自动续订，直到你取消，可在 App Store 管理。\n\n账本保存在这台 Mac 上，无需银行凭据，不连接银行。",
+      "example": "试用示例账本，核对一笔 850 美元的转账。确认配对后，两边的流水仍可回查，月报中的收入和支出各减少 850 美元。",
+      "support": {
+        "title": "LedgerConfluence · 使用支持",
+        "body": "<article><h2>先核对一笔转账</h2><p>选择“导入 CSV”，预览同一币种的多份账单。为各账户取不同的名称，检查重复项，再导入。打开“核对内部转账”，逐笔核实后点“确认配对”。到“月度报告”查看扣除退款后的净支出。</p><p>试用示例账本，核对一笔 850 美元的转账。确认配对后，两边的流水仍可回查，月报中的收入和支出各减少 850 美元。</p><h2>导入失败怎么办？</h2><p>将副本存为 UTF-8 CSV，使用 Date、Description、Amount 三列，日期如 2026-06-12，支出如 -25.69。金额不带货币符号或千位分隔符。</p><h2>怎么找不到配对？</h2><p>核对两边账户是否不同、金额是否相等且方向相反、日期是否相隔不超过三天。退款和已配对流水不会再次列为候选。</p><h2>免费与订阅</h2><p>手工配对、分拆、标记退款、查看及导出当月 CSV 免费。Pro 按月或按年自动续订，增加商户规则、分拆模板、历史重算和上月差异。用原购买账户打开 Pro 页选择“恢复购买”。可在 App Store 管理或取消。</p></article>",
+        "contact": "<aside><p>来信请附应用及 macOS 版本，只用虚构数据复现。请勿发送账单、账号、收据或登录凭据。</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · 隐私政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>账本和文件</h2><p>应用只通过你选择的文件读取日期、金额、账户、商户、编号和来源等信息。分类、分拆、转账配对和规则随账本保存在本机，另存上一份副本以便恢复。损坏的文件在恢复时也可能保留。应用不连接银行，不上传账本，不采集分析数据，没有云同步开关。</p><p>可在本次使用时立即撤销刚导入的记录。要彻底清除本机账本，请先保存需要的副本，退出应用后清除本应用容器内 Application Support 下的 LedgerConfluence 文件夹。原始文件不变。导出仅写入自选位置的新文件，分享、云盘同步和副本清理由你控制。</p><p>Apple 处理订阅、付款和恢复，应用读取商品与已验证的订阅状态。本站由 GitHub Pages 托管，GitHub 可能为安全记录访问 IP。</p></article>",
+        "contact": "<aside><p>支持邮箱会保留来信及地址用于答复，可来信要求删除。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "LedgerConfluence: Konten",
+      "subtitle": "Umbuchungen per CSV prüfen",
+      "description": "Importiere UTF-8-CSV-Dateien in einer Währung. Prüfe neue Buchungen und mögliche Duplikate. Du siehst Gegenbuchungen mit gleichem Betrag auf verschiedenen Konten im Abstand von bis zu drei Tagen. Erst deine Bestätigung nimmt sie aus der Rechnung.\n\nVerfolge Buchungen bis zur Quelldatei und Zeile, markiere Erstattungen und teile Einkäufe auf zwei Kategorien auf. Den Monat kannst du kostenlos als neue CSV-Datei exportieren.\n\nPro speichert Händlerregeln und Aufteilungen, berechnet frühere Monate neu und zeigt Änderungen je Kategorie zum Vormonat. Monats- und Jahresabos verlängern sich automatisch bis zur Kündigung im App Store.\n\nDie Daten bleiben auf deinem Mac. Kein Onlinebanking-Zugang nötig.",
+      "example": "Bestätige im Beispiel die Umbuchung über 850 US-Dollar. Einnahmen und Ausgaben sinken jeweils um 850 US-Dollar. Beide Buchungen bleiben sichtbar.",
+      "support": {
+        "title": "LedgerConfluence · Hilfe",
+        "body": "<article><h2>Eine Umbuchung prüfen</h2><p>Wähle „CSV importieren“. Prüfe die Vorschau für Auszüge in derselben Währung, vergib eindeutige Kontonamen und kontrolliere Duplikate. Gehe zu „Umbuchungen prüfen“ und wähle erst nach dem Abgleich „Bestätigen“. Im Monatsbericht siehst du die Ausgaben nach Erstattungen.</p><p>Bestätige im Beispiel die Umbuchung über 850 US-Dollar. Einnahmen und Ausgaben sinken jeweils um 850 US-Dollar. Beide Buchungen bleiben sichtbar.</p><h2>Warum scheitert der Import?</h2><p>Speichere eine Kopie als UTF-8-CSV mit Date, Description und Amount. Verwende 2026-06-12 und für Ausgaben etwa -25.69 ohne Währungszeichen oder Tausendertrennzeichen.</p><h2>Warum fehlt ein Vorschlag?</h2><p>Die Beträge müssen auf verschiedenen Konten mit umgekehrtem Vorzeichen stehen und dürfen höchstens drei Tage auseinanderliegen. Erstattungen und bestätigte Paare entfallen.</p><h2>Kostenlose Funktionen und Pro</h2><p>Abgleich, manuelles Aufteilen, Erstattungen, Monatsbericht und monatlicher CSV-Export sind kostenlos. Das monatliche oder jährliche Pro-Abo verlängert sich automatisch. Es ergänzt Händlerregeln, Vorlagen, Neuberechnung und den Vormonatsvergleich. Wähle mit dem Apple Account des Kaufs in Pro „Käufe wiederherstellen“. Verwalte oder kündige das Abo im App Store.</p></article>",
+        "contact": "<aside><p>Bitte nenne App- und macOS-Version und nutze erfundene Zeilen. Sende keine Auszüge, Kontonummern, Belege oder Zugangsdaten.</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · Datenschutz",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Dateien und Buchungen</h2><p>Aus ausgewählten Dateien liest die App Datum, Betrag, Kontoname, Händler, Kennung und Quelle. Buchungen, Kategorien, Aufteilungen, Zuordnungen und Regeln bleiben mit einer Vorgängerkopie lokal. Bei der Wiederherstellung können beschädigte Dateien erhalten bleiben. Die App verbindet sich mit keiner Bank und bietet weder Upload noch Nutzungsanalyse oder Cloud-Abgleich.</p><p>Widerrufe einen Import direkt in derselben Sitzung. Sichere benötigte Kopien, beende die App und entferne zum vollständigen Löschen den Ordner LedgerConfluence unter Application Support im App-Container. Originale bleiben unverändert. Exporte erzeugen neue Dateien am gewählten Ort. Freigabe, Ordnersynchronisierung und Löschen der Kopien steuerst du selbst.</p><p>Apple übernimmt Zahlung und Wiederherstellung. Die App liest Produktdaten und den geprüften Abostatus. GitHub Pages hostet die Website und kann IP-Adressen zur Sicherheit protokollieren.</p></article>",
+        "contact": "<aside><p>Anfragen und Adressen bleiben zur Beantwortung im Supportpostfach. Bitte per E-Mail um Löschung.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "LedgerConfluence 口座明細",
+      "subtitle": "CSVをまとめて口座間の振替を照合",
+      "description": "同じ通貨の UTF-8 CSV ファイルを読み込み、新しい明細と重複候補を確認します。異なる口座で日付の差が3日以内、同額で入出金が逆の明細を並べます。確定した振替だけを収支から除きます。\n\n未分類の明細は元ファイルとレコード番号までたどれます。返金の指定、2つの費目への分割、その月の明細を新しい CSV に書き出す機能は無料です。\n\nPro では店舗ごとの分類ルールと分割比率を保存し、過去の月を再集計できます。費目別に前月との差も確認できます。月額・年額の登録は解約まで自動更新され、App Store で管理できます。\n\n帳簿はこの Mac に保存されます。銀行への接続やログインは必要ありません。",
+      "example": "サンプルで850米ドルの振替を確定すると、収入と支出がそれぞれ850米ドル減ります。元の明細は両方とも確認できます。",
+      "support": {
+        "title": "LedgerConfluence · サポート",
+        "body": "<article><h2>口座間の振替を確認する</h2><p>「CSV を読み込む」で同じ通貨の明細を選び、口座ごとに別の名前を付けます。重複を確認して読み込み、「口座間の振替を照合」で両方の明細を見てから「振替を確定」を選びます。「月次レポート」で返金を差し引いた支出を確認できます。</p><p>サンプルで850米ドルの振替を確定すると、収入と支出がそれぞれ850米ドル減ります。元の明細は両方とも確認できます。</p><h2>読み込めない場合</h2><p>Date、Description、Amount 列を含む UTF-8 の CSV としてコピーを保存します。日付は 2026-06-12、支出は -25.69 の形式で、通貨記号や桁区切りは省きます。</p><h2>候補が見つからない場合</h2><p>別の口座で、金額が同じで符号が逆、日付の差が3日以内か確認します。返金と確定済みの明細は候補から除かれます。</p><h2>無料機能と Pro</h2><p>手動照合、分割、返金の記録、月次集計と月別 CSV の書き出しは無料です。月額または年額の Pro は自動更新で、取引先ルール、分割テンプレート、過去の再計算と前月比較を使えます。購入時の Apple Account で Pro の「購入を復元」を選びます。管理や解約は App Store で行います。</p></article>",
+        "contact": "<aside><p>アプリと macOS のバージョンを添え、架空の例をお使いください。実際の明細、口座番号、領収書、認証情報は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · プライバシーポリシー",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>明細と保存先</h2><p>選択したファイルから日付、金額、口座名、取引先、識別子、出典を読み取ります。明細、費目、分割、照合結果、ルールは直前の復元用コピーとともにこの Mac に保存されます。復旧時に破損ファイルが残る場合もあります。銀行接続、帳簿の送信、利用分析、アプリ独自のクラウド同期はありません。</p><p>読み込み直後は同じセッションで取り消せます。すべて消去するには必要な控えを残して終了し、アプリのコンテナ内の Application Support にある LedgerConfluence フォルダを削除します。元のファイルは変更しません。書き出しは指定先に新規作成します。共有、保存先の同期やコピーの削除はご自身で管理してください。</p><p>支払いと復元は Apple が処理し、アプリは商品情報と検証済みの登録状況を読み取ります。このサイトは GitHub Pages で配信され、安全のため IP アドレスが記録される場合があります。</p></article>",
+        "contact": "<aside><p>お問い合わせと送信元アドレスは返信のためメールボックスに保管します。削除はメールでご依頼ください。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "LedgerConfluence : comptes",
+      "subtitle": "Pointer les virements CSV",
+      "description": "Importez des relevés CSV UTF-8 dans une seule devise. Vérifiez les nouvelles lignes et les doublons possibles. Comparez les montants opposés de deux comptes à trois jours d’écart au plus. Seuls les virements confirmés sont exclus des revenus et dépenses.\n\nRetrouvez le fichier et le numéro de chaque opération sans catégorie. Indiquez les remboursements, répartissez un achat entre deux catégories et exportez gratuitement le mois dans un nouveau CSV.\n\nPro mémorise les règles par commerçant et les répartitions, recalcule les mois passés et compare les catégories au mois précédent. Les abonnements mensuels ou annuels se renouvellent automatiquement jusqu’à résiliation dans l’App Store.\n\nLe registre reste sur ce Mac. Aucun accès bancaire nécessaire.",
+      "example": "Confirmez le virement de 850 dollars dans l’exemple. Les revenus et les dépenses baissent chacun de 850 dollars. Les deux écritures restent consultables.",
+      "support": {
+        "title": "LedgerConfluence · Assistance",
+        "body": "<article><h2>Pointer un virement</h2><p>Choisissez « Importer un CSV » pour des relevés dans une même devise. Donnez un nom distinct à chaque compte et vérifiez les doublons. Dans « Pointer les virements », comparez les lignes puis cliquez sur « Confirmer ». Le rapport mensuel indique les dépenses après remboursements.</p><p>Confirmez le virement de 850 dollars dans l’exemple. Les revenus et les dépenses baissent chacun de 850 dollars. Les deux écritures restent consultables.</p><h2>Pourquoi l’import échoue-t-il ?</h2><p>Enregistrez une copie CSV en UTF-8 avec Date, Description et Amount. Utilisez 2026-06-12 et -25.69 pour une dépense, sans symbole monétaire ni séparateur de milliers.</p><h2>Pourquoi manque-t-il un virement ?</h2><p>Vérifiez les comptes distincts, les montants identiques de signes opposés et un écart maximal de trois jours. Les remboursements et les virements confirmés sont exclus des suggestions.</p><h2>Fonctions gratuites et Pro</h2><p>Le pointage manuel, la répartition, les remboursements, le bilan mensuel et son export CSV sont gratuits. Pro ajoute les règles par commerçant, les modèles de répartition, le recalcul et la comparaison avec le mois précédent. L’abonnement mensuel ou annuel se renouvelle automatiquement. Avec le compte Apple de l’achat, choisissez « Restaurer les achats » dans Pro. Gérez ou résiliez dans l’App Store.</p></article>",
+        "contact": "<aside><p>Précisez les versions de l’app et de macOS avec des exemples fictifs. Évitez tout relevé, numéro de compte, reçu ou identifiant de connexion.</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · Confidentialité",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Fichiers et écritures</h2><p>L’app lit les dates, montants, noms des comptes et commerçants, références et sources des fichiers choisis. Écritures, catégories, répartitions, rapprochements et règles restent sur le Mac avec la copie précédente. La récupération peut conserver un fichier endommagé. L’app ne se connecte pas aux banques, ne transmet pas le registre et ne propose ni suivi d’usage ni synchronisation en ligne.</p><p>Annulez un import juste après l’opération dans la même session. Pour effacer le registre, sauvegardez les copies utiles, quittez l’app et retirez le dossier LedgerConfluence dans Application Support du conteneur de l’app. Les originaux restent intacts. Les exports créent des fichiers à l’emplacement choisi. Vous gérez leur partage, la synchronisation du dossier et leur suppression.</p><p>Apple gère le paiement et la restauration. L’app lit les produits et l’état vérifié de l’abonnement. GitHub Pages héberge le site et peut journaliser les adresses IP pour la sécurité.</p></article>",
+        "contact": "<aside><p>Les messages et adresses sont conservés dans la boîte d’assistance pour répondre. Demandez leur suppression par courriel.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "LedgerConfluence: cuentas",
+      "subtitle": "Coteja traspasos de varios CSV",
+      "description": "Importa extractos CSV en UTF-8 de una sola moneda. Comprueba las nuevas filas y los posibles duplicados. Coteja importes opuestos de distintas cuentas con hasta tres días de diferencia. Solo los pares confirmados se excluyen de ingresos y gastos.\n\nLocaliza el archivo y el registro original, marca reembolsos, reparte una compra entre dos categorías y exporta el mes en un CSV nuevo gratis.\n\nPro permite guardar reglas por comercio y proporciones de reparto, recalcular meses anteriores y comparar categorías con el mes anterior. Las suscripciones mensuales o anuales se renuevan automáticamente hasta que las canceles en el App Store.\n\nLos datos se guardan en este Mac. No hace falta acceder al banco.",
+      "example": "Confirma el traspaso de 850 dólares del ejemplo. Los ingresos y los gastos bajan 850 dólares cada uno y ambos movimientos siguen visibles.",
+      "support": {
+        "title": "LedgerConfluence · Ayuda",
+        "body": "<article><h2>Cotejar un traspaso</h2><p>Elige «Importar CSV» y revisa extractos en una sola divisa. Asigna nombres distintos a las cuentas y comprueba los duplicados. En «Cotejar traspasos», revisa ambas filas y pulsa «Confirmar». El informe mensual muestra los gastos tras descontar reembolsos.</p><p>Confirma el traspaso de 850 dólares del ejemplo. Los ingresos y los gastos bajan 850 dólares cada uno y ambos movimientos siguen visibles.</p><h2>¿Por qué falla la importación?</h2><p>Guarda una copia CSV en UTF-8 con Date, Description y Amount. Usa 2026-06-12 para la fecha y -25.69 para un gasto, sin símbolo de divisa ni separador de miles.</p><h2>¿Por qué falta un traspaso?</h2><p>Comprueba que las cuentas sean distintas, los importes iguales con signos opuestos y las fechas estén separadas por tres días como máximo. Se excluyen los reembolsos y las parejas ya confirmadas.</p><h2>Funciones gratuitas y Pro</h2><p>El cotejo manual, el reparto, los reembolsos, los totales y la exportación mensual en CSV son gratuitos. Pro añade reglas por comercio, plantillas de reparto, recálculo y comparación con el mes anterior. La suscripción mensual o anual se renueva automáticamente. Elige «Restaurar compras» en Pro con la cuenta de Apple que usaste para pagar. Gestiona o cancela en el App Store.</p></article>",
+        "contact": "<aside><p>Indica las versiones de la app y macOS con filas ficticias. Evita enviar extractos, números de cuenta, recibos o credenciales.</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · Privacidad",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Datos del registro</h2><p>La app lee fechas, importes, cuentas, comercios, identificadores y fuentes de los archivos elegidos. Guarda movimientos, categorías, repartos, parejas y reglas en el Mac junto con la copia anterior. Puede conservar archivos dañados al recuperar datos. No hay conexión bancaria, envío del registro, análisis de uso ni sincronización propia en la nube.</p><p>Puedes deshacer una importación de inmediato en la misma sesión. Para borrar el registro local, guarda las copias necesarias, cierra la app y elimina la carpeta LedgerConfluence en Application Support del contenedor de la app. Los originales quedan intactos. Al exportar se crean archivos nuevos en el destino elegido. Tú controlas el uso compartido, la sincronización de esa carpeta y el borrado de las copias.</p><p>Apple gestiona los pagos y la restauración. La app consulta los productos y el estado verificado de la suscripción. GitHub Pages aloja el sitio y puede registrar direcciones IP por seguridad.</p></article>",
+        "contact": "<aside><p>Los mensajes y las direcciones quedan en el buzón de soporte para responder. Solicita su eliminación por correo.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "LedgerConfluence: extratos",
+      "subtitle": "Confira transferências em CSV",
+      "description": "Importe arquivos CSV em UTF-8 na mesma moeda. Confira os lançamentos novos e as possíveis duplicatas. Compare valores opostos de contas diferentes com até três dias de diferença. Só os pares confirmados ficam fora das receitas e despesas.\n\nLocalize o arquivo e o registro de origem, marque reembolsos, divida uma compra entre duas categorias e exporte o mês para um novo CSV gratuitamente.\n\nO Pro salva regras por estabelecimento e proporções de divisão, recalcula meses anteriores e compara as despesas por categoria com o mês anterior. A assinatura mensal ou anual se renova automaticamente até o cancelamento na App Store.\n\nOs dados ficam neste Mac. Não é preciso acessar o banco.",
+      "example": "Confirme a transferência de 850 dólares no exemplo. Receitas e despesas caem 850 dólares cada, e os dois lançamentos continuam disponíveis.",
+      "support": {
+        "title": "LedgerConfluence · Suporte",
+        "body": "<article><h2>Conferir uma transferência</h2><p>Escolha “Importar CSV” e veja a prévia dos extratos na mesma moeda. Dê nomes distintos às contas e confira as duplicatas. Em “Conferir transferências”, compare os lançamentos e clique em “Confirmar”. O relatório mensal mostra as despesas após os reembolsos.</p><p>Confirme a transferência de 850 dólares no exemplo. Receitas e despesas caem 850 dólares cada, e os dois lançamentos continuam disponíveis.</p><h2>Por que a importação falhou?</h2><p>Salve uma cópia CSV em UTF-8 com Date, Description e Amount. Use 2026-06-12 para a data e -25.69 para uma despesa, sem símbolo de moeda nem separador de milhar.</p><h2>Por que a transferência não aparece?</h2><p>Confira se as contas são diferentes, se os valores são iguais com sinais opostos e se as datas estão a até três dias de distância. Reembolsos e pares confirmados ficam fora das sugestões.</p><h2>Recursos gratuitos e Pro</h2><p>A conferência manual, a divisão, os reembolsos, os totais e a exportação mensal em CSV são gratuitos. O Pro inclui regras por estabelecimento, modelos de divisão, recálculo e comparação com o mês anterior. A assinatura mensal ou anual é renovada automaticamente. Em Pro, escolha “Restaurar compras” com a Conta Apple da compra. Gerencie ou cancele na App Store.</p></article>",
+        "contact": "<aside><p>Informe as versões do app e do macOS com exemplos fictícios. Não envie extratos, números de conta, recibos ou credenciais.</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · Privacidade",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Dados e arquivos</h2><p>O app lê datas, valores, contas, estabelecimentos, identificadores e origens dos arquivos escolhidos. Lançamentos, categorias, divisões, pares e regras ficam neste Mac com uma cópia anterior para recuperação. Arquivos danificados também podem ser preservados. Não há conexão bancária, envio do livro, análise de uso ou sincronização própria na nuvem.</p><p>Desfaça uma importação logo após a operação na mesma sessão. Para apagar os dados locais, guarde as cópias necessárias, encerre o app e remova a pasta LedgerConfluence em Application Support no contêiner do app. Os originais permanecem intactos. A exportação cria novos arquivos no destino escolhido. Você controla o compartilhamento, a sincronização da pasta e a exclusão das cópias.</p><p>A Apple cuida do pagamento e da restauração. O app consulta os produtos e o estado verificado da assinatura. O GitHub Pages hospeda o site e pode registrar endereços IP para segurança.</p></article>",
+        "contact": "<aside><p>Mensagens e endereços ficam na caixa de suporte para resposta. Peça a exclusão por e-mail.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "LedgerConfluence 多帳戶明細",
+      "subtitle": "匯入 CSV 對帳，核對內部轉帳",
+      "description": "匯入相同幣別的 UTF-8 CSV，先查看新增及重複項目。不同帳戶間相隔三天以內、同額且方向相反的明細會並排顯示。只有確認配對後才會從收支中排除。\n\n免費查看未分類明細的來源檔名與紀錄編號、標記退款、將一筆消費拆分至兩個類別，並把當月明細另存成 CSV。\n\n訂閱 Pro 可儲存商家分類規則與拆分比例、重算過去月份，逐項比較本月與上月支出。月繳或年繳方案會自動續訂，直到你在 App Store 取消為止。\n\n帳本留在這台 Mac 上，無須登入銀行，也不會連接銀行。",
+      "example": "在範例帳本確認一筆 850 美元的轉帳。當月收入和支出各減少 850 美元，兩筆原始明細仍可查閱。",
+      "support": {
+        "title": "LedgerConfluence · 使用支援",
+        "body": "<article><h2>先核對一筆轉帳</h2><p>選擇「匯入 CSV」，預覽相同幣別的多份帳單。為每個帳戶取不同名稱，檢查重複項目後匯入。在「核對內部轉帳」比對兩側明細，再按「確認配對」。到「每月報表」查看扣除退款後的支出。</p><p>在範例帳本確認一筆 850 美元的轉帳。當月收入和支出各減少 850 美元，兩筆原始明細仍可查閱。</p><h2>無法匯入？</h2><p>請將副本儲存為 UTF-8 CSV，包含 Date、Description、Amount 欄位。日期如 2026-06-12，支出如 -25.69，省略貨幣符號和千分位。</p><h2>找不到配對？</h2><p>請確認兩筆明細來自不同帳戶、金額相等且正負相反、日期相隔最多三天。退款和已配對的明細不會再列入候選。</p><h2>免費功能與訂閱</h2><p>手動配對、拆分、標記退款、查看及輸出當月 CSV 均免費。Pro 月訂閱或年訂閱會自動續訂，提供商家規則、拆分範本、歷史重算和上月比較。使用原購買的 Apple 帳號，在 Pro 頁面選「回復購買項目」。可至 App Store 管理或取消。</p></article>",
+        "contact": "<aside><p>來信請提供 App 和 macOS 版本，僅使用虛構範例。請勿寄送帳單、帳號、收據或登入資料。</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · 隱私權政策",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>帳本和檔案</h2><p>App 從所選檔案讀取日期、金額、帳戶、商家、識別碼和來源。明細、分類、拆分、轉帳配對和規則保留於本機，另存前一份副本以供還原。還原時可能保留損毀的檔案。App 不連線至銀行、不上傳帳本、不蒐集使用分析，也沒有內建雲端同步功能。</p><p>可在本次使用時立即復原剛才的匯入。若要清除本機帳本，請先保留所需副本，結束 App 後移除 App 容器中 Application Support 內的 LedgerConfluence 資料夾。原始檔不變。輸出時只在自選位置新增檔案，分享、資料夾同步及刪除副本由你管理。</p><p>付款及回復由 Apple 處理，App 讀取商品與已驗證的訂閱狀態。本站由 GitHub Pages 託管，GitHub 可能基於安全目的記錄 IP 位址。</p></article>",
+        "contact": "<aside><p>支援信箱保留來信與寄件地址以便回覆，可來信要求刪除。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "LedgerConfluence 계좌 내역",
+      "subtitle": "CSV를 모아 계좌 간 이체 대조",
+      "description": "같은 통화의 UTF-8 CSV 파일을 가져와 새 내역과 중복 항목을 검토하세요. 서로 다른 계좌에서 3일 이내에 같은 금액이 반대로 오간 내역을 보여 줍니다. 확인한 이체만 수입과 지출에서 제외됩니다.\n\n미분류 내역의 원본 파일과 기록 번호를 확인하고 환불을 표시하세요. 한 건을 두 항목으로 나누고 한 달치 내역을 새 CSV로 내보내는 기능도 무료입니다.\n\nPro 구독으로 가맹점 규칙과 분할 비율을 저장하고 과거 내역을 다시 계산하며 지난달과 항목별 지출을 비교할 수 있습니다. 월간 또는 연간 구독은 취소할 때까지 자동 갱신되며 App Store에서 관리합니다.\n\n장부는 이 Mac에 저장됩니다. 은행에 로그인하거나 연결할 필요가 없습니다.",
+      "example": "예시 장부에서 850달러 이체를 확인하면 수입과 지출에서 각각 850달러가 빠집니다. 원래 내역은 양쪽 모두 계속 볼 수 있습니다.",
+      "support": {
+        "title": "LedgerConfluence · 지원",
+        "body": "<article><h2>계좌 간 이체 확인하기</h2><p>‘CSV 가져오기’에서 통화가 같은 명세서를 미리 봅니다. 계좌별로 이름을 다르게 지정하고 중복 내역을 확인합니다. ‘계좌 간 이체 대조’에서 두 내역을 확인한 뒤 ‘이체 확인’을 선택합니다. 월간 보고서에서 환불을 뺀 지출을 볼 수 있습니다.</p><p>예시 장부에서 850달러 이체를 확인하면 수입과 지출에서 각각 850달러가 빠집니다. 원래 내역은 양쪽 모두 계속 볼 수 있습니다.</p><h2>가져오기가 실패하나요?</h2><p>Date, Description, Amount 열을 넣어 UTF-8 CSV 사본을 저장하세요. 날짜는 2026-06-12, 지출은 -25.69처럼 입력합니다. 통화 기호와 자릿수 구분 기호는 빼세요.</p><h2>이체 후보가 보이지 않나요?</h2><p>서로 다른 계좌에서 금액이 같고 부호가 반대이며 날짜 차이가 3일 이내인지 확인하세요. 환불과 이미 대조한 내역은 후보에서 제외됩니다.</p><h2>무료 기능과 Pro</h2><p>수동 대조, 분할, 환불 표시, 월별 집계 및 CSV 내보내기는 무료입니다. 자동 갱신되는 월간 또는 연간 Pro 구독에는 가맹점 규칙, 분할 템플릿, 과거 내역 재계산과 지난달 비교가 포함됩니다. 구입한 Apple 계정으로 Pro에서 ‘구입 항목 복원’을 선택하세요. 구독 관리 및 취소는 App Store에서 할 수 있습니다.</p></article>",
+        "contact": "<aside><p>앱과 macOS 버전을 알려 주시고 예시는 가상 내역으로 작성하세요. 명세서, 계좌 번호, 영수증이나 로그인 정보는 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "LedgerConfluence · 개인정보 처리방침",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>장부와 파일</h2><p>선택한 파일에서 날짜, 금액, 계좌명, 가맹점, 식별자와 출처를 읽습니다. 내역, 분류, 분할, 이체 연결과 규칙은 복구용 이전 사본과 함께 이 Mac에 저장됩니다. 복구 시 손상된 파일도 보관할 수 있습니다. 은행 연결, 장부 업로드, 사용 분석이나 앱 내 클라우드 동기화 기능은 없습니다.</p><p>가져온 직후 같은 세션에서 실행을 취소할 수 있습니다. 로컬 장부를 지우려면 필요한 사본을 보관하고 앱을 종료한 뒤 앱 컨테이너의 Application Support에 있는 LedgerConfluence 폴더를 삭제하세요. 원본은 바뀌지 않습니다. 내보내기는 직접 지정한 위치에 새 파일을 만듭니다. 공유와 폴더 동기화, 사본 삭제는 사용자가 관리합니다.</p><p>Apple이 결제와 복원을 처리하며 앱은 상품 정보와 검증된 구독 상태를 읽습니다. 이 사이트는 GitHub Pages에서 호스팅하며 보안을 위해 IP 주소를 기록할 수 있습니다.</p></article>",
+        "contact": "<aside><p>문의 내용과 발신 주소는 답변을 위해 지원 메일함에 보관합니다. 삭제는 이메일로 요청할 수 있습니다.</p></aside>"
+      }
+    }
+  }
+}

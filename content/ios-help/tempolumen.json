@@ -1,0 +1,117 @@
+{
+  "name": "TempoLumen",
+  "locales": {
+    "en-US": {
+      "title": "TempoLumen: Metronome",
+      "subtitle": "See the beat, build up speed",
+      "support": {
+        "title": "Support",
+        "body": "<section><h2>Practice a tempo change</h2><ol><li>Start at 88 BPM in 4/4.</li><li>Set a target of 108, a step of 4 and four bars per step.</li><li>Tap Start. At the fifth bar you’ll see 92 BPM. Finish practice and tap “I played this tempo cleanly” to mark it in your practice log. This is your own assessment.</li></ol></section><section><h2>If the tempo stays put</h2><p>Check that Start and Target differ. The tempo changes only after the full number of bars. Pause keeps your place.</p></section><section><h2>If the ring doesn’t pulse</h2><p>Steady dial is on by default. The beat markers still move. Reduce Motion also keeps the ring steady. For a silent rehearsal, mute the clicks and open Stand view.</p></section><section><h2>Free practice and Pro</h2><p>Single ramps, sound or silent cues, the log and JSON export are free. Pro adds saved ladders, up to eight linked sections and replay from past weeks. In Settings, use Restore purchases with the Apple Account used to subscribe. Choose Manage to change or cancel a monthly or yearly renewal.</p></section>",
+        "contact": "<aside><h2>Need help?</h2><p>Email the device model, system version and the step where the problem appeared. Leave out scores, logs, receipts and account details.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "body": "<p><time datetime=\"2026-12-30\">December 30, 2026</time></p><section><h2>On your device</h2><p>TempoLumen keeps your settings, draft, saved ladders, practice dates, durations, tempos and personal marks on this device. It plays clicks without accessing the microphone or recording you. There is no tracking or separate account.</p></section><section><h2>Removing and exporting data</h2><p>Swipe left on a practice or saved ladder in Practice log to delete it. Deleting the app removes its local data. There is no built-in sync. Manage backups in device settings. JSON export includes settings, plans and history. Choose local storage to avoid cloud sharing. Exported copies survive app deletion. Manage them and any sharing at the destination.</p></section><section><h2>Apple subscriptions</h2><p>Apple handles payment. StoreKit provides subscription status. The app keeps a local hash to check a previously verified purchase. Restoring purchases does not restore your log. Deleting the app does not cancel renewal.</p></section><section><h2>Email and hosting</h2><p>GitHub Pages hosts these pages and may log visitor IP addresses for security. This is separate from app use.</p></section>",
+        "contact": "<aside><h2>Privacy questions</h2><p>Your email address and message are used to answer you. Please omit personal records and payment information.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "TempoLumen 节拍器",
+      "subtitle": "按小节渐速，谱架大屏静音跟拍",
+      "support": {
+        "title": "使用帮助",
+        "body": "<section><h2>练一段渐速</h2><ol><li>选 4/4 拍，起速设为 88 BPM，目标 108，每级加 4，每级练 4 小节。</li><li>开始后，第 5 小节会切到 92 BPM。</li><li>结束时轻点「我已稳住这个速度」，就能在练习记录中看到自己的达标标记。演奏效果由你判断。</li></ol></section><section><h2>速度一直没变</h2><p>检查起速和目标是否相同。练完设定的小节数后才会变速。暂停会保留当前拍位。</p></section><section><h2>表盘外圈没有闪动</h2><p>「表盘无闪烁」默认开启，仍会显示拍位。系统「减弱动态效果」也会停止脉冲。在谱架上想安静跟拍，可以静音再放大表盘。</p></section><section><h2>免费练习与 Pro</h2><p>单段渐速、声音或静音跟拍、查记录和导出 JSON 均免费。Pro 可保存阶梯、串联最多八段并按周载入旧练习。在设置中用原订阅的 Apple 账户「恢复购买」。要更改或取消月度或年度续订，请点「管理订阅」。</p></section>",
+        "contact": "<aside><h2>需要帮助？</h2><p>来信请说明设备型号、系统版本和遇到问题的步骤。请勿附上乐谱、练习记录、收据或账户资料。</p></aside>"
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "body": "<p><time datetime=\"2026-12-30\">2026 年 12 月 30 日</time></p><section><h2>设备上的数据</h2><p>TempoLumen 在本机保存设置、当前草稿、已存阶梯、练习日期、时长、速度和自评标记。播放节拍声无需麦克风。应用不录音、不跟踪，也不要求另行注册。</p></section><section><h2>清除、备份和导出</h2><p>在「练习记录」中左滑可删除单条记录或已存阶梯。删除应用会移除本机应用数据。应用没有内置同步功能，系统备份由你在设备设置中管理。导出的 JSON 包含设置、计划和历史。若不想上传云端，请选本机位置。删除应用后副本仍在，请在保存位置另行删除或停止共享。</p></section><section><h2>Apple 订阅</h2><p>Apple 处理付款，应用通过 StoreKit 核验订阅，在本机保存一份摘要以比对先前已核验的购买。恢复购买不会还原练习记录。删除应用不会取消续订。</p></section><section><h2>邮件和网页托管</h2><p>本站由 GitHub Pages 托管。访问网页时，托管方可能出于安全需要记录 IP 地址，这与本机练习分开。</p></section>",
+        "contact": "<aside><h2>隐私咨询</h2><p>我们使用你的邮件地址和来信内容回复问题。请勿发送个人记录或支付信息。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "TempoLumen: Metronom",
+      "subtitle": "Im Takt das Tempo steigern",
+      "support": {
+        "title": "Hilfe",
+        "body": "<section><h2>Schrittweise schneller spielen</h2><ol><li>Wähle 4/4, beginne mit 88 BPM und setze das Ziel auf 108.</li><li>Stelle 4 BPM pro Schritt und vier Takte je Stufe ein.</li><li>Starte die Übung. Ab Takt fünf siehst du 92 BPM. Tippe nach dem Beenden auf „Sicher gespielt“. So hältst du deine eigene Einschätzung im Übungsprotokoll fest.</li></ol></section><section><h2>Das Tempo bleibt gleich</h2><p>Prüfe, ob Start und Ziel verschieden sind. Erst nach allen Takten einer Stufe wechselt das Tempo. Bei einer Pause bleibt die Position erhalten.</p></section><section><h2>Der Ring pulsiert nicht</h2><p>„Ruhige Anzeige“ ist anfangs aktiv. Die Schläge bleiben sichtbar. Auch „Bewegung reduzieren“ hält den Ring ruhig. Für eine stille Probe schalte den Klick aus und vergrößere die Anzeige.</p></section><section><h2>Kostenlos üben und Pro nutzen</h2><p>Eine Tempofolge, hörbare und stille Taktanzeige, Protokoll und JSON-Export sind kostenlos. Mit Pro speicherst du Folgen, verbindest bis zu acht Abschnitte und lädst frühere Übungen. Wähle in den Einstellungen „Käufe wiederherstellen“ mit dem ursprünglichen Apple Account. Unter „Verwalten“ kannst du dein Monats- oder Jahresabo ändern oder kündigen.</p></section>",
+        "contact": "<aside><h2>Fragen zur App?</h2><p>Nenne Gerät, Systemversion und den letzten Schritt vor dem Fehler. Sende keine Noten, Protokolle, Belege oder Kontodaten.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "body": "<p><time datetime=\"2026-12-30\">30. Dezember 2026</time></p><section><h2>Auf dem Gerät</h2><p>TempoLumen speichert Einstellungen, Entwurf, Folgen, Übungszeiten, Dauer, Tempo und eigene Markierungen auf dem Gerät. Der Klick benötigt kein Mikrofon. Die App nimmt keinen Ton auf, nutzt kein Tracking und verlangt kein eigenes Konto.</p></section><section><h2>Löschen und exportieren</h2><p>Wische im Übungsprotokoll auf einer Übung oder gespeicherten Folge nach links, um sie zu löschen. Beim Löschen der App werden ihre lokalen Daten entfernt. Die App synchronisiert nichts selbst. Backups verwaltest du in den Geräteeinstellungen. Der JSON-Export enthält Einstellungen, Pläne und Verlauf. Wähle für eine Kopie ohne Cloud einen lokalen Speicherort. Exporte bleiben nach Löschen der App erhalten. Lösche sie oder beende Freigaben am Zielort.</p></section><section><h2>Abonnements bei Apple</h2><p>Apple wickelt Zahlungen ab. StoreKit liefert den Abostatus. Ein lokaler Prüfwert dient zum Abgleich mit einem zuvor bestätigten Kauf. Die Wiederherstellung lädt kein Protokoll. Das Löschen der App beendet kein Abo.</p></section><section><h2>E-Mail und Website</h2><p>GitHub Pages hostet die Seiten und kann beim Besuch aus Sicherheitsgründen IP-Adressen protokollieren. Das ist vom Üben in der App getrennt.</p></section>",
+        "contact": "<aside><h2>Fragen zum Datenschutz</h2><p>Wir nutzen deine E-Mail-Adresse und Nachricht für die Antwort. Bitte sende keine persönlichen Aufzeichnungen oder Zahlungsdaten.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "TempoLumen: Metrónomo",
+      "subtitle": "Sube el tempo por compases",
+      "support": {
+        "title": "Ayuda",
+        "body": "<section><h2>Practica un cambio de tempo</h2><ol><li>Elige 4/4 y empieza a 88 BPM.</li><li>Fija el objetivo en 108, el paso en 4 BPM y cuatro compases por paso.</li><li>Inicia la práctica. En el quinto compás verás 92 BPM. Al terminar, pulsa «Lo toqué con precisión» para guardar tu propia valoración en el registro.</li></ol></section><section><h2>El tempo no cambia</h2><p>Comprueba que el tempo inicial y el objetivo sean distintos. Debes completar todos los compases del paso. La pausa mantiene la posición.</p></section><section><h2>La esfera no pulsa</h2><p>«Esfera fija» viene activada. Las marcas de pulso siguen avanzando. «Reducir movimiento» también detiene la animación del aro. Para ensayar en silencio, silencia el clic y amplía la esfera.</p></section><section><h2>Práctica gratuita y Pro</h2><p>La progresión de un tramo, las señales visuales o sonoras, el registro y la exportación JSON son gratuitos. Pro permite guardar rutinas, enlazar hasta ocho tramos y retomar sesiones de semanas anteriores. En Ajustes, pulsa «Restaurar compras» con la cuenta de Apple original. En «Gestionar» puedes cambiar o cancelar la renovación mensual o anual.</p></section>",
+        "contact": "<aside><h2>¿Necesitas ayuda?</h2><p>Indica el modelo, la versión del sistema y el paso que falló. No envíes partituras, registros, recibos ni datos de tu cuenta.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidad",
+        "body": "<p><time datetime=\"2026-12-30\">30 de diciembre de 2026</time></p><section><h2>Datos del dispositivo</h2><p>TempoLumen guarda aquí los ajustes, el borrador, las rutinas, las fechas, la duración, el tempo y tus valoraciones. El clic no utiliza el micrófono. La app no graba audio, no realiza seguimiento ni exige una cuenta propia.</p></section><section><h2>Eliminación y exportación</h2><p>En Registro de práctica, desliza a la izquierda una sesión o rutina guardada para borrarla. Al eliminar la app se borran sus datos locales. No hay sincronización integrada. Gestiona las copias de seguridad en los ajustes del dispositivo. El JSON incluye ajustes, planes e historial. Guarda el archivo en el dispositivo para evitar la nube. Las copias exportadas se conservan al eliminar la app. Bórralas o deja de compartirlas desde el destino elegido.</p></section><section><h2>Suscripciones de Apple</h2><p>Apple procesa el pago y StoreKit comunica el estado. Un resumen digital local permite cotejar una compra verificada. Restaurar compras no recupera el registro. Eliminar la app no cancela la suscripción.</p></section><section><h2>Correo y alojamiento</h2><p>GitHub Pages aloja estas páginas y puede registrar la dirección IP de las visitas por seguridad, al margen del uso de la app.</p></section>",
+        "contact": "<aside><h2>Consultas de privacidad</h2><p>Usamos tu dirección de correo y el mensaje para responderte. Evita incluir registros personales o datos de pago.</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "TempoLumen : Métronome",
+      "subtitle": "Accélérez par paliers",
+      "support": {
+        "title": "Assistance",
+        "body": "<section><h2>Accélérer par paliers</h2><ol><li>Choisissez une mesure à 4/4.</li><li>Partez de 88 BPM, visez 108 et réglez l’écart sur 4 BPM avec quatre mesures par palier.</li><li>Lancez l’exercice. À la cinquième mesure, le cadran passe à 92 BPM. À la fin, touchez « Je maîtrise ce tempo » pour noter votre propre appréciation dans le carnet.</li></ol></section><section><h2>Le tempo reste constant</h2><p>Vérifiez que la cible diffère du tempo de départ. Chaque palier doit durer le nombre de mesures prévu. Une pause conserve votre position.</p></section><section><h2>Le cadran ne pulse pas</h2><p>« Cadran fixe » est activé par défaut. Les repères de temps restent visibles. « Réduire les animations » immobilise aussi l’anneau. Pour répéter en silence, coupez le clic et agrandissez le cadran.</p></section><section><h2>Accès gratuit et Pro</h2><p>La progression sur une section, les repères visuels et sonores, le carnet et l’export JSON sont gratuits. Pro permet de conserver des séquences, d’enchaîner jusqu’à huit sections et de reprendre une séance passée. Dans les réglages, choisissez « Restaurer les achats » avec le compte Apple utilisé à l’achat. « Gérer » permet de modifier ou de résilier l’abonnement mensuel ou annuel.</p></section>",
+        "contact": "<aside><h2>Besoin d’aide ?</h2><p>Indiquez le modèle, la version du système et l’étape concernée. Évitez les partitions, carnets, reçus et identifiants.</p></aside>"
+      },
+      "privacy": {
+        "title": "Confidentialité",
+        "body": "<p><time datetime=\"2026-12-30\">30 décembre 2026</time></p><section><h2>Sur votre appareil</h2><p>TempoLumen conserve les réglages, le brouillon, les séquences, les dates, la durée, le tempo et vos appréciations sur cet appareil. Le clic n’utilise pas le micro. L’app ne vous enregistre pas, ne vous suit pas et ne demande aucun compte dédié.</p></section><section><h2>Effacement et export</h2><p>Dans le carnet de pratique, balayez une séance ou une séquence vers la gauche pour la supprimer. Supprimer l’app efface ses données locales. Aucune synchronisation n’est intégrée. Gérez les sauvegardes dans les réglages de l’appareil. Le fichier JSON contient les réglages, les plans et l’historique. Choisissez un emplacement local pour éviter le nuage. Les copies exportées restent après suppression de l’app. Supprimez-les ou interrompez leur partage à l’emplacement choisi.</p></section><section><h2>Abonnements Apple</h2><p>Apple traite les paiements. StoreKit indique l’état de l’abonnement. Une empreinte locale permet de reconnaître un achat déjà vérifié. Restaurer les achats ne récupère pas le carnet. Supprimer l’app ne résilie pas l’abonnement.</p></section><section><h2>Courriel et hébergement</h2><p>GitHub Pages héberge ces pages et peut enregistrer les adresses IP des visiteurs à des fins de sécurité, indépendamment de l’utilisation de l’app.</p></section>",
+        "contact": "<aside><h2>Questions sur la confidentialité</h2><p>Votre adresse et votre message servent à vous répondre. N’incluez ni notes personnelles ni données de paiement.</p></aside>"
+      }
+    },
+    "it": {
+      "title": "TempoLumen: Metronomo",
+      "subtitle": "Aumenta il tempo a ogni fase",
+      "support": {
+        "title": "Assistenza",
+        "body": "<section><h2>Aumenta il tempo per gradi</h2><ol><li>Scegli 4/4 e parti da 88 BPM.</li><li>Imposta un obiettivo di 108, un passo di 4 BPM e quattro battute per passo.</li><li>Avvia lo studio. Alla quinta battuta leggerai 92 BPM. Alla fine tocca «Ho suonato con precisione» per annotare la tua valutazione nel diario.</li></ol></section><section><h2>Il tempo resta costante</h2><p>Controlla che il tempo iniziale e l’obiettivo siano diversi. Il tempo cambia dopo tutte le battute del passo. La pausa mantiene la posizione.</p></section><section><h2>L’anello non pulsa</h2><p>«Quadrante fisso» è attivo all’inizio. I segni dei battiti continuano ad avanzare. Anche «Riduci movimento» ferma la pulsazione. Per provare in silenzio disattiva il clic e ingrandisci il quadrante.</p></section><section><h2>Studio gratuito e Pro</h2><p>Una progressione singola, i segnali sonori e visivi, il diario e l’esportazione JSON sono gratuiti. Pro consente di salvare sequenze, unire fino a otto sezioni e riprendere esercizi delle settimane precedenti. Nelle impostazioni usa «Ripristina acquisti» con l’Apple Account originale. Con «Gestisci» puoi modificare o disdire l’abbonamento mensile o annuale.</p></section>",
+        "contact": "<aside><h2>Serve aiuto?</h2><p>Indica il modello, la versione del sistema e il passaggio interessato. Non inviare spartiti, diari, ricevute o dati dell’account.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "body": "<p><time datetime=\"2026-12-30\">30 dicembre 2026</time></p><section><h2>Sul dispositivo</h2><p>TempoLumen conserva qui impostazioni, bozza, sequenze, date, durata, tempo e valutazioni personali. Il clic non richiede il microfono. L’app non registra audio, non effettua tracciamento e non richiede un account dedicato.</p></section><section><h2>Eliminazione ed esportazione</h2><p>Nel diario di studio scorri verso sinistra su una sessione o sequenza per eliminarla. Eliminando l’app rimuovi i dati locali. Non c’è sincronizzazione integrata. Gestisci i backup nelle impostazioni del dispositivo. Il file JSON comprende impostazioni, piani e cronologia. Scegli una posizione locale per evitare il cloud. Le copie esportate restano dopo la rimozione dell’app. Eliminale o interrompi la condivisione nella destinazione scelta.</p></section><section><h2>Abbonamenti Apple</h2><p>Apple gestisce il pagamento e StoreKit comunica lo stato dell’abbonamento. Un’impronta digitale locale permette di confrontare un acquisto già verificato. Il ripristino non recupera il diario. Eliminare l’app non annulla il rinnovo.</p></section><section><h2>Email e sito</h2><p>Il sito è ospitato da GitHub Pages, che può registrare gli indirizzi IP dei visitatori per sicurezza, separatamente dall’uso dell’app.</p></section>",
+        "contact": "<aside><h2>Domande sulla privacy</h2><p>Usiamo il tuo indirizzo e il messaggio per risponderti. Non includere appunti personali o dati di pagamento.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "TempoLumen メトロノーム",
+      "subtitle": "小節ごとにテンポアップ、無音でも拍が見える",
+      "support": {
+        "title": "サポート",
+        "body": "<section><h2>少しずつテンポを上げる</h2><ol><li>4/4 拍子で開始を 88 BPM、目標を 108 BPM にします。</li><li>変化幅を 4、各段の小節数を 4 にして再生すると、5 小節目で 92 BPM に変わります。</li><li>練習を終えたら「このテンポで弾けた」をタップします。自分で判断した達成度を練習記録に残せます。</li></ol></section><section><h2>テンポが変わらないとき</h2><p>開始と目標が同じ値になっていないか確認してください。各段の小節をすべて終えるとテンポが変わります。一時停止しても位置は保たれます。</p></section><section><h2>外側のリングが点滅しないとき</h2><p>初期設定は「点滅なし」です。拍の位置は引き続き表示されます。システムで「視差効果を減らす」を有効にしてもリングは動きません。静かに練習するにはクリック音を消し、表示を拡大します。</p></section><section><h2>無料の機能と Pro</h2><p>単一区間のテンポ変更、音や表示による拍の確認、練習記録の閲覧、JSON の書き出しは無料です。Pro では段階練習の保存、最大 8 区間の連結、過去の週の練習の呼び出しができます。購入時の Apple Account で設定の「購入を復元」を選んでください。月額・年額プランの変更や解約は「管理」から行えます。</p></section>",
+        "contact": "<aside><h2>お問い合わせ</h2><p>端末の機種、OS のバージョン、問題が起きた手順をお知らせください。楽譜、練習記録、領収書、アカウント情報は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "プライバシー",
+        "body": "<p><time datetime=\"2026-12-30\">2026年12月30日</time></p><section><h2>端末に保存する内容</h2><p>TempoLumen は設定、編集中のプラン、保存した段階練習、練習日時、所要時間、テンポ、自己評価を端末内に保存します。クリック音の再生にマイクは使用しません。録音やトラッキングは行わず、独自のアカウント登録も不要です。</p></section><section><h2>削除と書き出し</h2><p>練習記録で項目や保存した段階練習を左にスワイプすると削除できます。アプリを削除すると端末内のアプリデータも消えます。アプリ独自の同期機能はありません。バックアップは端末の設定で管理してください。JSON には設定、プラン、履歴が含まれます。クラウドを使わない場合は端末内を選びます。書き出したファイルはアプリを削除しても残るため、保存先で削除や共有の解除を行ってください。</p></section><section><h2>Apple のサブスクリプション</h2><p>支払いは Apple が処理し、StoreKit で契約状態を確認します。以前に確認できた購入と照合するためのハッシュ値を端末に保存します。購入を復元しても練習記録は戻りません。アプリの削除だけでは解約されません。</p></section><section><h2>メールとウェブサイト</h2><p>このサイトは GitHub Pages で運営しています。アプリの利用とは別に、ページ閲覧時に安全対策のため IP アドレスが記録される場合があります。</p></section>",
+        "contact": "<aside><h2>プライバシーに関するお問い合わせ</h2><p>メールアドレスと本文は返信のために使用します。個人の記録や決済情報は記載しないでください。</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "TempoLumen: Metrônomo",
+      "subtitle": "Acelere a cada sequência",
+      "support": {
+        "title": "Suporte",
+        "body": "<section><h2>Aumente o andamento aos poucos</h2><ol><li>Escolha 4/4 e comece com 88 BPM.</li><li>Defina a meta de 108, a variação de 4 BPM e quatro compassos por etapa.</li><li>Inicie o treino. No quinto compasso, o mostrador passa para 92 BPM. Ao terminar, toque em “Toquei com precisão” para registrar sua própria avaliação no histórico.</li></ol></section><section><h2>O andamento não muda</h2><p>Veja se a meta é diferente do andamento inicial. A mudança ocorre depois de todos os compassos da etapa. A pausa mantém sua posição.</p></section><section><h2>O anel não pulsa</h2><p>“Mostrador fixo” vem ativado. As marcas dos tempos continuam avançando. “Reduzir Movimento” também mantém o anel parado. Para ensaiar em silêncio, desative o clique e amplie o mostrador.</p></section><section><h2>Treino gratuito e Pro</h2><p>A progressão em uma seção, os sinais visuais e sonoros, o histórico e a exportação em JSON são gratuitos. Com o Pro, você salva séries, combina até oito seções e retoma treinos de semanas anteriores. Nos ajustes, use “Restaurar compras” com a Conta Apple da assinatura. Em “Gerenciar”, altere ou cancele a renovação mensal ou anual.</p></section>",
+        "contact": "<aside><h2>Precisa de ajuda?</h2><p>Informe o modelo, a versão do sistema e a etapa em que ocorreu o problema. Não envie partituras, históricos, recibos ou dados da conta.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidade",
+        "body": "<p><time datetime=\"2026-12-30\">30 de dezembro de 2026</time></p><section><h2>Dados no aparelho</h2><p>O TempoLumen guarda ajustes, rascunho, séries, datas, duração, andamento e avaliações pessoais neste aparelho. O clique não usa o microfone. O app não grava áudio, não rastreia você e não exige cadastro próprio.</p></section><section><h2>Exclusão e exportação</h2><p>No histórico, deslize um treino ou série para a esquerda para apagar. Apagar o app remove os dados locais. Não há sincronização integrada. Gerencie os backups nos ajustes do aparelho. O JSON inclui ajustes, planos e histórico. Escolha uma pasta local para evitar a nuvem. As cópias exportadas continuam disponíveis após apagar o app. Apague os arquivos ou encerre o compartilhamento no destino.</p></section><section><h2>Assinaturas da Apple</h2><p>A Apple processa pagamentos e o StoreKit informa a situação da assinatura. O app guarda um resumo digital local para conferir uma compra já verificada. Restaurar compras não recupera o histórico. Apagar o app não cancela a renovação.</p></section><section><h2>E-mail e hospedagem</h2><p>O GitHub Pages hospeda estas páginas e pode registrar o IP de visitantes por segurança, separadamente do uso do app.</p></section>",
+        "contact": "<aside><h2>Dúvidas sobre privacidade</h2><p>Usamos seu endereço de e-mail e a mensagem para responder. Não inclua registros pessoais ou dados de pagamento.</p></aside>"
+      }
+    }
+  }
+}

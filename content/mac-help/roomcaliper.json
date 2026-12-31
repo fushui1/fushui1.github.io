@@ -1,0 +1,149 @@
+{
+  "name": "RoomCaliper",
+  "locales": {
+    "en-US": {
+      "title": "RoomCaliper: Room Planner",
+      "subtitle": "Compare layouts to scale",
+      "description": "Try the desk against another wall before you move it. Enter the width and depth of a rectangular room, lock the walls, then arrange your furniture from above. Click again to select the next piece in a stack, or pick its numbered layer. Switch between inches and centimeters without resizing your work.\n\nCreate independent versions, check for overlaps and edges outside the room, and export a scaled layout with a furniture list for free.\n\nRoomCaliper Pro adds a reusable furniture library with linked sizes, copies for other clients and a report on new and resolved conflicts. Choose monthly or yearly billing. Subscriptions renew automatically until canceled.\n\nLayouts are saved locally on this Mac. Verify measurements on site before buying furniture. For layout planning only.",
+      "example": "Place a 210 × 90 cm sofa in a 480 × 360 cm room. Open Reading nook to see where the armchair overlaps the coffee table.",
+      "support": {
+        "title": "Support for RoomCaliper",
+        "body": "<article><h2>Getting started</h2><p>Select a piece in Layers and enter its width and depth. Press Return. Use Export PDF to save a copy with a scale bar and a numbered furniture list. Check measurements on site before buying.</p><h2>Two common issues</h2><p>Can’t edit a wall? Select the walls in Layers and unlock them first. Create a new version before shortening a wall to keep your earlier layout.</p><p>Can’t select a piece underneath another? Click the overlap repeatedly or choose the numbered item in Layers. Use the arrow keys to adjust it.</p><h2>Subscriptions</h2><p>Editing, versions, overlap checks and the basic PDF stay free. Monthly or yearly Pro renews automatically until canceled. It adds linked furniture sizes, reuse for another client and changes in conflicts between versions. With the original Apple Account, choose Restore Purchases. Use Manage Subscription to cancel.</p></article>",
+        "contact": "<aside><h2>Contact</h2><p>Email <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Support%20for%20RoomCaliper\">aiprocessingrobot@gmail.com</a> with the app and macOS versions and steps using a made-up room. Omit addresses, client names, floor plans, receipts and account details.</p></aside>"
+      },
+      "privacy": {
+        "title": "RoomCaliper privacy",
+        "body": "<article><p><time datetime=\"2026-12-30\">Updated December 30, 2026</time></p><h2>What stays on this Mac</h2><p>Room and client labels, dimensions, positions, locks, versions, units and saved furniture stay in the app’s local storage. RoomCaliper does not upload layouts, track you or collect analytics. It has no layout sync to turn off.</p><p>To clear all local plans, first save copies you need and quit the app. In the app container’s Application Support/RoomCaliper folder, remove Layouts.json, its .previous backup and any .damaged recovery files. This also removes saved furniture. Check separate Mac backups independently.</p><h2>Files and purchases</h2><p>The app uses the file access you grant in the save dialog. PDFs may include labels and dimensions. They stay at the chosen location until you remove them. Sharing or saving in a synced folder is your choice and subject to that service’s settings. Apple handles payment and subscription management. RoomCaliper checks StoreKit prices and verified access. Clearing files does not cancel a subscription.</p><h2>Email and web hosting</h2><p>GitHub Pages hosts these pages and may log IP addresses for security.</p></article>",
+        "contact": "<aside><p>Email to <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20privacy\">aiprocessingrobot@gmail.com</a> includes your address and message. These stay in the support mailbox to handle your request. You can ask for deletion there.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "RoomCaliper 家具布局与尺寸规划",
+      "subtitle": "按实测尺寸摆家具，对比两版房间方案",
+      "description": "先输入矩形房间的长宽，锁住墙体，再摆放书桌、书柜和沙发。家具叠在一起时，连续点按即可逐层选中，也能直接按编号选图层。切换厘米和英寸时，原尺寸保持不变。\n\n免费创建独立版本，检查重叠和越界，导出附家具尺寸清单与标尺的 PDF。\n\nRoomCaliper Pro 可保存常用家具并关联尺寸，为不同客户复用布局，还能列出两版之间新增和已解决的冲突。按月或按年订阅，取消前自动续订。\n\n布局保存在这台 Mac 上。仅供摆放参考，购买家具前请现场复尺。",
+      "example": "在 480 × 360 cm 的房间里放入 210 × 90 cm 的沙发。打开阅读角，查看单人椅与茶几重叠的位置。",
+      "support": {
+        "title": "RoomCaliper 使用支持",
+        "body": "<article><h2>从一间房开始</h2><p>在“图层”里选家具，输入宽度和进深后按回车。“导出 PDF”会生成带标尺和编号清单的副本。购买家具前请现场复尺。</p><h2>常见问题</h2><p>墙长无法修改？先在图层中选墙并解锁。想保留原布局，请先点“新建版本”，再缩短墙面。</p><p>点不到下层家具？在重叠处连续点按，或从图层中按编号选择，再用方向键微调。</p><h2>订阅与恢复</h2><p>基础编辑、新建版本、重叠检查和基础 PDF 导出免费。Pro 可联动家具尺寸、为其他客户复用方案并对比两版新增和解决的冲突。月订阅或年订阅会自动续订，直至取消。使用原购买的 Apple 账户，点“恢复购买”。如需取消，请打开“管理订阅”。</p></article>",
+        "contact": "<aside><h2>联系</h2><p>请发邮件至 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8C%81\">aiprocessingrobot@gmail.com</a>，写明应用及 macOS 版本，用虚构房间说明操作步骤。请勿发送住址、客户姓名、平面图、收据或账户资料。</p></aside>"
+      },
+      "privacy": {
+        "title": "RoomCaliper 隐私说明",
+        "body": "<article><p><time datetime=\"2026-12-30\">更新于 2026 年 12 月 30 日</time></p><h2>本机数据与清除</h2><p>房间与客户名称、尺寸、位置、锁定状态、版本、单位和常用家具保存在本机应用数据中。RoomCaliper 不上传布局，不跟踪用户，也不收集使用分析数据。应用没有布局同步功能，无需关闭同步。</p><p>要清除全部本地方案，请先另存需要的资料并退出应用。在应用容器的 Application Support/RoomCaliper 目录中移除 Layouts.json、其 .previous 备份和可能存在的 .damaged 损坏存档。常用家具也会随之清除。Mac 的其他备份需单独管理。</p><h2>文件与订阅</h2><p>应用使用你在保存对话框中授予的文件访问权限。PDF 可能含有名称与尺寸，会保留在所选位置，需另行移除。是否分享或存入同步文件夹由你决定，相关服务按其设置处理。Apple 处理付款和订阅管理，应用通过 StoreKit 查询价格并核对已验证的权益。清除文件不会取消订阅。</p><h2>邮件与网站</h2><p>网页由 GitHub Pages 托管，可能出于安全目的记录 IP 地址。</p></article>",
+        "contact": "<aside><p>发到 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%E9%9A%90%E7%A7%81%E8%AF%B4%E6%98%8E\">aiprocessingrobot@gmail.com</a> 的联系邮箱和邮件内容会留在支持邮箱中用于答复，可通过同一地址请求删除。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "RoomCaliper: Raumplaner",
+      "subtitle": "Möbel maßstäblich platzieren",
+      "description": "Gib Breite und Tiefe des rechteckigen Raums ein und sperre die Wände. Verschiebe die Möbel in der Draufsicht. Bei Überlagerungen wählst du mit jedem Klick die nächste Ebene oder direkt die passende Nummer. Ein Wechsel zwischen cm und Zoll ändert die Maße nicht.\n\nLege kostenlos unabhängige Varianten an. Prüfe, wo sich Möbel überschneiden oder über die Wand hinausragen. Exportiere den Plan mit Maßstab und Möbelliste als PDF.\n\nMit RoomCaliper Pro speicherst du Möbel mit verknüpften Maßen, kopierst Entwürfe für andere Kunden und siehst neue und gelöste Konflikte im Vergleich. Das Monats- oder Jahresabo verlängert sich automatisch bis zur Kündigung.\n\nEntwürfe bleiben auf diesem Mac. Die Pläne dienen der Einrichtung. Bitte vor dem Kauf vor Ort nachmessen.",
+      "example": "Stelle ein Sofa mit 210 × 90 cm in einen Raum von 480 × 360 cm. In der Leseecke siehst du, wo sich Sessel und Couchtisch überschneiden.",
+      "support": {
+        "title": "Hilfe zu RoomCaliper",
+        "body": "<article><h2>Erste Schritte</h2><p>Wähle ein Möbelstück unter „Ebenen“, gib Breite und Tiefe ein und drücke die Eingabetaste. „PDF exportieren“ speichert eine Kopie mit Maßstabsleiste und nummerierter Möbelliste. Miss vor dem Kauf vor Ort nach.</p><h2>Zwei häufige Fragen</h2><p>Die Wandlänge lässt sich nicht ändern? Wähle die Wände unter „Ebenen“ und entsperre sie. Lege vor dem Kürzen eine neue Version an, um den alten Plan zu behalten.</p><p>Ein Möbelstück ist verdeckt? Klicke mehrmals auf die Überlappung oder wähle die Nummer in den Ebenen. Mit den Pfeiltasten kannst du es verschieben.</p><h2>Abos und Wiederherstellung</h2><p>Bearbeiten, Versionen, Prüfung auf Überlappungen und einfacher PDF-Export sind kostenlos. Pro verknüpft Möbelmaße, übernimmt Pläne für andere Kunden und vergleicht Konflikte. Das Monats- oder Jahresabo verlängert sich bis zur Kündigung automatisch. Wähle mit dem ursprünglichen Apple Account „Käufe wiederherstellen“. Kündigen kannst du über „Abo verwalten“.</p></article>",
+        "contact": "<aside><h2>Kontakt</h2><p>Schreibe an <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Hilfe%20zu%20RoomCaliper\">aiprocessingrobot@gmail.com</a>. Nenne App- und macOS-Version und verwende einen erfundenen Raum. Schicke keine Adressen, Kundennamen, Grundrisse, Belege oder Kontodaten.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutz bei RoomCaliper",
+        "body": "<article><p><time datetime=\"2026-12-30\">Stand 30. Dezember 2026</time></p><h2>Daten auf diesem Mac</h2><p>Raum- und Kundennamen, Maße, Positionen, Sperren, Versionen, Einheiten und gespeicherte Möbel bleiben lokal. RoomCaliper lädt keine Pläne hoch und erfasst weder Tracking- noch Analysedaten. Es gibt keine Plansynchronisierung, die du ausschalten müsstest.</p><p>Sichere vor dem Löschen alle benötigten Pläne und beende die App. Entferne im App-Container unter Application Support/RoomCaliper die Datei Layouts.json, die Sicherung mit .previous und etwaige .damaged-Dateien. Damit löschst du auch gespeicherte Möbel. Verwalte weitere Mac-Backups getrennt.</p><h2>Dateien und Käufe</h2><p>Du erlaubst den Dateizugriff beim Sichern. PDFs können Namen und Maße enthalten und bleiben am gewählten Ort, bis du sie löschst. Wenn du sie teilst oder in einem synchronisierten Ordner sicherst, gelten die Einstellungen dieses Dienstes. Apple wickelt Zahlungen und Abos ab. Die App prüft über StoreKit Preise und bestätigte Ansprüche. Das Löschen von Dateien kündigt kein Abo.</p><h2>E-Mail und Website</h2><p>GitHub Pages hostet diese Seiten und kann aus Sicherheitsgründen IP-Adressen protokollieren.</p></article>",
+        "contact": "<aside><p>Anfragen an <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Datenschutz%20bei%20RoomCaliper\">aiprocessingrobot@gmail.com</a> bleiben mit Adresse und Nachricht zur Bearbeitung im Supportpostfach. Dort kannst du auch die Löschung beantragen.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "RoomCaliper 家具配置・間取りプランナー",
+      "subtitle": "実寸で家具を置いてレイアウトを比較",
+      "description": "長方形の部屋の幅と奥行きを入力し、壁をロック。家具を真上から見て動かせます。重なった家具は繰り返しクリックするか、番号付きのレイヤーから選べます。cmとインチを切り替えても寸法は変わりません。\n\n別案の作成、家具の重なりやはみ出しの確認、寸法一覧と縮尺バー付きのPDF書き出しは無料です。\n\nRoomCaliper Proでは、よく使う家具の保存と寸法の連動、別の顧客向けの複製、2案を比べて新たな干渉や解消した干渉を確認できます。月額または年額で、解約するまで自動更新されます。\n\nデータはこのMac内に保存されます。家具配置の検討用です。購入前に現地で寸法をご確認ください。",
+      "example": "480 × 360 cm の部屋に 210 × 90 cm のソファを置きます。読書コーナーの案を開くと、アームチェアとローテーブルの重なりを確認できます。",
+      "support": {
+        "title": "RoomCaliper サポート",
+        "body": "<article><h2>使い始める</h2><p>「レイヤー」で家具を選び、幅と奥行きを入力して Return キーを押します。「PDFを書き出す」で縮尺バーと番号付きの家具一覧を保存できます。購入前に現地で再度採寸してください。</p><h2>よくある質問</h2><p>壁の長さを変えられない場合は、レイヤーで壁を選び、ロックを解除します。元の配置を残すには、壁を短くする前に「別案を作成」を選びます。</p><p>下の家具を選べない場合は、重なった位置を何度かクリックするか、レイヤーで番号を選びます。矢印キーで微調整できます。</p><h2>サブスクリプション</h2><p>基本編集、別案の作成、重なりの確認、基本のPDF出力は無料です。Proでは家具の寸法を連動させ、別の顧客向けに配置を複製し、2案の干渉の変化を比較できます。月額または年額で、解約するまで自動更新されます。購入時のApple Accountで「購入を復元」を選びます。解約は「サブスクリプションを管理」から行います。</p></article>",
+        "contact": "<aside><h2>お問い合わせ</h2><p>アプリとmacOSのバージョン、架空の部屋での手順を <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\">aiprocessingrobot@gmail.com</a> までお送りください。住所、顧客名、間取り図、領収書、アカウント情報は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "RoomCaliper プライバシー",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026年12月30日更新</time></p><h2>このMacに保存する情報</h2><p>部屋名、顧客名、寸法、位置、ロック状態、別案、単位、保存した家具はMac内に保管されます。RoomCaliperは配置をアップロードせず、追跡や利用分析を行いません。配置の同期機能はなく、オフにする操作は不要です。</p><p>全件を消去するには、必要なデータを別途保存してアプリを終了します。アプリのコンテナ内の Application Support/RoomCaliper から Layouts.json、拡張子 .previous のバックアップ、残っている .damaged ファイルを削除します。保存した家具も消去されます。Macのほかのバックアップは別途管理してください。</p><h2>ファイルと購入</h2><p>保存画面で許可された範囲でファイルにアクセスします。PDFには名前や寸法が含まれることがあり、削除するまで指定先に残ります。共有や同期フォルダへの保存はご自身で選び、各サービスの設定が適用されます。決済と契約管理はAppleが担当し、アプリはStoreKitで価格と検証済みの利用権を確認します。ファイルを削除しても解約されません。</p><h2>メールとウェブサイト</h2><p>サイトはGitHub Pagesで公開され、セキュリティのためIPアドレスが記録される場合があります。</p></article>",
+        "contact": "<aside><p><a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC\">aiprocessingrobot@gmail.com</a> へのお問い合わせは、返信のためアドレスと本文がサポート用メールボックスに残ります。同じ宛先に削除を依頼できます。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "RoomCaliper : plan de pièce",
+      "subtitle": "Placez vos meubles à l’échelle",
+      "description": "Saisissez la largeur et la profondeur d’une pièce rectangulaire, puis verrouillez les murs. Déplacez les meubles en vue de dessus. Cliquez plusieurs fois pour parcourir les meubles superposés ou choisissez le calque numéroté. Passez des centimètres aux pouces sans modifier les dimensions.\n\nCréez des variantes indépendantes, repérez les chevauchements et les dépassements, puis exportez gratuitement un PDF avec échelle et liste des meubles.\n\nRoomCaliper Pro permet de réutiliser des meubles aux dimensions liées, de copier un plan pour un autre client et de repérer les conflits apparus ou résolus entre deux versions. L’abonnement mensuel ou annuel se renouvelle automatiquement jusqu’à résiliation.\n\nLes plans restent sur ce Mac. Pour l’aménagement uniquement. Vérifiez les mesures sur place avant tout achat.",
+      "example": "Placez un canapé de 210 × 90 cm dans une pièce de 480 × 360 cm. Dans la variante du coin lecture, repérez le chevauchement du fauteuil et de la table basse.",
+      "support": {
+        "title": "Assistance RoomCaliper",
+        "body": "<article><h2>Premiers pas</h2><p>Dans « Calques », sélectionnez un meuble, saisissez sa largeur et sa profondeur et appuyez sur Retour. « Exporter en PDF » enregistre une copie avec une échelle graphique et une liste numérotée. Vérifiez les mesures sur place avant tout achat.</p><h2>Deux problèmes courants</h2><p>Longueur du mur bloquée ? Sélectionnez les murs dans « Calques » et déverrouillez-les. Créez une nouvelle version avant de raccourcir le mur pour conserver le plan initial.</p><p>Meuble masqué ? Cliquez plusieurs fois sur la zone de chevauchement ou choisissez son numéro dans les calques. Ajustez sa position avec les flèches.</p><h2>Abonnement et restauration</h2><p>L’édition de base, les versions, les contrôles de chevauchement et le PDF simple sont gratuits. Pro permet de lier les dimensions, de reprendre un plan pour un autre client et de comparer les conflits. L’abonnement mensuel ou annuel se renouvelle jusqu’à résiliation. Avec le compte Apple de l’achat, choisissez « Restaurer les achats ». Pour résilier, ouvrez « Gérer l’abonnement ».</p></article>",
+        "contact": "<aside><h2>Contact</h2><p>Écrivez à <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Assistance%20RoomCaliper\">aiprocessingrobot@gmail.com</a> en précisant les versions de l’app et de macOS et les étapes avec une pièce fictive. N’envoyez ni adresse, ni nom de client, ni plan, ni reçu, ni identifiant.</p></aside>"
+      },
+      "privacy": {
+        "title": "Confidentialité de RoomCaliper",
+        "body": "<article><p><time datetime=\"2026-12-30\">Mise à jour le 30 décembre 2026</time></p><h2>Données sur ce Mac</h2><p>Les noms de pièces et de clients, les dimensions, les positions, les verrouillages, les versions, les unités et les meubles enregistrés restent sur ce Mac. RoomCaliper ne transmet pas les plans et ne collecte aucune donnée de suivi ou d’analyse. Il n’y a pas de synchronisation de plans à désactiver.</p><p>Pour tout effacer, gardez une copie des données utiles et quittez l’app. Dans le conteneur de l’app, sous Application Support/RoomCaliper, supprimez Layouts.json, sa sauvegarde .previous et tout fichier .damaged. Les meubles enregistrés seront aussi effacés. Gérez les autres sauvegardes du Mac séparément.</p><h2>Fichiers et achats</h2><p>Vous autorisez l’accès aux fichiers lors de l’enregistrement. Les PDF peuvent contenir des noms et des mesures. Ils restent à l’emplacement choisi jusqu’à leur suppression. Le partage ou le dépôt dans un dossier synchronisé dépend de vous et des réglages du service. Apple gère les paiements et abonnements. L’app vérifie les tarifs et les droits validés via StoreKit. Effacer les fichiers ne résilie pas l’abonnement.</p><h2>Courriel et hébergement</h2><p>GitHub Pages héberge le site et peut journaliser les adresses IP à des fins de sécurité.</p></article>",
+        "contact": "<aside><p>Votre adresse et vos messages envoyés à <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Confidentialit%C3%A9%20de%20RoomCaliper\">aiprocessingrobot@gmail.com</a> restent dans la boîte d’assistance pour traiter votre demande. Vous pouvez y demander leur suppression.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "RoomCaliper: planos de salón",
+      "subtitle": "Distribuye muebles a escala",
+      "description": "Introduce el ancho y el fondo de una habitación rectangular y bloquea las paredes. Mueve los muebles en vista cenital. Si se solapan, haz clic varias veces para elegir uno o selecciona su capa numerada. Alterna entre centímetros y pulgadas sin cambiar las medidas.\n\nCrea versiones independientes, detecta solapes y muebles que sobresalen y exporta gratis un PDF con escala y lista de medidas.\n\nRoomCaliper Pro te permite guardar muebles con medidas vinculadas, reutilizar planos para otros clientes y ver qué conflictos han surgido o se han resuelto. La suscripción mensual o anual se renueva automáticamente hasta que la canceles.\n\nLos planos se guardan en este Mac. Úsalos como guía de distribución y comprueba las medidas in situ antes de comprar.",
+      "example": "Coloca un sofá de 210 × 90 cm en una habitación de 480 × 360 cm. En el rincón de lectura verás dónde se solapan la butaca y la mesa de centro.",
+      "support": {
+        "title": "Ayuda de RoomCaliper",
+        "body": "<article><h2>Primeros pasos</h2><p>En «Capas», selecciona un mueble, introduce el ancho y el fondo y pulsa Retorno. «Exportar PDF» guarda una copia con escala gráfica y una lista numerada. Vuelve a medir en el lugar antes de comprar.</p><h2>Dos dudas habituales</h2><p>¿No puedes cambiar el largo de una pared? Selecciona las paredes en «Capas» y desbloquéalas. Crea una nueva versión antes de acortar la pared para conservar el plano inicial.</p><p>¿Un mueble tapa a otro? Haz clic varias veces en la zona común o elige el número en «Capas». Ajusta la posición con las flechas.</p><h2>Suscripciones</h2><p>La edición básica, las versiones, la detección de solapamientos y el PDF básico son gratuitos. Pro permite vincular medidas, reutilizar planos con otros clientes y comparar conflictos. La suscripción mensual o anual se renueva automáticamente hasta que la canceles. Con la cuenta de Apple original, pulsa «Restaurar compras». Para cancelar, abre «Gestionar suscripción».</p></article>",
+        "contact": "<aside><h2>Contacto</h2><p>Escribe a <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Ayuda%20de%20RoomCaliper\">aiprocessingrobot@gmail.com</a> con las versiones de la app y de macOS y los pasos con una habitación ficticia. No envíes direcciones, nombres de clientes, planos, recibos ni datos de cuenta.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidad de RoomCaliper",
+        "body": "<article><p><time datetime=\"2026-12-30\">Actualizado el 30 de diciembre de 2026</time></p><h2>Datos en este Mac</h2><p>Los nombres de habitaciones y clientes, medidas, posiciones, bloqueos, versiones, unidades y muebles guardados se quedan en el Mac. RoomCaliper no sube planos, no te rastrea ni recoge datos de análisis. No hay sincronización de planos que desactivar.</p><p>Para borrar todos los planos, guarda lo que necesites y cierra la app. Dentro del contenedor de la app, en Application Support/RoomCaliper, elimina Layouts.json, su copia .previous y los archivos .damaged si los hay. También se borran los muebles guardados. Gestiona aparte las demás copias de seguridad del Mac.</p><h2>Archivos y compras</h2><p>Concedes acceso a archivos al guardar. Los PDF pueden incluir nombres y medidas. Se quedan en la ubicación elegida hasta que los elimines. Si decides compartirlos o guardarlos en una carpeta sincronizada, se aplican los ajustes de ese servicio. Apple gestiona pagos y suscripciones. La app consulta precios y derechos verificados mediante StoreKit. Borrar archivos no cancela la suscripción.</p><h2>Correo y alojamiento</h2><p>GitHub Pages aloja el sitio y puede registrar direcciones IP por seguridad.</p></article>",
+        "contact": "<aside><p>Tu dirección y el mensaje enviado a <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Privacidad%20de%20RoomCaliper\">aiprocessingrobot@gmail.com</a> quedan en el buzón de soporte para responderte. Puedes pedir allí que se eliminen.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "RoomCaliper: planta de sala",
+      "subtitle": "Distribua móveis em escala",
+      "description": "Informe a largura e a profundidade de um cômodo retangular e bloqueie as paredes. Mova os móveis na vista superior. Clique várias vezes para selecionar móveis sobrepostos ou escolha a camada pelo número. Alterne entre centímetros e polegadas sem mudar as medidas.\n\nCrie versões independentes, identifique sobreposições e móveis fora dos limites e exporte grátis um PDF com escala e lista de medidas.\n\nCom o RoomCaliper Pro, salve móveis com medidas vinculadas, reaproveite plantas para outros clientes e veja conflitos novos e resolvidos entre versões. A assinatura mensal ou anual se renova automaticamente até o cancelamento.\n\nAs plantas ficam neste Mac. Use como referência de disposição e confira as medidas no local antes de comprar.",
+      "example": "Coloque um sofá de 210 × 90 cm em uma sala de 480 × 360 cm. Na opção com canto de leitura, confira onde a poltrona e a mesa de centro se sobrepõem.",
+      "support": {
+        "title": "Suporte do RoomCaliper",
+        "body": "<article><h2>Como começar</h2><p>Em “Camadas”, selecione um móvel, informe a largura e a profundidade e pressione Return. “Exportar PDF” salva uma cópia com escala gráfica e uma lista numerada. Confira as medidas no local antes de comprar.</p><h2>Dúvidas comuns</h2><p>Não consegue mudar o comprimento da parede? Selecione as paredes em “Camadas” e desbloqueie. Crie uma nova versão antes de encurtar a parede para preservar a planta inicial.</p><p>Um móvel está escondido? Clique várias vezes na área de sobreposição ou selecione o número em “Camadas”. Use as setas para ajustar a posição.</p><h2>Assinatura e restauração</h2><p>A edição básica, as versões, a verificação de sobreposições e o PDF básico são gratuitos. O Pro permite vincular medidas, reutilizar plantas para outros clientes e comparar conflitos. A assinatura mensal ou anual é renovada automaticamente até o cancelamento. Com a Conta Apple da compra, use “Restaurar compras”. Para cancelar, abra “Gerenciar assinatura”.</p></article>",
+        "contact": "<aside><h2>Contato</h2><p>Escreva para <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Suporte%20do%20RoomCaliper\">aiprocessingrobot@gmail.com</a> com as versões do app e do macOS e os passos usando uma sala fictícia. Não envie endereços, nomes de clientes, plantas, recibos nem dados da conta.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacidade do RoomCaliper",
+        "body": "<article><p><time datetime=\"2026-12-30\">Atualização em 30 de dezembro de 2026</time></p><h2>Dados neste Mac</h2><p>Nomes de ambientes e clientes, medidas, posições, bloqueios, versões, unidades e móveis salvos ficam no Mac. O RoomCaliper não envia plantas, não rastreia você nem coleta dados analíticos. Não há sincronização de plantas para desativar.</p><p>Para apagar tudo, guarde cópias do que precisar e encerre o app. No contêiner do app, em Application Support/RoomCaliper, apague Layouts.json, o backup .previous e os arquivos .damaged que houver. Isso também apaga os móveis salvos. Gerencie os demais backups do Mac separadamente.</p><h2>Arquivos e compras</h2><p>Você autoriza o acesso aos arquivos ao salvar. Os PDFs podem conter nomes e medidas e ficam no local escolhido até a exclusão. Se você os compartilhar ou salvar em uma pasta sincronizada, valem as configurações desse serviço. A Apple gerencia os pagamentos e as assinaturas. O app consulta preços e verifica direitos de acesso pelo StoreKit. Apagar arquivos não cancela a assinatura.</p><h2>E-mail e hospedagem</h2><p>O GitHub Pages hospeda o site e pode registrar endereços IP por segurança.</p></article>",
+        "contact": "<aside><p>Seu endereço e a mensagem enviada a <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20Privacidade%20do%20RoomCaliper\">aiprocessingrobot@gmail.com</a> ficam na caixa do suporte para atendimento. Você pode solicitar a exclusão pelo mesmo endereço.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "RoomCaliper 家具配置與空間規劃",
+      "subtitle": "依照實測尺寸擺家具，比較兩版平面圖",
+      "description": "輸入長方形房間的寬度與深度，鎖定牆面，再從俯視圖移動家具。家具疊在一起時，連續點按就能逐層選取，也能按圖層編號找到目標。切換公分與英吋時，原尺寸會保留。\n\n免費建立獨立版本，檢查家具是否重疊或超出邊界，並輸出含尺寸清單與比例尺的 PDF。\n\nRoomCaliper Pro 可儲存常用家具並連結尺寸，為不同客戶複製配置，還能列出兩版間新增和已解決的衝突。提供月訂閱及年訂閱，取消前會自動續訂。\n\n配置會儲存在這部 Mac。僅供空間配置參考，購買家具前請在現場確認尺寸。",
+      "example": "在 480 × 360 cm 的房間放入 210 × 90 cm 的沙發。開啟閱讀角方案，查看單人椅與茶几重疊的位置。",
+      "support": {
+        "title": "RoomCaliper 使用支援",
+        "body": "<article><h2>開始配置</h2><p>在「圖層」選擇家具，輸入寬度與深度後按 Return。「輸出 PDF」會儲存含比例尺與編號清單的副本。購買家具前請到現場確認尺寸。</p><h2>常見問題</h2><p>無法調整牆長？請在圖層選取牆面並解鎖。若想保留原配置，請先按「新增版本」，再縮短牆面。</p><p>選不到下層的家具？在重疊處連按幾次，或依圖層編號選取，再用方向鍵微調。</p><h2>訂閱與回復</h2><p>基本編輯、新增版本、檢查重疊與基本 PDF 輸出皆免費。Pro 可連結家具尺寸、沿用配置給其他客戶，並比較兩版新增與已解決的衝突。月訂閱或年訂閱在取消前會自動續訂。請使用購買時的 Apple 帳號，按「回復購買項目」。如要取消，請開啟「管理訂閱」。</p></article>",
+        "contact": "<aside><h2>聯絡方式</h2><p>請寄信至 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%E4%BD%BF%E7%94%A8%E6%94%AF%E6%8F%B4\">aiprocessingrobot@gmail.com</a>，提供 App 和 macOS 版本，並以虛構的房間說明操作步驟。請勿附上地址、客戶姓名、平面圖、收據或帳號資料。</p></aside>"
+      },
+      "privacy": {
+        "title": "RoomCaliper 隱私權說明",
+        "body": "<article><p><time datetime=\"2026-12-30\">更新於 2026 年 12 月 30 日</time></p><h2>這部 Mac 上的資料</h2><p>房間和客戶名稱、尺寸、位置、鎖定狀態、版本、單位與常用家具都保存在本機。RoomCaliper 不上傳配置、不追蹤使用者，也不收集使用分析資料。App 沒有配置同步功能，無須關閉同步。</p><p>若要清除所有本機方案，請先另存需要的資料並結束 App。在 App 容器的 Application Support/RoomCaliper 資料夾中移除 Layouts.json、其 .previous 備份及可能存在的 .damaged 檔案。這也會清除常用家具。其他 Mac 備份須另行管理。</p><h2>檔案與購買項目</h2><p>App 使用您在儲存對話框中授予的檔案存取權。PDF 可能含有名稱及尺寸，會留在選定位置，須另行刪除。是否分享或存入同步資料夾由您決定，相關服務依其設定處理。Apple 處理付款與訂閱管理，App 透過 StoreKit 查詢價格並確認已驗證的使用權。刪除檔案不會取消訂閱。</p><h2>電子郵件與網站</h2><p>網站由 GitHub Pages 託管，可能基於安全目的記錄 IP 位址。</p></article>",
+        "contact": "<aside><p>寄到 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E8%AA%AA%E6%98%8E\">aiprocessingrobot@gmail.com</a> 的信件與寄件地址會留在支援信箱以便回覆。您可向同一信箱要求刪除。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "RoomCaliper 가구 배치와 평면도",
+      "subtitle": "실측 치수로 방 배치안 비교하기",
+      "description": "직사각형 방의 너비와 깊이를 입력한 다음 벽을 잠그세요. 위에서 내려다보며 가구를 옮길 수 있습니다. 겹친 가구는 여러 번 클릭하거나 레이어 번호로 선택하세요. 센티미터와 인치를 바꿔도 원래 치수는 유지됩니다.\n\n독립된 버전을 만들고 가구가 겹치거나 벽을 벗어나는지 확인하세요. 축척 막대와 치수 목록을 포함한 PDF 내보내기는 무료입니다.\n\nRoomCaliper Pro에서는 치수를 연결한 가구를 보관하고 다른 고객용으로 배치안을 복제할 수 있습니다. 두 버전에서 새로 생기거나 해결된 충돌도 확인하세요. 월간 또는 연간 구독은 취소할 때까지 자동으로 갱신됩니다.\n\n배치안은 이 Mac에 저장됩니다. 가구 배치 참고용이므로 구매 전 현장에서 치수를 확인하세요.",
+      "example": "480 × 360 cm 방에 210 × 90 cm 소파를 놓아 보세요. 독서 공간 배치안에서는 안락의자와 소파 테이블이 겹치는 곳을 확인할 수 있습니다.",
+      "support": {
+        "title": "RoomCaliper 지원",
+        "body": "<article><h2>시작하기</h2><p>‘레이어’에서 가구를 선택하고 너비와 깊이를 입력한 뒤 Return 키를 누르세요. ‘PDF 내보내기’를 선택하면 축척 막대와 번호가 매겨진 가구 목록이 저장됩니다. 구매하기 전에 현장에서 다시 측정하세요.</p><h2>자주 묻는 질문</h2><p>벽 길이를 변경할 수 없나요? 레이어에서 벽을 선택한 뒤 잠금을 해제하세요. 기존 배치를 남기려면 벽을 줄이기 전에 ‘새 버전’을 만드세요.</p><p>아래쪽 가구가 선택되지 않나요? 겹친 곳을 여러 번 클릭하거나 레이어에서 번호를 선택하세요. 화살표 키로 위치를 조절할 수 있습니다.</p><h2>구독 및 복원</h2><p>기본 편집, 버전 만들기, 겹침 확인과 기본 PDF 내보내기는 무료입니다. Pro에서는 가구 치수를 연결하고 다른 고객용으로 배치를 복사하며 버전 간 충돌 변화를 비교할 수 있습니다. 월간 또는 연간 구독은 취소할 때까지 자동으로 갱신됩니다. 구입 당시의 Apple 계정으로 ‘구매 복원’을 선택하세요. 취소하려면 ‘구독 관리’를 여세요.</p></article>",
+        "contact": "<aside><h2>문의</h2><p>앱과 macOS 버전, 가상의 방으로 재현한 절차를 <a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%EC%A7%80%EC%9B%90\">aiprocessingrobot@gmail.com</a> 주소로 보내 주세요. 주소, 고객 이름, 평면도, 영수증, 계정 정보는 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "RoomCaliper 개인정보 보호",
+        "body": "<article><p><time datetime=\"2026-12-30\">2026년 12월 30일 업데이트</time></p><h2>이 Mac에 보관되는 데이터</h2><p>방과 고객 이름, 치수, 위치, 잠금 상태, 버전, 단위, 저장한 가구는 이 Mac에 보관됩니다. RoomCaliper는 배치안을 업로드하거나 사용자를 추적하지 않으며 분석 데이터를 수집하지 않습니다. 별도로 끌 배치안 동기화 기능은 없습니다.</p><p>모든 배치안을 지우려면 필요한 자료를 별도로 저장한 후 앱을 종료하세요. 앱 컨테이너의 Application Support/RoomCaliper 폴더에서 Layouts.json과 .previous 백업, 남아 있는 .damaged 파일을 삭제하세요. 저장한 가구도 함께 삭제됩니다. Mac의 다른 백업은 별도로 관리하세요.</p><h2>파일 및 구입</h2><p>저장 대화상자에서 허용한 범위 내에서 파일에 접근합니다. PDF에는 이름과 치수가 포함될 수 있으며 직접 삭제할 때까지 지정한 위치에 남습니다. 공유하거나 동기화 폴더에 저장하면 해당 서비스의 설정이 적용됩니다. Apple이 결제 및 구독을 관리하며 앱은 StoreKit으로 가격과 검증된 이용 권한을 확인합니다. 파일을 삭제해도 구독은 취소되지 않습니다.</p><h2>이메일과 웹사이트</h2><p>GitHub Pages가 사이트를 호스팅하며 보안을 위해 IP 주소를 기록할 수 있습니다.</p></article>",
+        "contact": "<aside><p><a href=\"mailto:aiprocessingrobot@gmail.com?subject=RoomCaliper%20RoomCaliper%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EB%B3%B4%ED%98%B8\">aiprocessingrobot@gmail.com</a> 주소로 보낸 메일과 발신 주소는 문의 처리를 위해 지원 메일함에 보관됩니다. 같은 주소로 삭제를 요청할 수 있습니다.</p></aside>"
+      }
+    }
+  }
+}

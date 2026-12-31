@@ -1,0 +1,149 @@
+{
+  "name": "FocusSpool",
+  "locales": {
+    "en-US": {
+      "title": "FocusSpool: Focus Timer",
+      "subtitle": "Pick up where you left off",
+      "description": "Start a session from the menu bar or with a global shortcut. Give it a project and a task, or simply start. When something comes up, pause and leave a note about what to do next. Resume when you’re ready. The result separates focused time from interruptions.\n\nTiming, notes, history and JSON export are free. FocusSpool Pro compares interruption types, gathers your notes by project and shows when you focused over the last seven days. Monthly and yearly subscriptions renew automatically until canceled.\n\nYour sessions stay on this Mac. FocusSpool doesn’t track which apps you use.",
+      "example": "Write for eight minutes, pause for two, then write for four more. When you finish, check for 12 minutes of focus and a two-minute interruption.",
+      "support": {
+        "title": "Support",
+        "body": "<article><h2>Try one session</h2><p>Enter a task and choose Start focus. Choose Pause, pick a reason and write a line under Where to pick up. Choose Resume, then Finish. Open History to find your note.</p><h2>⌥⌘F</h2><p>If ⌥⌘F is busy, use the menu bar. Resolve the shortcut conflict, then switch Global shortcut off and on in Settings.</p><p>If the timer paused during sleep, choose Resume when you return. Time away stays separate from focus time.</p><h2>FocusSpool Pro</h2><p>Timing, history and JSON export are free. Monthly and yearly Pro subscriptions renew automatically and add interruption trends, notes by project and a seven-day breakdown by time of day. For an existing subscription, choose Restore Purchases in Settings.</p></article>",
+        "contact": "<aside><p>Include the app and macOS versions and a fictional example. Leave out notes, exported files, account details and receipts.</p></aside>"
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "body": "<article><time datetime=\"2026-12-30\">December 30, 2026</time><h2>Data on your Mac</h2><p>FocusSpool stores tasks, projects, timestamps, interruption reasons, notes, shortcut settings and a pending approval flag locally. It pauses on sleep. The optional shortcut registers just ⌥⌘F. Turn it off in Settings. The app does not record keystrokes, monitor open apps or send usage analytics.</p><p>Export JSON writes a file you choose and includes your notes. Check it before sharing. There is no built-in sync. A folder you choose may sync through another service. To clear local records, back up what you need, quit and remove Journal.json from FocusSpool’s Application Support folder. Manage exported copies separately.</p><h2>Apple and this site</h2><p>Apple handles pricing, purchases and restoration. FocusSpool reads verified subscription status. Managing subscriptions or opening the terms takes you to Apple. GitHub Pages hosts this site and may log visitor IP addresses for security.</p></article>",
+        "contact": "<aside><p>For privacy questions, email only what is necessary. Do not send your journal or payment details.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "FocusSpool 专注计时器",
+      "subtitle": "被打断时记一句，回来接着做",
+      "description": "从菜单栏或用全局快捷键开始专注。可以填上项目和任务，也可以直接开始。临时要回消息，先暂停，选个原因并写下下一步。回来手动继续，结束时分别看到专注和中断时长。\n\n计时、写笔记、查看历史和导出 JSON 都免费。订阅 FocusSpool Pro 可对比中断原因，按项目查看中断时的笔记，比较近七天各时段的专注时间。按月或按年订阅都会自动续费，可随时取消。\n\n记录保存在这台 Mac 上。应用不追踪你使用了哪些软件。",
+      "example": "写作 8 分钟，暂停 2 分钟，再写 4 分钟。结束后应看到净专注 12 分钟，中断 2 分钟。",
+      "support": {
+        "title": "使用支持",
+        "body": "<article><h2>试着完成一段专注</h2><p>输入任务，点“开始专注”。被打断时点“暂停”，选原因，在“回来从哪里继续？”下面记一句。回来点“继续”，完成后点“结束”，可从历史记录回看笔记。</p><h2>⌥⌘F</h2><p>若 ⌥⌘F 被占用，先从菜单栏起停。解决冲突后，在设置中关闭再打开“全局快捷键”。</p><p>Mac 睡眠时计时会暂停。回来后手动点“继续”，离开的时间不会计入专注。</p><h2>FocusSpool Pro</h2><p>计时、历史和导出 JSON 免费。订阅 Pro 后，可对比中断原因、按项目查看中断时的笔记，还能比较近七天各时段的专注时间。按月或按年订阅都会自动续费，可随时取消。已有订阅可在设置中点“恢复购买”。</p></article>",
+        "contact": "<aside><p>来信请附应用和 macOS 版本，用虚构示例说明问题。请勿发送笔记、导出文件、账号信息或收据。</p></aside>"
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "body": "<article><time datetime=\"2026-12-30\">2026 年 12 月 30 日</time><h2>本机数据</h2><p>FocusSpool 在这台 Mac 上保存任务、项目、时间、中断原因、笔记、快捷键设置及待批准标记。睡眠时会暂停。可选快捷键只注册 ⌥⌘F，可在设置中关闭。应用不记录按键，不监视打开的应用，不发送使用分析。</p><p>导出 JSON 时文件写入你选择的位置，含笔记，分享前请检查。应用没有内置同步，所选文件夹可能由其他服务同步。如需清除本地记录，请先备份要保留的内容，退出应用，再从 FocusSpool 的应用支持文件夹移除 Journal.json。已导出的副本需另行管理。</p><h2>Apple 与网站托管</h2><p>Apple 处理定价、购买和恢复。FocusSpool 读取已验证的订阅状态。管理订阅和查看条款会打开 Apple 页面。本站由 GitHub Pages 托管，GitHub 可能出于安全目的记录访客 IP 地址。</p></article>",
+        "contact": "<aside><p>咨询隐私问题时请只提供必要信息，不要发送记录文件或付款资料。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "FocusSpool: Fokus-Timer",
+      "subtitle": "Nach der Pause direkt weiter",
+      "description": "Starte die Stoppuhr über die Menüleiste oder per Tastenkürzel. Projekt und Aufgabe sind optional. Lege bei einer Unterbrechung eine Pause ein und notiere den nächsten Schritt. Wenn du wieder bereit bist, setze die Arbeit fort. Am Ende siehst du Fokuszeit und Pausen getrennt.\n\nTimer, Notizen, Verlauf und JSON-Export sind kostenlos. Mit FocusSpool Pro vergleichst du Gründe für Unterbrechungen, liest Notizen pro Projekt und siehst die Fokuszeiten der letzten sieben Tage nach Tageszeit. Das Monats- oder Jahresabo verlängert sich automatisch, bis du es kündigst.\n\nDie Einträge bleiben auf diesem Mac. FocusSpool erfasst nicht, welche Apps du nutzt.",
+      "example": "Schreibe acht Minuten, mache zwei Minuten Pause und schreibe vier Minuten weiter. Am Ende sollten zwölf Minuten Fokuszeit und zwei Minuten Pause stehen.",
+      "support": {
+        "title": "Hilfe",
+        "body": "<article><h2>Eine Einheit ausprobieren</h2><p>Gib eine Aufgabe ein und klicke auf „Starten“. Wähle bei einer Unterbrechung „Pausieren“, gib den Grund an und notiere, wo es weitergeht. Klicke auf „Fortsetzen“ und zum Schluss auf „Beenden“. Die Notiz steht im Verlauf.</p><h2>⌥⌘F</h2><p>Ist ⌥⌘F belegt, nutze die Menüleiste. Löse den Konflikt und schalte „Globales Tastenkürzel“ in den Einstellungen aus und wieder ein.</p><p>Beim Ruhezustand des Mac hält die Uhr an. Klicke nach deiner Rückkehr auf „Fortsetzen“. Die Pause zählt nicht zur Fokuszeit.</p><h2>FocusSpool Pro</h2><p>Zeitmessung, Verlauf und JSON-Export sind kostenlos. Das Monats- oder Jahresabo für Pro verlängert sich automatisch. Es zeigt Unterbrechungsgründe im Vergleich, Projektnotizen und Fokuszeiten nach Tageszeit für sieben Tage. Für ein bestehendes Abo wähle „Käufe wiederherstellen“ in den Einstellungen.</p></article>",
+        "contact": "<aside><p>Nenne die App- und macOS-Version sowie ein erfundenes Beispiel. Sende keine Notizen, Exportdateien, Kontodaten oder Belege.</p></aside>"
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "body": "<article><time datetime=\"2026-12-30\">30. Dezember 2026</time><h2>Daten auf deinem Mac</h2><p>FocusSpool speichert Aufgaben, Projekte, Zeitpunkte, Unterbrechungsgründe, Notizen, Tastenkürzel-Einstellungen und ausstehende Freigaben lokal. Im Ruhezustand pausiert die Zeitmessung. Die App registriert auf Wunsch nur ⌥⌘F. Das lässt sich in den Einstellungen abschalten. Sie zeichnet keine Tastatureingaben auf, überwacht keine anderen Apps und sendet keine Nutzungsanalysen.</p><p>Der JSON-Export enthält deine Notizen. Prüfe die Datei vor der Weitergabe. Die App synchronisiert nicht selbst. Andere Dienste können den gewählten Ordner synchronisieren. Sichere benötigte Daten und beende die App, bevor du Journal.json aus dem Ordner von FocusSpool unter Application Support entfernst. Exportierte Kopien bleiben separat erhalten.</p><h2>Apple und die Website</h2><p>Apple verwaltet Preise, Käufe und die Wiederherstellung. FocusSpool liest den verifizierten Abostatus. Aboverwaltung und Nutzungsbedingungen öffnen Seiten von Apple. GitHub Pages hostet diese Website und kann IP-Adressen zur Sicherheit protokollieren.</p></article>",
+        "contact": "<aside><p>Beschränke Datenschutzanfragen auf das Nötigste. Schicke keine Protokolldateien oder Zahlungsdaten.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "FocusSpool 集中タイマー",
+      "subtitle": "中断前のメモで、続きから再開",
+      "description": "メニューバーやショートカットから計測を開始。プロジェクト名や作業内容は空欄でも構いません。作業が途切れたら一時停止し、理由と次の手順を残します。戻ったら自分で再開。終了時には集中時間と中断時間が別々に表示されます。\n\n計測、メモ、履歴の確認、JSON への書き出しは無料です。FocusSpool Pro では中断理由の傾向やプロジェクトごとのメモを確認し、直近 7 日間の集中時間を時間帯別に比較できます。月額・年額プランは解約するまで自動更新されます。\n\n記録はこの Mac に保存されます。使用中のアプリを追跡することはありません。",
+      "example": "8分間書いたら2分休み、さらに4分書きます。完了時に集中時間が12分、中断時間が2分になっているか確認します。",
+      "support": {
+        "title": "サポート",
+        "body": "<article><h2>集中時間を計る</h2><p>作業を入力し「集中を開始」を選びます。中断時は「一時停止」を押し、理由を選んで「再開するところ」にメモを残します。「再開」を押し、終わったら「完了」を選びます。メモは履歴で確認できます。</p><h2>⌥⌘F</h2><p>⌥⌘F が使えない場合はメニューバーから操作できます。競合を解消したら、設定で「グローバルショートカット」をオフにし、再度オンにしてください。</p><p>Mac がスリープすると計測も止まります。戻ったら「再開」を押してください。離席中の時間は集中時間に含まれません。</p><h2>FocusSpool Pro</h2><p>計測、履歴、JSON の書き出しは無料です。Pro は月額または年額の自動更新で、中断理由の傾向、プロジェクト別のメモ、直近7日間の時間帯別の集中時間を確認できます。登録済みの場合は設定の「購入を復元」を選びます。</p></article>",
+        "contact": "<aside><p>アプリと macOS のバージョンを添え、架空の例でご説明ください。メモ、書き出したファイル、アカウント情報、領収書は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "body": "<article><time datetime=\"2026-12-30\">2026年12月30日</time><h2>Mac に保存する情報</h2><p>FocusSpool は作業、プロジェクト、時刻、中断理由、メモ、ショートカット設定、承認待ちの印をこの Mac に保存します。スリープ時は計測を止めます。任意のショートカットは ⌥⌘F のみを登録し、設定で解除できます。キー入力の記録、ほかのアプリの監視、利用状況の分析データの送信は行いません。</p><p>選択した保存先に書き出す JSON にはメモが含まれます。共有前に確認してください。アプリ独自の同期機能はありませんが、保存先をほかのサービスが同期する場合があります。記録を消すには必要な内容をバックアップしてアプリを終了し、Application Support 内の FocusSpool フォルダから Journal.json を取り除きます。書き出したコピーは個別に管理してください。</p><h2>Apple とサイトの運営</h2><p>価格、購入、復元は Apple が処理します。FocusSpool は検証済みの登録状況を確認します。登録の管理や利用規約は Apple のページを開きます。このサイトは GitHub Pages で配信され、安全確保のため IP アドレスが記録される場合があります。</p></article>",
+        "contact": "<aside><p>プライバシーに関するお問い合わせは必要な情報に限り、記録ファイルやお支払い情報は送らないでください。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "FocusSpool : Chronomètre",
+      "subtitle": "Reprenez le fil après la pause",
+      "description": "Lancez une séance depuis la barre des menus ou avec un raccourci clavier. Le projet et la tâche sont facultatifs. En cas d’interruption, mettez le chrono en pause et notez la suite. Reprenez à votre rythme. Le bilan distingue le temps de concentration des pauses.\n\nLe chronomètre, les notes, l’historique et l’export JSON sont gratuits. FocusSpool Pro permet de comparer les motifs d’interruption, de relire ses notes par projet et de comparer les plages de concentration sur sept jours. L’abonnement mensuel ou annuel se renouvelle automatiquement jusqu’à résiliation.\n\nLes données restent sur ce Mac. FocusSpool ne suit pas les apps que vous utilisez.",
+      "example": "Écrivez huit minutes, faites une pause de deux minutes et écrivez encore quatre minutes. Le bilan indique douze minutes de concentration et deux minutes de pause.",
+      "support": {
+        "title": "Assistance",
+        "body": "<article><h2>Essayer une séance</h2><p>Saisissez une tâche et cliquez sur « Démarrer ». Choisissez « Mettre en pause », précisez le motif et notez où reprendre. Cliquez sur « Reprendre », puis sur « Terminer ». Retrouvez la note dans l’historique.</p><h2>⌥⌘F</h2><p>Si ⌥⌘F est déjà utilisé, passez par la barre des menus. Réglez le conflit, puis désactivez et réactivez « Raccourci global » dans Réglages.</p><p>Le chrono s’arrête quand le Mac se met en veille. À votre retour, cliquez sur « Reprendre ». Le temps de pause reste séparé du temps de concentration.</p><h2>FocusSpool Pro</h2><p>Le chrono, l’historique et l’export JSON sont gratuits. Pro, par abonnement mensuel ou annuel à renouvellement automatique, permet de comparer les motifs d’interruption, de relire les notes par projet et de consulter les horaires de concentration sur sept jours. Pour retrouver un abonnement, choisissez « Restaurer les achats » dans Réglages.</p></article>",
+        "contact": "<aside><p>Indiquez les versions de l’app et de macOS avec un exemple fictif. N’envoyez ni notes, ni exports, ni identifiants, ni reçus.</p></aside>"
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "body": "<article><time datetime=\"2026-12-30\">30 décembre 2026</time><h2>Données sur votre Mac</h2><p>FocusSpool conserve localement les tâches, projets, horaires, motifs d’interruption, notes, préférences de raccourci et l’indication d’une demande en attente. La veille suspend le chrono. Seule la combinaison facultative ⌥⌘F est enregistrée comme raccourci. Vous pouvez la désactiver dans Réglages. L’app ne suit ni les frappes ni les apps ouvertes et n’envoie aucune statistique d’utilisation.</p><p>L’export JSON contient vos notes. Vérifiez le fichier avant de le partager. L’app ne synchronise rien elle-même, mais un autre service peut synchroniser le dossier choisi. Pour effacer les données locales, sauvegardez ce que vous souhaitez conserver, quittez l’app puis retirez Journal.json du dossier FocusSpool dans Application Support. Gérez les copies exportées séparément.</p><h2>Apple et hébergement</h2><p>Apple gère les prix, les achats et leur restauration. FocusSpool lit l’état vérifié de l’abonnement. La gestion des abonnements et les conditions ouvrent des pages Apple. GitHub Pages héberge ce site et peut journaliser les adresses IP à des fins de sécurité.</p></article>",
+        "contact": "<aside><p>Pour toute question de confidentialité, communiquez le strict nécessaire, sans journal ni données de paiement.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "FocusSpool: Cronómetro",
+      "subtitle": "Retoma el hilo tras cada pausa",
+      "description": "Empieza desde la barra de menús o con un atajo de teclado. Puedes indicar el proyecto y la tarea o empezar sin rellenarlos. Si te interrumpen, pausa el cronómetro y anota el siguiente paso. Reanuda la sesión cuando quieras. Al terminar verás el tiempo de concentración y las pausas por separado.\n\nEl cronómetro, las notas, el historial y la exportación en JSON son gratuitos. FocusSpool Pro permite comparar los motivos de interrupción, consultar notas por proyecto y ver en qué franjas horarias te concentraste durante los últimos siete días. La suscripción mensual o anual se renueva automáticamente hasta que la canceles.\n\nLos registros se guardan en este Mac. FocusSpool no rastrea qué apps utilizas.",
+      "example": "Escribe ocho minutos, haz una pausa de dos y escribe cuatro más. El resumen mostrará doce minutos de concentración y dos de pausa.",
+      "support": {
+        "title": "Ayuda",
+        "body": "<article><h2>Prueba una sesión</h2><p>Escribe la tarea y pulsa «Empezar». Cuando te interrumpan, pulsa «Pausar», elige el motivo y anota por dónde seguir. Pulsa «Reanudar» y después «Finalizar». La nota queda en el historial.</p><h2>⌥⌘F</h2><p>Si ⌥⌘F está ocupado, usa la barra de menús. Resuelve el conflicto y desactiva y vuelve a activar «Atajo global» en Ajustes.</p><p>El cronómetro se detiene cuando el Mac entra en reposo. Al volver, pulsa «Reanudar». La pausa no suma tiempo de concentración.</p><h2>FocusSpool Pro</h2><p>El cronómetro, el historial y la exportación JSON son gratuitos. Pro se renueva automáticamente cada mes o año. Permite comparar motivos de interrupción, revisar notas por proyecto y ver las franjas de concentración de los últimos siete días. Si ya tienes una suscripción, pulsa «Restaurar compras» en Ajustes.</p></article>",
+        "contact": "<aside><p>Indica las versiones de la app y de macOS y usa un ejemplo ficticio. No envíes notas, archivos exportados, datos de tu cuenta ni recibos.</p></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "body": "<article><time datetime=\"2026-12-30\">30 de diciembre de 2026</time><h2>Datos en el Mac</h2><p>FocusSpool guarda en este Mac tareas, proyectos, horas, motivos de interrupción, notas, preferencias del atajo y un indicador de aprobación pendiente. El reposo pausa el cronómetro. Solo registra la combinación opcional ⌥⌘F, que puedes desactivar en Ajustes. No registra pulsaciones, no supervisa otras apps ni envía estadísticas de uso.</p><p>El archivo JSON contiene tus notas. Revísalo antes de compartirlo. La app no sincroniza datos, aunque otro servicio podría sincronizar la carpeta elegida. Para borrar los registros locales, guarda lo que necesites, cierra la app y retira Journal.json de la carpeta de FocusSpool en Application Support. Gestiona las copias exportadas por separado.</p><h2>Apple y alojamiento</h2><p>Apple gestiona los precios, las compras y la restauración. FocusSpool lee el estado verificado de la suscripción. La gestión de suscripciones y las condiciones abren páginas de Apple. GitHub Pages aloja este sitio y puede registrar direcciones IP por seguridad.</p></article>",
+        "contact": "<aside><p>Para consultas de privacidad, incluye solo lo imprescindible. No envíes el registro ni datos de pago.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "FocusSpool: Cronômetro de foco",
+      "subtitle": "Volte de onde parou",
+      "description": "Comece pela barra de menus ou com um atalho de teclado. Se quiser, informe o projeto e a tarefa. Ao parar, registre o motivo da pausa e anote o próximo passo. Retome quando quiser. Ao concluir, veja o tempo de foco separado das pausas.\n\nO cronômetro, as notas, o histórico e a exportação em JSON são gratuitos. Com o FocusSpool Pro, compare motivos de interrupção, consulte as notas por projeto e veja como o foco variou por horário nos últimos sete dias. A assinatura mensal ou anual é renovada automaticamente até o cancelamento.\n\nOs registros ficam neste Mac. O FocusSpool não monitora quais apps você usa.",
+      "example": "Escreva por oito minutos, faça uma pausa de dois e escreva por mais quatro. O resultado deve mostrar doze minutos de foco e dois de pausa.",
+      "support": {
+        "title": "Suporte",
+        "body": "<article><h2>Teste uma sessão</h2><p>Digite a tarefa e clique em Iniciar. Quando precisar parar, clique em Pausar, escolha o motivo e anote por onde retomar. Clique em Retomar e, no fim, em Concluir. A nota fica no histórico.</p><h2>⌥⌘F</h2><p>Se ⌥⌘F estiver em uso, use a barra de menus. Resolva o conflito e desative e reative Atalho global em Ajustes.</p><p>Quando o Mac entra em repouso, a contagem é pausada. Ao voltar, clique em Retomar. O intervalo fica fora do tempo de foco.</p><h2>FocusSpool Pro</h2><p>O cronômetro, o histórico e a exportação em JSON são gratuitos. A assinatura mensal ou anual do Pro se renova automaticamente e permite comparar motivos de interrupção, rever notas por projeto e analisar o foco por horário nos últimos sete dias. Se já assina, clique em Restaurar compras em Ajustes.</p></article>",
+        "contact": "<aside><p>Informe as versões do app e do macOS e dê um exemplo fictício. Não envie notas, arquivos exportados, dados da conta ou recibos.</p></aside>"
+      },
+      "privacy": {
+        "title": "Política de privacidade",
+        "body": "<article><time datetime=\"2026-12-30\">30 de dezembro de 2026</time><h2>Dados no Mac</h2><p>O FocusSpool guarda no Mac as tarefas, os projetos, os horários, os motivos das interrupções, as notas, a preferência do atalho e um indicador de aprovação pendente. O repouso pausa a contagem. O app registra somente o atalho opcional ⌥⌘F, que pode ser desativado em Ajustes. Não grava o que você digita, não monitora outros apps nem envia estatísticas de uso.</p><p>O arquivo JSON inclui as notas. Confira o conteúdo antes de compartilhá-lo. Não há sincronização própria, mas outro serviço pode sincronizar a pasta escolhida. Para limpar os registros locais, salve o que deseja manter, encerre o app e remova Journal.json da pasta do FocusSpool em Application Support. Gerencie as cópias exportadas à parte.</p><h2>Apple e hospedagem</h2><p>A Apple gerencia preços, compras e restauração. O FocusSpool consulta o estado verificado da assinatura. O gerenciamento da assinatura e os termos abrem páginas da Apple. O GitHub Pages hospeda este site e pode registrar endereços IP por segurança.</p></article>",
+        "contact": "<aside><p>Ao perguntar sobre privacidade, envie apenas o necessário, sem registros ou dados de pagamento.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "FocusSpool 專注計時器",
+      "subtitle": "暫停時記下下一步，回來接著做",
+      "description": "從選單列或用快速鍵開始計時。可以先填專案和工作內容，也可以直接開始。臨時有事就暫停，選擇原因並記下下一步。準備好再繼續，結束時分別查看專注和中斷時間。\n\n計時、筆記、歷史紀錄及匯出 JSON 都免費。訂閱 FocusSpool Pro 後，可比較中斷原因、依專案查看筆記，並對照近七天各時段的專注時間。月訂閱或年訂閱會自動續訂，直到取消為止。\n\n紀錄會儲存在這台 Mac 上。FocusSpool 不會追蹤你使用了哪些 App。",
+      "example": "先寫作 8 分鐘，暫停 2 分鐘，再寫 4 分鐘。完成後應看到專注時間為 12 分鐘，中斷時間為 2 分鐘。",
+      "support": {
+        "title": "使用支援",
+        "body": "<article><h2>完成一段專注</h2><p>輸入工作內容並按「開始專注」。中途按「暫停」，選擇原因，在「回來從哪裡繼續？」下方留下筆記。按「繼續」接著做，按「完成」後可在歷史紀錄中查看筆記。</p><h2>⌥⌘F</h2><p>若 ⌥⌘F 已被占用，請先從選單列操作。解決衝突後，到設定關閉再開啟「全域快速鍵」。</p><p>Mac 進入睡眠時會暫停計時。回來後請按「繼續」，離開的時間不算入專注時間。</p><h2>FocusSpool Pro</h2><p>計時、歷史紀錄和匯出 JSON 免費。Pro 月訂閱及年訂閱會自動續訂，可比較中斷趨勢、依專案回顧筆記及查看近七天各時段的專注時間。已有訂閱可在設定按「回復購買項目」。</p></article>",
+        "contact": "<aside><p>請附上 App 與 macOS 版本，以虛構範例說明。請勿寄送筆記、匯出檔、帳號或收據。</p></aside>"
+      },
+      "privacy": {
+        "title": "隱私權政策",
+        "body": "<article><time datetime=\"2026-12-30\">2026 年 12 月 30 日</time><h2>Mac 上的資料</h2><p>FocusSpool 將工作、專案、時間、中斷原因、筆記、快速鍵設定及待核准標記存在這台 Mac。睡眠時會暫停。選用的快速鍵只註冊 ⌥⌘F，可在設定關閉。App 不記錄按鍵、不監看開啟的 App，也不傳送使用分析。</p><p>匯出 JSON 會將含筆記的檔案寫到你選的位置，分享前請檢查。App 沒有內建同步，其他服務可能會同步你選的資料夾。如要清除本機紀錄，請先備份所需內容，結束程式後從 FocusSpool 的應用程式支援資料夾移除 Journal.json。匯出的副本請另行管理。</p><h2>Apple 與網站代管</h2><p>Apple 負責定價、購買與回復。FocusSpool 讀取已驗證的訂閱狀態。管理訂閱或查看條款會開啟 Apple 頁面。本站由 GitHub Pages 代管，GitHub 可能基於安全考量記錄訪客 IP 位址。</p></article>",
+        "contact": "<aside><p>詢問隱私權問題時，只需提供必要資訊。請勿寄送紀錄檔或付款資料。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "FocusSpool 집중 타이머",
+      "subtitle": "잠시 멈췄던 작업을 메모로 이어 가세요",
+      "description": "메뉴 막대나 단축키로 측정을 시작하세요. 프로젝트와 작업 이름은 비워 둬도 됩니다. 작업이 끊기면 타이머를 멈추고 이유와 다음 할 일을 남기세요. 준비가 되면 직접 재개하세요. 종료하면 집중 시간과 중단 시간을 따로 볼 수 있어요.\n\n시간 측정과 메모, 기록 확인, JSON 내보내기는 무료입니다. FocusSpool Pro에서는 중단 사유를 비교하고 프로젝트별로 메모를 모아 보며 최근 7일간 시간대별 집중 시간을 확인할 수 있어요. 월간 또는 연간 구독은 취소할 때까지 자동으로 갱신됩니다.\n\n기록은 이 Mac에 저장됩니다. 사용 중인 앱은 추적하지 않습니다.",
+      "example": "8분 동안 글을 쓰고 2분 쉰 뒤 4분 더 써 보세요. 완료하면 집중 시간은 12분, 중단 시간은 2분으로 표시됩니다.",
+      "support": {
+        "title": "지원",
+        "body": "<article><h2>집중 시간 재기</h2><p>작업을 입력하고 ‘집중 시작’을 누르세요. 작업을 멈출 때 ‘일시 정지’를 누르고 이유를 고른 뒤 ‘어디서 이어 할까요?’에 메모를 남기세요. ‘재개’를 누르고 작업이 끝나면 ‘완료’를 누르세요. 기록에서 메모를 다시 볼 수 있습니다.</p><h2>⌥⌘F</h2><p>⌥⌘F를 다른 곳에서 사용 중이면 메뉴 막대에서 조작하세요. 충돌을 해결한 뒤 설정에서 ‘전역 단축키’를 껐다가 다시 켜세요.</p><p>Mac이 잠자기 상태로 전환되면 타이머가 멈춥니다. 돌아와서 ‘재개’를 누르세요. 자리를 비운 시간은 집중 시간에 포함되지 않습니다.</p><h2>FocusSpool Pro</h2><p>시간 측정과 기록 조회, JSON 내보내기는 무료입니다. Pro는 월간 또는 연간으로 자동 갱신되며 중단 사유 비교, 프로젝트별 메모 보기, 최근 7일간 시간대별 집중 시간 비교를 제공합니다. 이미 구독 중이면 설정에서 ‘구입 항목 복원’을 누르세요.</p></article>",
+        "contact": "<aside><p>앱과 macOS 버전, 가상의 예시를 알려 주세요. 메모, 내보낸 파일, 계정 정보, 영수증은 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "body": "<article><time datetime=\"2026-12-30\">2026년 12월 30일</time><h2>Mac에 저장되는 정보</h2><p>FocusSpool은 작업, 프로젝트, 시각, 중단 사유, 메모, 단축키 설정과 승인 대기 표시를 이 Mac에 저장합니다. 잠자기 상태에서는 측정이 멈춥니다. 선택 기능인 ⌥⌘F 조합만 단축키로 등록하며 설정에서 끌 수 있습니다. 키 입력을 기록하거나 다른 앱을 감시하거나 사용 통계를 전송하지 않습니다.</p><p>선택한 위치에 내보낸 JSON 파일에는 메모가 포함됩니다. 공유 전에 확인하세요. 앱 자체 동기화 기능은 없지만 다른 서비스에서 해당 폴더를 동기화할 수 있습니다. 로컬 기록을 지우려면 필요한 내용을 백업하고 앱을 종료한 뒤 Application Support의 FocusSpool 폴더에서 Journal.json을 제거하세요. 내보낸 사본은 따로 관리하세요.</p><h2>Apple과 웹사이트 호스팅</h2><p>가격과 구입, 복원은 Apple에서 처리합니다. FocusSpool은 검증된 구독 상태를 확인합니다. 구독 관리와 약관은 Apple 페이지에서 열립니다. 이 사이트는 GitHub Pages에서 호스팅하며 보안을 위해 IP 주소가 기록될 수 있습니다.</p></article>",
+        "contact": "<aside><p>개인정보 문의 시 필요한 내용만 알려 주세요. 기록 파일이나 결제 정보는 보내지 마세요.</p></aside>"
+      }
+    }
+  }
+}

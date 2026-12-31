@@ -1,0 +1,149 @@
+{
+  "name": "FrameRecipe",
+  "locales": {
+    "en-US": {
+      "title": "FrameRecipe: Photo Editor",
+      "subtitle": "Batch crops for product shots",
+      "description": "Drop in HEIC and JPEG product photos. Set the output size in pixels, fit the whole photo or crop from the center, then choose a border color and adjust exposure. Drag the divider to inspect your changes.\n\nManual editing, undo, export history and batch JPEG export are free. Originals are left alone. If a name is taken, FrameRecipe adds a number to the new copy.\n\nWith FrameRecipe Pro, save settings for each shop, reuse the last export settings and compare earlier recipes on the current photo. Choose a monthly or yearly subscription. It renews automatically until canceled in your Apple Account.\n\nProcessing stays on your Mac. The last session, settings and export history are stored locally. Photos are never uploaded by FrameRecipe.",
+      "example": "For a shop listing, fit two photos of a teapot into a 1600 × 2000 px canvas with an 8% margin. Check that the spout stays inside the frame.",
+      "support": {
+        "title": "FrameRecipe support",
+        "body": "<h2>Prepare a batch</h2><p>Drop HEIC or JPEG files into the window. Choose Fit or a centered crop, adjust exposure and drag the divider to check the original. Choose Export and a folder. Open the new JPEG copies there. Existing files keep their names.</p><h2>If a photo or copy is missing</h2><ul><li>If a previous batch won’t reopen, reconnect the drive and select the originals again.</li><li>If you stop a batch, finished copies remain in the destination. Check free space and write access, then use Retry skipped files in the results.</li></ul><h2>FrameRecipe Pro</h2><p>Manual edits, undo, export history and batch export are free. Pro saves and applies recipes, reuses the last settings and compares earlier settings. To regain access, open Pro and choose Restore Purchases with the Apple Account used to subscribe.</p><p>Renews automatically at the selected rate and interval until canceled. Manage in your Apple Account.</p>",
+        "contact": "<aside><h2>Contact</h2><p>Include your macOS version and the steps that led to the issue. Leave out photos, private paths, receipts and account details.</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · Privacy Policy",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Photos and settings</h2><p>FrameRecipe reads files you select and checks disk space before writing copies. It processes photos on your Mac without uploading them or tracking you. Recipes, dates, batch counts and read-only bookmarks for the last session are saved in the app’s Application Support folder.</p><p>Removing a photo from the batch leaves the original on disk. To reset local records, quit the app, back up FrameRecipe/Library.json and move that file out of the app’s Application Support folder.</p><h2>Copies and sync</h2><p>Manage exported JPEG files separately in Finder. FrameRecipe has no sync service. A shared or cloud folder follows its provider’s settings. Choose a local folder to avoid sharing or syncing those copies.</p><h2>Subscriptions and support</h2><p>Apple handles payment and verification. Manage or cancel renewal in your Apple Account. Support receives what you email. GitHub Pages hosts this page and may log connection data such as your IP address.</p>",
+        "contact": "<aside><p>Include your macOS version and the steps that led to the issue. Leave out photos, private paths, receipts and account details.</p></aside>"
+      }
+    },
+    "zh-Hans": {
+      "title": "FrameRecipe 商品图片批处理",
+      "subtitle": "批量裁切、留白和曝光调整",
+      "description": "将 HEIC 和 JPEG 照片拖入窗口，设置成片宽高。可以完整保留画面，也可以从中心裁切。为整批照片选好边距、底色和曝光，再逐张查看效果。\n\n手动编辑、撤销、查看导出历史和批量导出 JPEG 免费。原片保持不变，遇到同名文件会为副本加序号。\n\nFrameRecipe Pro 可按渠道保存并套用配方、复用上次导出参数，还能用当前照片对比历史设置。订阅按月或按年自动续订，可在 Apple 账户中取消。\n\n照片在 Mac 本机处理。最近一次编辑、配方和导出历史保存在本地，应用不会上传照片。",
+      "example": "将两张茶壶照片完整缩放到 1600 × 2000 像素的画布，边距设为 8%。拖动分割线，确认壶嘴没有被裁掉。",
+      "support": {
+        "title": "FrameRecipe 支持",
+        "body": "<h2>制作一批商品图</h2><p>拖入 HEIC 或 JPEG 照片，选择完整缩放或居中裁切，调整曝光。对照原片后点“导出”，选择文件夹，在里面打开新生成的 JPEG 副本。同名文件不会被覆盖。</p><h2>找不到原图或副本</h2><ul><li>上次编辑打不开时，先接回原来的磁盘，再重新选择原片。</li><li>停止后，已完成的副本仍在目标文件夹。检查可用空间和写入权限，在结果里点“重试未导出项”。</li></ul><h2>FrameRecipe Pro</h2><p>手动编辑、撤销、查看历史和批量导出免费。Pro 可以保存并套用配方、复用上批设置和对比历史参数。需恢复权益时，使用订阅时的 Apple 账户，在 Pro 页点“恢复购买”。</p><p>按所选价格和周期自动续订，直至取消。可在 Apple 账户中管理。</p>",
+        "contact": "<aside><h2>联系支持</h2><p>请说明 macOS 版本和复现步骤，不要附上照片、私人路径、收据或账号资料。</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · 隐私政策",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>照片和设置</h2><p>FrameRecipe 只读取你选择的照片，写入副本前检查磁盘可用空间。照片在 Mac 本地处理，不上传，也不用于跟踪。配方、导出日期和数量、上次编辑的只读文件书签保存在应用的 Application Support 目录。</p><p>从当前批次移除照片不会删除原片。若要重置本地记录，请先退出应用，备份并移出应用支持目录下的 FrameRecipe/Library.json。</p><h2>副本与同步</h2><p>导出的 JPEG 请在访达中单独管理。应用没有同步服务。共享文件夹或云盘按相应服务的设置同步。若不希望同步或共享副本，请改用本地文件夹。</p><h2>订阅和联系</h2><p>Apple 处理付款和订阅验证，可在 Apple 账户中管理或取消续订。支持团队会收到你主动发来的邮件内容。本页托管在 GitHub Pages，托管方可能记录 IP 地址等连接信息。</p>",
+        "contact": "<aside><p>请说明 macOS 版本和复现步骤，不要附上照片、私人路径、收据或账号资料。</p></aside>"
+      }
+    },
+    "de-DE": {
+      "title": "FrameRecipe: Produktfotos",
+      "subtitle": "Bilder im Stapel zuschneiden",
+      "description": "Ziehe HEIC- und JPEG-Fotos ins Fenster. Lege die Ausgabegröße in Pixeln fest. Passe jedes Bild vollständig ein oder wähle einen mittigen Ausschnitt. Randbreite, Hintergrundfarbe und Belichtung gelten für die ganze Serie.\n\nManuelle Bearbeitung, Rückgängig-Funktion, Exportverlauf und JPEG-Stapelexport sind kostenlos. Die Originale bleiben erhalten. Bei gleichen Namen erhält die Kopie eine Nummer.\n\nMit FrameRecipe Pro sicherst du Vorgaben pro Shop, übernimmst die letzten Exporteinstellungen und vergleichst frühere Vorgaben am aktuellen Foto. Das Monats- oder Jahresabo verlängert sich automatisch, bis du es im Apple Account kündigst.\n\nVerarbeitung und Speicherung von letzter Sitzung, Vorgaben und Verlauf erfolgen lokal auf deinem Mac. Fotos werden nicht hochgeladen.",
+      "example": "Passe zwei Fotos einer Kanne in ein Format von 1600 × 2000 Pixeln mit 8 % Rand ein. Prüfe, ob der Ausguss vollständig zu sehen ist.",
+      "support": {
+        "title": "Hilfe zu FrameRecipe",
+        "body": "<h2>Eine Serie vorbereiten</h2><p>Ziehe HEIC- oder JPEG-Dateien ins Fenster. Wähle Einpassen oder einen mittigen Zuschnitt. Stelle die Belichtung ein und ziehe die Trennlinie zum Vergleich. Klicke auf Exportieren und öffne die JPEG-Kopien im gewählten Ordner. Vorhandene Dateien bleiben erhalten.</p><h2>Fehlende Bilder oder Kopien</h2><ul><li>Öffnet sich die letzte Sitzung nicht, schließe das Laufwerk wieder an und wähle die Originale erneut aus.</li><li>Nach einem Stopp bleiben fertige Kopien erhalten. Prüfe Speicherplatz und Schreibrechte. Klicke im Ergebnis auf „Übersprungene erneut versuchen“.</li></ul><h2>FrameRecipe Pro</h2><p>Manuelles Bearbeiten, Rückgängigmachen, Verlauf und Stapelexport sind kostenlos. Mit Pro sicherst und verwendest du Vorgaben, übernimmst die letzten Einstellungen und vergleichst frühere Exporteinstellungen. Wähle im Pro-Fenster „Käufe wiederherstellen“ mit dem Apple Account des Abos.</p><p>Automatische Verlängerung zum gewählten Tarif bis zur Kündigung im Apple Account.</p>",
+        "contact": "<aside><h2>Kontakt</h2><p>Nenne deine macOS-Version und die letzten Schritte. Schicke keine Fotos, privaten Dateipfade, Belege oder Kontodaten.</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · Datenschutz",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Fotos und Einstellungen</h2><p>FrameRecipe liest ausgewählte Fotos und prüft vor dem Schreiben den freien Speicherplatz. Die Verarbeitung erfolgt auf dem Mac ohne Upload oder Tracking. Vorgaben, Exportdaten, Stückzahlen und schreibgeschützte Dateiverweise der letzten Sitzung liegen im Ordner Application Support der App.</p><p>Das Entfernen aus der Serie lässt das Original unberührt. Zum Zurücksetzen beende die App, sichere FrameRecipe/Library.json und verschiebe diese Datei aus dem Ordner Application Support der App.</p><h2>Kopien und Synchronisierung</h2><p>Verwalte JPEG-Kopien separat im Finder. Die App synchronisiert keine Daten. Für geteilte Ordner und Cloudspeicher gelten die Einstellungen des Anbieters. Wähle einen lokalen Ordner, um diese Freigabe oder Synchronisierung zu vermeiden.</p><h2>Abo und Kontakt</h2><p>Apple wickelt Zahlungen ab und prüft das Abo. Du kannst die Verlängerung im Apple Account verwalten oder kündigen. Der Support erhält den Inhalt deiner E-Mail. GitHub Pages hostet diese Seite und kann Verbindungsdaten wie die IP-Adresse protokollieren.</p>",
+        "contact": "<aside><p>Nenne deine macOS-Version und die letzten Schritte. Schicke keine Fotos, privaten Dateipfade, Belege oder Kontodaten.</p></aside>"
+      }
+    },
+    "ja": {
+      "title": "FrameRecipe 商品写真の一括編集",
+      "subtitle": "切り抜き、余白、露出をまとめて調整",
+      "description": "HEICやJPEGの写真をドラッグして、書き出す幅と高さを指定します。全体を収めるか、中央を切り抜くかを選び、余白の幅や色、露出をまとめて調整できます。\n\n手動編集、取り消し、書き出し履歴の閲覧、JPEGの一括書き出しは無料です。元の写真には手を加えず、同名のファイルがあればコピーに番号を付けます。\n\nFrameRecipe Proでは販売先ごとにレシピを保存して再利用できます。前回の設定を使ったり、今の写真で過去の設定と比較したりできます。月額または年額の登録は、Apple Accountで解約するまで自動更新されます。\n\n処理はMac内で完結します。直近の作業、レシピ、履歴はローカルに保存され、写真はアップロードされません。",
+      "example": "急須の写真を2枚、1600 × 2000 ピクセルの画面に余白8%で収めます。注ぎ口の先まで写っているか確認しましょう。",
+      "support": {
+        "title": "FrameRecipe のサポート",
+        "body": "<h2>商品写真をまとめて仕上げる</h2><p>HEIC または JPEG をドラッグし、「全体を表示」または中央の切り抜きを選びます。露出を調整し、境界線を動かして元の写真と比べます。「書き出す」で保存先を選び、作成された JPEG を開きます。同名のファイルは上書きされません。</p><h2>写真やコピーが見つからないとき</h2><ul><li>前回の作業を開けない場合は、元のドライブを接続し直し、写真を選び直してください。</li><li>中止しても作成済みのコピーは残ります。空き容量と書き込み権限を確認し、結果画面で「未処理分を再試行」を選んでください。</li></ul><h2>FrameRecipe Pro</h2><p>手動編集、取り消し、履歴の閲覧、一括書き出しは無料です。Pro ではレシピの保存と適用、前回の設定の再利用、過去の設定との比較ができます。購入時の Apple Account で Pro 画面の「購入を復元」を選んでください。</p><p>解約するまで、選択した料金と期間で自動更新されます。Apple Accountで管理できます。</p>",
+        "contact": "<aside><h2>お問い合わせ</h2><p>macOS のバージョンと操作手順をお知らせください。写真、個人名を含むパス、領収書、アカウント情報は送らないでください。</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · プライバシーポリシー",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>写真と設定</h2><p>FrameRecipe は選択した写真を読み込み、コピーの保存前に空き容量を確認します。Mac 内で処理し、写真のアップロードやトラッキングは行いません。レシピ、書き出し日時と枚数、前回のファイルを読み出すためのブックマークをアプリの Application Support に保存します。</p><p>一覧から写真を外しても元のファイルは残ります。記録を初期化するには、アプリを終了し、FrameRecipe/Library.json をバックアップしてからアプリの Application Support の外に移します。</p><h2>書き出した画像と同期</h2><p>書き出した JPEG は Finder で別に管理します。アプリには同期機能がありません。共有フォルダやクラウド上の保存先ではサービス側の設定が適用されます。共有や同期を避けるにはローカルフォルダを選んでください。</p><h2>購入とお問い合わせ</h2><p>支払いと購読の確認は Apple が行います。自動更新は Apple Account で管理、解約できます。サポートにはお送りいただいたメールの内容が届きます。このページを配信する GitHub Pages は IP アドレスなどの接続情報を記録する場合があります。</p>",
+        "contact": "<aside><p>macOS のバージョンと操作手順をお知らせください。写真、個人名を含むパス、領収書、アカウント情報は送らないでください。</p></aside>"
+      }
+    },
+    "fr-FR": {
+      "title": "FrameRecipe : photos produit",
+      "subtitle": "Recadrage par lot et marges",
+      "description": "Déposez vos photos HEIC et JPEG. Choisissez la taille en pixels, gardez toute l’image ou recadrez au centre. Réglez les marges, la couleur du fond et l’exposition pour tout le lot.\n\nLes réglages manuels, l’annulation, l’historique et l’export JPEG par lot sont gratuits. Les originaux restent intacts. En cas de nom identique, la copie reçoit un numéro.\n\nAvec FrameRecipe Pro, sauvegardez un préréglage par boutique, reprenez les derniers réglages et comparez les anciens sur la photo actuelle. L’abonnement mensuel ou annuel se renouvelle automatiquement jusqu’à sa résiliation dans votre compte Apple.\n\nLe traitement se fait sur votre Mac. La dernière session, les réglages et l’historique restent en local. Les photos ne sont jamais envoyées par l’app.",
+      "example": "Ajustez deux photos de théière au format 1600 × 2000 px avec une marge de 8 %. Vérifiez que le bec reste entier.",
+      "support": {
+        "title": "Assistance FrameRecipe",
+        "body": "<h2>Préparer une série</h2><p>Glissez vos fichiers HEIC ou JPEG dans la fenêtre. Choisissez Ajuster ou un recadrage centré. Réglez l’exposition et déplacez le séparateur pour comparer avec l’original. Cliquez sur Exporter et ouvrez les copies JPEG dans le dossier choisi. Les fichiers existants sont préservés.</p><h2>Photos ou copies introuvables</h2><ul><li>Si la dernière session ne s’ouvre plus, reconnectez le disque et sélectionnez à nouveau les originaux.</li><li>Après un arrêt, les copies terminées restent disponibles. Vérifiez l’espace libre et les droits d’écriture, puis choisissez « Réessayer les fichiers ignorés » dans les résultats.</li></ul><h2>FrameRecipe Pro</h2><p>Les retouches manuelles, l’annulation, la consultation de l’historique et l’export par lot sont gratuits. Pro permet d’enregistrer et d’appliquer des préréglages, de reprendre les derniers réglages et de comparer les précédents. Dans Pro, choisissez « Restaurer les achats » avec le compte Apple utilisé pour l’abonnement.</p><p>Renouvellement automatique au tarif et au rythme choisis jusqu’à résiliation. Gérez l’abonnement dans votre compte Apple.</p>",
+        "contact": "<aside><h2>Nous contacter</h2><p>Précisez la version de macOS et les étapes suivies. Ne joignez ni photos, ni chemins privés, ni reçus, ni identifiants.</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · Confidentialité",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Photos et réglages</h2><p>FrameRecipe lit les photos choisies et vérifie l’espace libre avant d’écrire les copies. Le traitement se fait sur le Mac sans envoi des photos ni suivi. Les préréglages, dates et nombres de photos exportées ainsi que les références en lecture seule aux derniers fichiers sont conservés dans le dossier Application Support de l’app.</p><p>Retirer une photo du lot ne supprime pas l’original. Pour réinitialiser les données locales, quittez l’app, sauvegardez FrameRecipe/Library.json et déplacez ce fichier hors du dossier Application Support de l’app.</p><h2>Copies et synchronisation</h2><p>Gérez les JPEG exportés séparément dans le Finder. L’app ne synchronise rien. Les dossiers partagés ou en ligne suivent les réglages du fournisseur. Pour éviter le partage ou la synchronisation, choisissez un dossier local.</p><h2>Abonnement et contact</h2><p>Apple gère les paiements et vérifie l’abonnement. Gérez ou annulez le renouvellement dans votre compte Apple. L’assistance reçoit le contenu de vos e-mails. GitHub Pages héberge cette page et peut journaliser des données de connexion, dont l’adresse IP.</p>",
+        "contact": "<aside><p>Précisez la version de macOS et les étapes suivies. Ne joignez ni photos, ni chemins privés, ni reçus, ni identifiants.</p></aside>"
+      }
+    },
+    "es-ES": {
+      "title": "FrameRecipe: fotos de producto",
+      "subtitle": "Recortes en lote y márgenes",
+      "description": "Arrastra fotos HEIC y JPEG. Define las dimensiones en píxeles y elige si quieres encajar la foto completa o recortarla desde el centro. Ajusta los márgenes, el color de fondo y la exposición del lote.\n\nLos ajustes manuales, deshacer cambios, el historial y la exportación por lotes en JPEG son gratuitos. Los originales se conservan. Las copias con nombres repetidos reciben un número.\n\nFrameRecipe Pro permite guardar ajustes por tienda, reutilizar los de la última exportación y comparar ajustes anteriores en la foto actual. La suscripción mensual o anual se renueva automáticamente hasta que la canceles en tu cuenta de Apple.\n\nTodo se procesa en tu Mac. La última sesión, los ajustes y el historial se guardan en local. La app no sube tus fotos.",
+      "example": "Encaja dos fotos de una tetera en un lienzo de 1600 × 2000 píxeles con un margen del 8 %. Comprueba que se vea todo el pico.",
+      "support": {
+        "title": "Soporte de FrameRecipe",
+        "body": "<h2>Preparar un lote</h2><p>Arrastra archivos HEIC o JPEG y selecciona Encajar o un recorte centrado. Ajusta la exposición y mueve el separador para comparar con el original. Pulsa Exportar y abre las copias JPEG en la carpeta elegida. Los archivos existentes se conservan.</p><h2>Si faltan fotos o copias</h2><ul><li>Si no puedes abrir la última sesión, vuelve a conectar la unidad y selecciona los originales de nuevo.</li><li>Al detener el proceso se conservan las copias terminadas. Comprueba el espacio y los permisos de escritura. En los resultados, pulsa «Reintentar archivos omitidos».</li></ul><h2>FrameRecipe Pro</h2><p>La edición manual, deshacer cambios, consultar el historial y exportar por lotes son gratis. Pro permite guardar y aplicar ajustes, recuperar los del último lote y comparar los anteriores. En Pro, pulsa «Restaurar compras» con la cuenta de Apple que usaste para suscribirte.</p><p>Se renueva al precio y con la frecuencia elegidos hasta que canceles en tu cuenta de Apple.</p>",
+        "contact": "<aside><h2>Contacto</h2><p>Indica la versión de macOS y los pasos que seguiste. No envíes fotos, rutas privadas, recibos ni datos de la cuenta.</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · Privacidad",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Fotos y ajustes</h2><p>FrameRecipe lee las fotos que eliges y comprueba el espacio libre antes de escribir copias. Las procesa en el Mac sin subirlas ni rastrear tu actividad. Guarda los ajustes, las fechas, los recuentos de exportación y las referencias de solo lectura a los últimos archivos en la carpeta Application Support de la app.</p><p>Quitar una foto del lote conserva el original. Para restablecer los datos locales, cierra la app, haz una copia de seguridad de FrameRecipe/Library.json y mueve ese archivo fuera de la carpeta Application Support de la app.</p><h2>Copias y sincronización</h2><p>Gestiona los JPEG exportados por separado en el Finder. La app no sincroniza datos. Las carpetas compartidas o en la nube usan los ajustes del proveedor. Elige una carpeta local para evitar compartir o sincronizar las copias.</p><h2>Suscripción y contacto</h2><p>Apple gestiona el pago y verifica la suscripción. Puedes gestionar o cancelar la renovación en tu cuenta de Apple. El equipo de soporte recibe lo que envías por correo. GitHub Pages aloja esta página y puede registrar datos de conexión como la dirección IP.</p>",
+        "contact": "<aside><p>Indica la versión de macOS y los pasos que seguiste. No envíes fotos, rutas privadas, recibos ni datos de la cuenta.</p></aside>"
+      }
+    },
+    "pt-BR": {
+      "title": "FrameRecipe: fotos de produtos",
+      "subtitle": "Recorte em lote e margens",
+      "description": "Arraste fotos HEIC e JPEG para a janela. Escolha as dimensões em pixels e decida se quer manter a foto inteira ou recortar a partir do centro. Ajuste as margens, a cor do fundo e a exposição de todo o lote.\n\nA edição manual, a opção de desfazer, a consulta ao histórico e a exportação em lote para JPEG são grátis. Os originais ficam intactos. Cópias com nomes repetidos recebem um número.\n\nCom o FrameRecipe Pro, salve ajustes por loja, reutilize os da última exportação e compare ajustes anteriores na foto atual. A assinatura mensal ou anual é renovada automaticamente até o cancelamento na Conta Apple.\n\nO processamento ocorre no Mac. A última sessão, os ajustes e o histórico ficam no dispositivo. O app não envia suas fotos.",
+      "example": "Ajuste duas fotos de um bule para 1600 × 2000 pixels com margem de 8%. Confira se o bico aparece por inteiro.",
+      "support": {
+        "title": "Suporte do FrameRecipe",
+        "body": "<h2>Preparar um lote</h2><p>Arraste os arquivos HEIC ou JPEG. Escolha Ajustar ou o recorte central. Ajuste a exposição e mova a divisória para conferir o original. Clique em Exportar e abra as cópias JPEG na pasta escolhida. Os arquivos existentes são preservados.</p><h2>Fotos ou cópias ausentes</h2><ul><li>Se a última sessão não abrir, reconecte a unidade e selecione os originais de novo.</li><li>Ao parar, as cópias prontas ficam na pasta de destino. Confira o espaço livre e a permissão de gravação. Nos resultados, clique em “Tentar arquivos ignorados de novo”.</li></ul><h2>FrameRecipe Pro</h2><p>A edição manual, a opção de desfazer, o histórico e a exportação em lote são grátis. Com o Pro, você salva e aplica predefinições, reutiliza os últimos ajustes e compara os anteriores. Na tela Pro, use “Restaurar compras” com a Conta Apple da assinatura.</p><p>Renovação automática pelo preço e período escolhidos até o cancelamento. Gerencie na sua Conta Apple.</p>",
+        "contact": "<aside><h2>Contato</h2><p>Informe a versão do macOS e os passos que seguiu. Não envie fotos, caminhos privados, recibos nem dados da conta.</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · Privacidade",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>Fotos e ajustes</h2><p>O FrameRecipe lê as fotos selecionadas e verifica o espaço livre antes de gravar as cópias. O processamento ocorre no Mac, sem envio das fotos nem rastreamento. Predefinições, datas, contagens de exportação e referências de leitura dos últimos arquivos ficam na pasta Application Support do app.</p><p>Remover uma foto do lote mantém o original. Para redefinir os registros, encerre o app, faça um backup de FrameRecipe/Library.json e mova esse arquivo para fora da pasta Application Support do app.</p><h2>Cópias e sincronização</h2><p>Gerencie os JPEGs exportados à parte no Finder. O app não sincroniza dados. Pastas compartilhadas ou na nuvem seguem as configurações do serviço. Escolha uma pasta local para evitar compartilhar ou sincronizar as cópias.</p><h2>Assinatura e contato</h2><p>A Apple processa pagamentos e verifica a assinatura. Gerencie ou cancele a renovação na Conta Apple. O suporte recebe o conteúdo do seu e-mail. O GitHub Pages hospeda esta página e pode registrar dados de conexão, como o endereço IP.</p>",
+        "contact": "<aside><p>Informe a versão do macOS e os passos que seguiu. Não envie fotos, caminhos privados, recibos nem dados da conta.</p></aside>"
+      }
+    },
+    "zh-Hant": {
+      "title": "FrameRecipe 商品照片批次編輯",
+      "subtitle": "一次調整裁切、留白和曝光",
+      "description": "拖入 HEIC 或 JPEG 照片，指定輸出寬高。你可以保留整張照片，或從中央裁切。一次設定整批照片的留白、底色和曝光。\n\n手動編輯、還原調整、檢視輸出記錄及批次輸出 JPEG 都免費。保留原始照片，遇到同名檔案時會為副本加上編號。\n\n使用 FrameRecipe Pro 可依通路儲存與套用配方、沿用上次輸出設定，或在同一張照片上比較過往設定。月訂閱或年訂閱會自動續訂，直到你在 Apple 帳號中取消。\n\n照片在 Mac 上處理。最近一次編輯、配方和輸出記錄都存放於本機。App 不會上傳照片。",
+      "example": "將兩張茶壺照片完整放進 1600 × 2000 像素的畫布，邊界設為 8%。移動分隔線，確認壺嘴沒有被切掉。",
+      "support": {
+        "title": "FrameRecipe 支援",
+        "body": "<h2>製作一批商品照</h2><p>拖入 HEIC 或 JPEG 照片，選擇「完整顯示」或從中央裁切。調整曝光並比對原圖後，按「輸出」，到選定的檔案夾開啟 JPEG 副本。既有的同名檔案會保留。</p><h2>找不到照片或副本</h2><ul><li>無法開啟上次編輯的照片時，請接回原本的磁碟，再重新選取原圖。</li><li>停止後，已完成的副本會保留。請檢查可用空間和寫入權限，再於結果畫面按「重試未輸出項目」。</li></ul><h2>FrameRecipe Pro</h2><p>手動編輯、還原操作、查看記錄和批次輸出免費。Pro 可儲存及套用配方、沿用上批設定、比對歷次參數。若要回復權益，請使用訂閱時的 Apple 帳號，在 Pro 畫面按「回復購買項目」。</p><p>依所選費率與週期自動續訂，直到取消為止。可在 Apple 帳號中管理。</p>",
+        "contact": "<aside><h2>聯絡支援</h2><p>請提供 macOS 版本與操作步驟，勿附上照片、私人檔案路徑、收據或帳號資料。</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · 隱私權政策",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>照片與設定</h2><p>FrameRecipe 會讀取你選取的照片，寫入副本前先檢查磁碟空間。照片在 Mac 上處理，應用程式不會上傳照片或追蹤你。配方、輸出日期與數量，以及上次使用的唯讀檔案書籤會保存在應用程式的 Application Support 檔案夾。</p><p>從這批照片中移除項目不會刪除原圖。若要重設本機記錄，請先結束應用程式，備份 FrameRecipe/Library.json，再將此檔案移出應用程式的 Application Support 檔案夾。</p><h2>副本與同步</h2><p>請在 Finder 另行管理輸出的 JPEG。應用程式沒有同步服務。共享或雲端檔案夾依服務商設定運作。若不想共享或同步副本，請選用本機檔案夾。</p><h2>訂閱與聯絡</h2><p>Apple 負責處理付款及驗證訂閱。可在 Apple 帳號中管理或取消續訂。支援人員會收到你主動寄來的內容。本頁由 GitHub Pages 託管，服務商可能記錄 IP 位址等連線資訊。</p>",
+        "contact": "<aside><p>請提供 macOS 版本與操作步驟，勿附上照片、私人檔案路徑、收據或帳號資料。</p></aside>"
+      }
+    },
+    "ko": {
+      "title": "FrameRecipe 상품 사진 편집",
+      "subtitle": "한 번에 자르기와 여백 조절",
+      "description": "HEIC와 JPEG 사진을 끌어 놓고 내보낼 너비와 높이를 픽셀 단위로 설정하세요. 사진 전체를 맞추거나 중앙을 기준으로 자른 다음 여백과 배경색, 노출을 한 번에 조절할 수 있습니다.\n\n직접 편집, 실행 취소, 기록 보기와 JPEG 일괄 내보내기는 무료입니다. 원본은 그대로 두고 이름이 겹치면 사본에 번호를 붙입니다.\n\nFrameRecipe Pro로 판매처별 레시피를 저장하고 다시 사용하세요. 직전 내보내기 설정을 적용하거나 현재 사진에서 과거 설정과 비교할 수 있습니다. 월간 또는 연간 구독은 Apple 계정에서 취소할 때까지 자동 갱신됩니다.\n\n모든 사진은 Mac에서 처리됩니다. 최근 작업과 레시피 및 기록은 기기에 보관되며 사진을 업로드하지 않습니다.",
+      "example": "찻주전자 사진 두 장을 1600 × 2000픽셀 캔버스에 맞추고 여백을 8%로 설정하세요. 주둥이 끝이 잘리지 않았는지 확인하세요.",
+      "support": {
+        "title": "FrameRecipe 지원",
+        "body": "<h2>상품 사진 일괄 편집</h2><p>HEIC 또는 JPEG 사진을 끌어 놓고 맞춤 또는 중앙 자르기를 선택하세요. 노출을 조절하고 구분선을 움직여 원본과 비교하세요. 내보내기를 클릭하고 선택한 폴더에서 JPEG 사본을 여세요. 기존 파일은 덮어쓰지 않습니다.</p><h2>사진이나 사본이 보이지 않을 때</h2><ul><li>이전 작업을 열 수 없으면 드라이브를 다시 연결하고 원본을 다시 선택하세요.</li><li>중지해도 완성된 사본은 남습니다. 저장 공간과 쓰기 권한을 확인한 다음 결과 화면에서 ‘건너뛴 파일 재시도’를 클릭하세요.</li></ul><h2>FrameRecipe Pro</h2><p>수동 편집, 실행 취소, 기록 보기, 일괄 내보내기는 무료입니다. Pro에서는 레시피 저장과 적용, 이전 설정 재사용, 기록 비교가 가능합니다. 구독에 사용한 Apple 계정으로 Pro 화면에서 ‘구입 항목 복원’을 선택하세요.</p><p>취소할 때까지 선택한 요금과 주기로 자동 갱신됩니다. Apple 계정에서 관리하세요.</p>",
+        "contact": "<aside><h2>문의</h2><p>macOS 버전과 문제를 재현하는 단계를 알려 주세요. 사진, 개인 경로, 영수증, 계정 정보는 보내지 마세요.</p></aside>"
+      },
+      "privacy": {
+        "title": "FrameRecipe · 개인정보 처리방침",
+        "body": "<p><time datetime=\"2026-12-30\">2026-12-30</time></p><h2>사진 및 설정</h2><p>FrameRecipe는 선택한 사진을 읽고 사본을 쓰기 전에 디스크 여유 공간을 확인합니다. 사진은 Mac에서 처리되며 앱은 사진을 업로드하거나 사용자를 추적하지 않습니다. 레시피, 내보내기 날짜와 수량, 마지막 작업의 읽기 전용 파일 책갈피는 앱의 Application Support 폴더에 저장됩니다.</p><p>목록에서 사진을 빼도 원본은 남습니다. 로컬 기록을 초기화하려면 앱을 종료하고 FrameRecipe/Library.json을 백업한 다음 해당 파일을 앱의 Application Support 폴더 밖으로 옮기세요.</p><h2>사본 및 동기화</h2><p>내보낸 JPEG는 Finder에서 따로 관리하세요. 앱은 데이터를 동기화하지 않습니다. 공유 폴더와 클라우드 저장소에는 서비스 제공자의 설정이 적용됩니다. 공유나 동기화를 피하려면 로컬 폴더를 선택하세요.</p><h2>구독 및 문의</h2><p>결제와 구독 확인은 Apple에서 처리합니다. Apple 계정에서 갱신을 관리하거나 취소할 수 있습니다. 지원팀은 사용자가 보낸 이메일 내용을 받습니다. 이 페이지를 호스팅하는 GitHub Pages는 IP 주소 등의 접속 정보를 기록할 수 있습니다.</p>",
+        "contact": "<aside><p>macOS 버전과 문제를 재현하는 단계를 알려 주세요. 사진, 개인 경로, 영수증, 계정 정보는 보내지 마세요.</p></aside>"
+      }
+    }
+  }
+}
