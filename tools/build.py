@@ -173,7 +173,7 @@ def empty(t):
 def card(os,lang,key,direct=False):
     if os=='extensions':
         e = next(x for x in EXT if x['id']==key)
-        name,summary,keywords=e['name'],e['title'],e['description']+' Chrome Edge'
+        name,summary,keywords=e['name'],e['title'],e['description']+' '+e['topic']+' Chrome Edge'
         img=f'<img class="icon" src="{STUDIO}assets/{key}/icon.png" width="54" height="54" alt="">'
         route=STUDIO+key+'/'
     else:
@@ -370,7 +370,7 @@ def build():
             urls=urls+INDEX['ios']+INDEX['mac']+re.findall('<loc>(.*?)</loc>',read('../extension-studio/docs/sitemap.xml'))
         xml='\n'.join('  <url><loc>'+h(u)+'</loc></url>' for u in sorted(urls))
         write(prefix+'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+xml+'\n</urlset>')
-    write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml')
+    write('robots.txt',f'User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\nSitemap: {ORIGIN}{STUDIO}sitemap.xml')
     print(len(WRITTEN),'files generated')
 
 

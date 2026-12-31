@@ -34,7 +34,8 @@ def verify():
     files = dict(outputs())
     for prefix in ('/',STUDIO):
         assert files[prefix+VERIFICATION].read_text().strip()=='google-site-verification: '+VERIFICATION
-    assert 'Sitemap: '+ORIGIN+'/sitemap.xml' in read('robots.txt').splitlines()
+    for prefix in ('/', STUDIO):
+        assert 'Sitemap: '+ORIGIN+prefix+'sitemap.xml' in read('robots.txt').splitlines()
     lock = ROOT/'tools/urls.lock'
     frozen = set(lock.read_text().splitlines())
     assert frozen <= files.keys(), sorted(frozen-files.keys())
