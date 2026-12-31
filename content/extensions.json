@@ -9,7 +9,43 @@
     "tool": {
       "slug": "tsv-to-csv",
       "title": "TSV to CSV converter",
-      "zh": "TSV 转 CSV 在线工具"
+      "zh": "TSV 转 CSV 在线工具",
+      "practice": {
+        "slug": "change-csv-delimiter",
+        "title": "CSV delimiter converter"
+      },
+      "translations": [
+        [
+          "zh-Hans",
+          "TSV 转 CSV 在线工具",
+          "CSV 分隔符转换器",
+          "复制网页表格到 Excel，单独提取链接"
+        ],
+        [
+          "ja",
+          "TSV を CSV に変換",
+          "CSV 区切り文字変換ツール",
+          "Web 表を Excel にコピーしてリンクを抽出"
+        ],
+        [
+          "de",
+          "TSV in CSV umwandeln",
+          "CSV-Trennzeichen ändern",
+          "Webtabellen nach Excel kopieren und Links extrahieren"
+        ],
+        [
+          "es",
+          "Convertir TSV a CSV",
+          "Cambiar el delimitador de un CSV",
+          "Copiar tablas web a Excel y extraer enlaces"
+        ],
+        [
+          "pt-BR",
+          "Converter TSV em CSV",
+          "Alterar o separador de um CSV",
+          "Copiar tabelas da web para o Excel e extrair links"
+        ]
+      ]
     }
   },
   {
@@ -22,7 +58,43 @@
     "tool": {
       "slug": "sop-template-generator",
       "title": "SOP template generator",
-      "zh": "SOP 模板生成器"
+      "zh": "SOP 模板生成器",
+      "practice": {
+        "slug": "redact-screenshot",
+        "title": "Redact a screenshot online"
+      },
+      "translations": [
+        [
+          "zh-Hans",
+          "SOP 模板生成器",
+          "在线给截图打黑框",
+          "录制网页操作，制作带截图的 SOP"
+        ],
+        [
+          "ja",
+          "作業手順書テンプレート作成ツール",
+          "スクショの個人情報を黒塗りする",
+          "ブラウザ操作を記録して画像付き手順書を作成"
+        ],
+        [
+          "de",
+          "SOP-Vorlage als Markdown erstellen",
+          "Screenshot online schwärzen",
+          "Browserabläufe mit Screenshots dokumentieren"
+        ],
+        [
+          "es",
+          "Crear una plantilla de procedimiento operativo",
+          "Ocultar datos en una captura de pantalla",
+          "Crear guías paso a paso con capturas de pantalla"
+        ],
+        [
+          "pt-BR",
+          "Criar um modelo de procedimento operacional padrão",
+          "Ocultar dados em uma captura de tela",
+          "Criar um passo a passo com capturas de tela"
+        ]
+      ]
     }
   },
   {
@@ -35,7 +107,43 @@
     "tool": {
       "slug": "test-email-generator",
       "title": "Test email generator",
-      "zh": "测试邮箱地址生成器"
+      "zh": "测试邮箱地址生成器",
+      "practice": {
+        "slug": "boundary-value-generator",
+        "title": "Boundary value generator for text fields"
+      },
+      "translations": [
+        [
+          "zh-Hans",
+          "测试邮箱地址生成器",
+          "表单长度边界值生成器",
+          "用测试数据自动填充网页表单"
+        ],
+        [
+          "ja",
+          "テスト用メールアドレス一括生成",
+          "文字数制限の境界値テストデータ生成",
+          "テストデータで Web フォームを自動入力"
+        ],
+        [
+          "de",
+          "Test-E-Mail-Adressen generieren",
+          "Testdaten für die maximale Feldlänge",
+          "Webformulare automatisch mit Testdaten ausfüllen"
+        ],
+        [
+          "es",
+          "Generador de correos de prueba",
+          "Generador de valores límite para campos de texto",
+          "Rellenar formularios con datos de prueba"
+        ],
+        [
+          "pt-BR",
+          "Gerador de e-mails de teste",
+          "Gerador de valores limite para campos de texto",
+          "Preencher formulários com dados de teste"
+        ]
+      ]
     }
   }
 ]

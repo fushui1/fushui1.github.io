@@ -188,8 +188,9 @@ def card(os,lang,key,direct=False):
     extra=''
     if os=='extensions' and e.get('tool'):
         tool=e['tool']
-        keywords+=' '+tool['zh']
-        extra='<span class="shortcuts">'+link(route+tool['slug']+'/',tool['title']+' →')+'</span>'
+        practice=tool['practice']
+        keywords+=' '+' '.join(title for lang,*titles in tool['translations'] for title in titles)
+        extra='<span class="shortcuts">'+''.join(link(route+item['slug']+'/',item['title']+' →') for item in (tool,practice))+'</span>'
     if direct:
         extra='<span class="shortcuts">'+''.join(link(path(os,lang,key,m),r[m]['title']) for m in ('support','privacy'))+'</span>'
     return f'''<div class="card" data-item="{h(' '.join(keywords.split()))}">{img}
