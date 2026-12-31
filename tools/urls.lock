@@ -26,6 +26,8 @@
 /extension-studio/assets/tablattice/review.js
 /extension-studio/assets/tablattice/tablattice-review-1.0.2.zip
 /extension-studio/assets/tablattice/tablattice-review-1.1.0.zip
+/extension-studio/assets/workbench.css
+/extension-studio/assets/workbench.js
 /extension-studio/catalog.json
 /extension-studio/extensions/
 /extension-studio/fieldstencil/
@@ -39,6 +41,8 @@
 /extension-studio/fieldstencil/refunds/
 /extension-studio/fieldstencil/review/
 /extension-studio/fieldstencil/terms/
+/extension-studio/fieldstencil/test-email-generator/
+/extension-studio/fieldstencil/test-email-generator/zh-hans/
 /extension-studio/googlea03c27d9bdf05ed5.html
 /extension-studio/guiderivet/
 /extension-studio/guiderivet/demo/
@@ -50,6 +54,8 @@
 /extension-studio/guiderivet/privacy/
 /extension-studio/guiderivet/refunds/
 /extension-studio/guiderivet/review/
+/extension-studio/guiderivet/sop-template-generator/
+/extension-studio/guiderivet/sop-template-generator/zh-hans/
 /extension-studio/guiderivet/terms/
 /extension-studio/guides/
 /extension-studio/pricing/
@@ -68,6 +74,8 @@
 /extension-studio/tablattice/refunds/
 /extension-studio/tablattice/review/
 /extension-studio/tablattice/terms/
+/extension-studio/tablattice/tsv-to-csv/
+/extension-studio/tablattice/tsv-to-csv/zh-hans/
 /extension-studio/terms/
 /googlea03c27d9bdf05ed5.html
 /ios/

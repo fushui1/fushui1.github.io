@@ -186,6 +186,10 @@ def card(os,lang,key,direct=False):
         img=icon(os,key)
         route=path(os,lang,key)
     extra=''
+    if os=='extensions' and e.get('tool'):
+        tool=e['tool']
+        keywords+=' '+tool['zh']
+        extra='<span class="shortcuts">'+link(route+tool['slug']+'/',tool['title']+' →')+'</span>'
     if direct:
         extra='<span class="shortcuts">'+''.join(link(path(os,lang,key,m),r[m]['title']) for m in ('support','privacy'))+'</span>'
     return f'''<div class="card" data-item="{h(' '.join(keywords.split()))}">{img}

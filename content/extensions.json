@@ -5,7 +5,12 @@
     "title": "Copy web tables to Excel or Google Sheets",
     "description": "Copy a single column, extract links or save a web table as CSV in Chrome and Edge. Sort prices and remove duplicates in your browser before you export.",
     "guide": "csv-leading-zeros",
-    "topic": "Keep leading zeros and long IDs when opening a CSV"
+    "topic": "Keep leading zeros and long IDs when opening a CSV",
+    "tool": {
+      "slug": "tsv-to-csv",
+      "title": "TSV to CSV converter",
+      "zh": "TSV 转 CSV 在线工具"
+    }
   },
   {
     "id": "guiderivet",
@@ -13,7 +18,12 @@
     "title": "Record step-by-step guides with screenshots",
     "description": "Turn browser clicks into a step-by-step guide, or paste existing screenshots. Redact private details locally and export your SOP as PDF, HTML or Markdown.",
     "guide": "missing-step-screenshot",
-    "topic": "Why is a screenshot missing from my browser recording?"
+    "topic": "Why is a screenshot missing from my browser recording?",
+    "tool": {
+      "slug": "sop-template-generator",
+      "title": "SOP template generator",
+      "zh": "SOP 模板生成器"
+    }
   },
   {
     "id": "fieldstencil",
@@ -21,6 +31,11 @@
     "title": "Autofill web forms with test data",
     "description": "Fill signup and checkout forms with generated test data. Match fields by name or CSS selector, keep manual entries and undo the last fill in your browser.",
     "guide": "debug-custom-form-fields",
-    "topic": "Why does autofill skip a custom form field?"
+    "topic": "Why does autofill skip a custom form field?",
+    "tool": {
+      "slug": "test-email-generator",
+      "title": "Test email generator",
+      "zh": "测试邮箱地址生成器"
+    }
   }
 ]
