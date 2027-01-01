@@ -1,0 +1,10 @@
+{
+  "publisher": "Fushui",
+  "feed": "https://fushui1.github.io/ios/casttandem/listen/shore.xml",
+  "permission": "I control the rights to this feed and its listed episodes. I authorize CastTandem worldwide to fetch and display feed metadata, store and export listening records with source URLs, and stream the listed audio directly for personal listening, including in the app with optional paid playback tools. The host permits these uses.",
+  "expires": "2032-01-01T00:00:00Z",
+  "episodes": [
+    "https://fushui1.github.io/ios/casttandem/listen/shore-2.m4a",
+    "https://fushui1.github.io/ios/casttandem/listen/shore-1.m4a"
+  ]
+}

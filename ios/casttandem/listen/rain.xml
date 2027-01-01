@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Rain Journal</title>
+    <link>https://fushui1.github.io/ios/casttandem/en/support/</link>
+    <description>Two short, synthesized rain studies. Try Daily to begin with the later one.</description>
+    <language>en</language>
+    <copyright>Fushui permits worldwide use of this sample feed in podcast players for testing, including display of episode information and personal streaming from the original URLs.</copyright>
+    <itunes:author>Fushui</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <atom:link href="https://fushui1.github.io/ios/casttandem/listen/rain.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>After the Squall</title>
+      <description>Rain Journal, 2. A 31-second original synthesized soundscape for testing playback and resuming.</description>
+      <guid isPermaLink="false">urn:fushui:casttandem:rain:v1:2</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:00 GMT</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <itunes:duration>31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://fushui1.github.io/ios/casttandem/listen/rain-2.m4a" length="229612" type="audio/mp4" />
+    </item>
+    <item>
+      <title>First Drops</title>
+      <description>Rain Journal, 1. A 26-second original synthesized soundscape for testing playback and resuming.</description>
+      <guid isPermaLink="false">urn:fushui:casttandem:rain:v1:1</guid>
+      <pubDate>Fri, 01 Jan 2027 02:00:00 GMT</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:duration>26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://fushui1.github.io/ios/casttandem/listen/rain-1.m4a" length="193566" type="audio/mp4" />
+    </item>
+  </channel>
+</rss>
