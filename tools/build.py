@@ -95,8 +95,20 @@ def collection(items):
         for i,(route,name) in enumerate(items,1)])
 
 
+def current_site(os, lang, slug, mode):
+    labels = {
+        'en-US': 'Visit the new site', 'de-DE': 'Zur neuen Website', 'es-ES': 'Ir al nuevo sitio web',
+        'fr-FR': 'Visiter le nouveau site', 'it': 'Visita il nuovo sito', 'ja': '新しいサイトを見る',
+        'pt-BR': 'Visitar o novo site', 'zh-Hans': '查看新版官网', 'zh-Hant': '前往新版官網', 'ko': '새 웹사이트로 이동'
+    }
+    language = {**GUIDE_LANGS, 'zh-Hant':'zh-hant', 'ko':'ko'}[lang]
+    route = f'{os}/{slug}/' + (mode+'/' if mode else '') if slug else 'products/'
+    return link(f'https://fushuilabs.com/{language}/{route}', f'Fushui Labs · {labels[lang]} →')
+
+
 def render(route, title, desc, body, *, os='', lang=EN, slug='', mode='', image='/assets/mark.svg',
            structured=None, crumbs=(), search=False, index=True):
+    notice = '' if route=='/' else f'<div class="wrap" style="padding-block:.75rem;font-weight:600">{current_site(os,lang,slug,mode)}</div>'
     t = UI[lang]
     url = ORIGIN+route
     if index:
@@ -156,7 +168,7 @@ def render(route, title, desc, body, *, os='', lang=EN, slug='', mode='', image=
 <header><div class="wrap mast">
 <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="36" height="36">Fushui</a>
 <nav>{nav}</nav>{switch}</div></header>
-<main id="main">{body}</main>
+<main id="main">{notice}{body}</main>
 <footer><div class="wrap bottom">{foot}</div>{policy}</footer>
 </body></html>''')
 
@@ -214,8 +226,9 @@ def home():
     entries=[(STUDIO+e['id']+'/',e['name']) for e in EXT]
     entries.extend((path(o,EN,k),app['name']) for o,apps in APPS.items() for k,app in apps.items())
     intro=f'''<section class="banner"><div class="wrap hero"><div>
-<h1>Apps &amp; extensions<br><em>for everyday work.</em></h1>
-<p>Explore {len(entries)} independent tools for Chrome, Edge, iPhone and Mac. Find a tool by task, try an example or get help.</p>
+<h1>Fushui Labs<br><em>has moved.</em></h1>
+<p>Visit Fushui Labs for current products, guides and downloads. Earlier support pages and privacy policies remain available below.</p>
+<p>{link("https://fushuilabs.com/","Go to Fushui Labs →","button")}</p>
 {finder(UI[EN])}</div><img class="desk" src="/assets/desk.svg" width="540" height="380" alt=""></div></section>'''
     guides=''.join(link(STUDIO+e['id']+'/guides/'+e['guide']+'/',e['topic']) for e in EXT)
     guides+=''.join(link(path(o,EN,k)+'#example',EXAMPLES[k][0]) for o,k in [
@@ -226,8 +239,8 @@ def home():
 <p>Open an app above for setup steps, common questions and its privacy policy. For a browser issue, visit <a href="{STUDIO}support/">extension support</a>.</p>
 <p>Include the product name, version and the step that went wrong. Leave out personal files, passwords and payment details.</p></div>
 {link('mailto:'+EMAIL,EMAIL,'button')}</section>'''
-    render('/', 'Fushui | Browser Extensions, iOS Apps & Mac Utilities',
-           'Find Chrome and Edge extensions, iPhone apps and Mac utilities by Fushui. Explore CSV tools, photo workflows, shift calendars and practical step-by-step guides.',
+    render('/', 'Fushui Labs has moved | Previous product directory',
+           'Visit fushuilabs.com for our current tools. Find previous Fushui support pages, privacy policies and examples for iPhone, Mac, Chrome and Edge here.',
            body,structured=collection(entries),search=True,image='/assets/catalog.png')
     render('/404.html','Page not found | Fushui','Find product pages and support.',
            '<div class="wrap lead"><h1>Page not found</h1><p>Find your app, its support page or its privacy policy in the directory.</p>'+link('/','All tools →','button')+'</div>',index=False)
